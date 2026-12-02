@@ -1,9 +1,9 @@
 ---
 activity_types:
-  Walking: 1564
-  Virtual Cycling: 225
-  Cycling: 3179
-  Running: 2322
+  Cycling: 3199
+  Walking: 1604
+  Running: 2331
+  Virtual Cycling: 227
   Indoor Sport & Fitness: 331
   Trail Running: 94
   Gravel Cycling: 18
@@ -21,35 +21,35 @@ activity_types:
   Kayaking: 2
 activity_type_details:
   Cycling:
-    count: 3179
-    total_duration: 7461270.63
-    total_distance: 41584354.35
-    total_calories: 916171.0
-    total_elevation_gain: 168694.0
-    avg_duration: 2347.05
-    avg_distance: 13105.69
-    avg_calories: 309.1
-    avg_elevation_gain: 57.59
+    count: 3199
+    total_duration: 7508537.25
+    total_distance: 41809254.35
+    total_calories: 921128.0
+    total_elevation_gain: 169878.0
+    avg_duration: 2347.15
+    avg_distance: 13094.04
+    avg_calories: 308.69
+    avg_elevation_gain: 57.61
   Running:
-    count: 2322
-    total_duration: 5448492.52
-    total_distance: 16908371.98
-    total_calories: 1135376.0
-    total_elevation_gain: 149487.0
-    avg_duration: 2346.47
-    avg_distance: 7300.68
-    avg_calories: 492.57
-    avg_elevation_gain: 109.19
+    count: 2331
+    total_duration: 5468632.2
+    total_distance: 16972998.98
+    total_calories: 1139693.0
+    total_elevation_gain: 150039.0
+    avg_duration: 2346.05
+    avg_distance: 7300.21
+    avg_calories: 492.52
+    avg_elevation_gain: 108.96
   Walking:
-    count: 1564
-    total_duration: 3958064.73
-    total_distance: 3497000.7
-    total_calories: 296364.0
-    total_elevation_gain: 39032.0
-    avg_duration: 2530.73
-    avg_distance: 2235.93
-    avg_calories: 189.98
-    avg_elevation_gain: 27.82
+    count: 1604
+    total_duration: 4064686.12
+    total_distance: 3575043.7
+    total_calories: 303999.0
+    total_elevation_gain: 40532.0
+    avg_duration: 2534.09
+    avg_distance: 2228.83
+    avg_calories: 190.0
+    avg_elevation_gain: 28.11
   Indoor Sport & Fitness:
     count: 331
     total_duration: 336864.24
@@ -61,15 +61,15 @@ activity_type_details:
     avg_calories: 60.42
     avg_elevation_gain: 0
   Virtual Cycling:
-    count: 225
-    total_duration: 487080.68
-    total_distance: 3650062.4
-    total_calories: 64047.0
-    total_elevation_gain: 42861.0
-    avg_duration: 2164.8
-    avg_distance: 16222.5
-    avg_calories: 285.92
-    avg_elevation_gain: 191.34
+    count: 227
+    total_duration: 490259.1
+    total_distance: 3670735.38
+    total_calories: 64543.0
+    total_elevation_gain: 43279.0
+    avg_duration: 2159.73
+    avg_distance: 16170.64
+    avg_calories: 285.59
+    avg_elevation_gain: 191.5
   Hiking:
     count: 133
     total_duration: 732220.81
@@ -211,23 +211,29 @@ activity_type_details:
     avg_calories: 54.0
     avg_elevation_gain: 0
 averages:
-  duration_seconds: 2396.5
-  distance_meters: 9014.7
-  calories: 341.63
-  heartrate: 113.59
-  speed_mps: 3.56
-  elevation_gain_meters: 74.19
+  duration_seconds: 2397.37
+  distance_meters: 8981.98
+  calories: 340.74
+  heartrate: 113.48
+  speed_mps: 3.55
+  elevation_gain_meters: 73.95
 date_range:
   earliest: "2009-02-07"
-  latest: "2026-11-02"
-  span_days: 6477
+  latest: "2026-12-02"
+  span_days: 6507
 monthly_trends:
+  2026-12:
+    count: 4
+    total_duration: 8458.33
+    total_distance: 32324.0
+    total_calories: 1148.0
+    total_elevation_gain: 260.0
   2026-11:
-    count: 7
-    total_duration: 12202.13
-    total_distance: 28036.65
-    total_calories: 1003.0
-    total_elevation_gain: 256.0
+    count: 74
+    total_duration: 180949.91
+    total_distance: 383955.63
+    total_calories: 17260.0
+    total_elevation_gain: 3650.0
   2026-10:
     count: 64
     total_duration: 158486.57
@@ -288,12 +294,6 @@ monthly_trends:
     total_distance: 330411.69
     total_calories: 16916.0
     total_elevation_gain: 3314.0
-  2025-12:
-    count: 79
-    total_duration: 151366.24
-    total_distance: 228678.36
-    total_calories: 16450.0
-    total_elevation_gain: 2998.0
 personal_records:
   Running:
     longest_distance_km: 63.19
@@ -344,180 +344,151 @@ personal_records:
     max_elevation_gain_m: 4076
     max_elevation_gain_date: "2017-10-20"
 recent_activities:
-  - date: "2026-11-02"
-    type: Virtual Cycling
-    distance: 15161.7
-    duration: 1883.56
-    calories: 237.0
-    elevation_gain: 91
-  - date: "2026-11-02"
-    type: Walking
-    distance: 841.0
-    duration: 1420.34
-    calories: 90.0
-    elevation_gain: 35
-  - date: "2026-11-02"
+  - date: "2026-12-02"
     type: Cycling
-    distance: 3254.0
-    duration: 744.35
-    calories: 80.0
-    elevation_gain: 26
-  - date: "2026-11-02"
-    type: Walking
-    distance: 1059.0
-    duration: 1122.85
-    calories: 104.0
-    elevation_gain: 17
-  - date: "2026-11-02"
-    type: Cycling
-    distance: 2978.0
-    duration: 619.17
-    calories: 65.0
-    elevation_gain: 8
-  - date: "2026-11-01"
-    type: Walking
-    distance: 2599.0
-    duration: 2774.17
-    calories: 196.0
-    elevation_gain: 47
-  - date: "2026-11-01"
-    type: Walking
-    distance: 2144.0
-    duration: 3637.69
-    calories: 231.0
-    elevation_gain: 32
-  - date: "2026-10-31"
-    type: Walking
-    distance: 3590.0
-    duration: 3483.27
-    calories: 260.0
-    elevation_gain: 32
-  - date: "2026-10-31"
-    type: Walking
-    distance: 2663.0
-    duration: 3952.52
-    calories: 203.0
+    distance: 12438.0
+    duration: 2604.33
+    calories: 289.0
     elevation_gain: 63
-  - date: "2026-10-31"
+  - date: "2026-12-02"
+    type: Cycling
+    distance: 12781.0
+    duration: 2572.77
+    calories: 300.0
+    elevation_gain: 70
+  - date: "2026-12-01"
     type: Running
-    distance: 5329.0
-    duration: 1634.47
-    calories: 358.0
-    elevation_gain: 49
-  - date: "2026-10-30"
-    type: Cycling
-    distance: 12500.0
-    duration: 2719.03
-    calories: 233.0
-    elevation_gain: 61
-  - date: "2026-10-30"
-    type: Cycling
-    distance: 12764.0
-    duration: 2418.45
-    calories: 256.0
-    elevation_gain: 58
-  - date: "2026-10-29"
+    distance: 6531.0
+    duration: 2091.34
+    calories: 453.0
+    elevation_gain: 84
+  - date: "2026-12-01"
     type: Walking
-    distance: 1530.0
-    duration: 1753.34
-    calories: 159.0
-    elevation_gain: 26
-  - date: "2026-10-29"
-    type: Cycling
-    distance: 12800.0
-    duration: 2518.86
-    calories: 271.0
-    elevation_gain: 61
-  - date: "2026-10-29"
-    type: Cycling
-    distance: 12411.0
-    duration: 2624.16
-    calories: 250.0
-    elevation_gain: 51
-  - date: "2026-10-28"
-    type: Cycling
-    distance: 12479.0
-    duration: 2767.36
-    calories: 253.0
-    elevation_gain: 59
-  - date: "2026-10-28"
-    type: Cycling
-    distance: 12904.0
-    duration: 2614.53
+    distance: 574.0
+    duration: 1189.89
+    calories: 106.0
+    elevation_gain: 43
+  - date: "2026-11-30"
+    type: Walking
+    distance: 1449.0
+    duration: 2367.18
+    calories: 139.0
+    elevation_gain: 43
+  - date: "2026-11-30"
+    type: Walking
+    distance: 1991.0
+    duration: 1690.79
+    calories: 186.0
+    elevation_gain: 53
+  - date: "2026-11-30"
+    type: Walking
+    distance: 2346.0
+    duration: 2158.98
+    calories: 206.0
+    elevation_gain: 19
+  - date: "2026-11-30"
+    type: Walking
+    distance: 2996.0
+    duration: 3766.14
     calories: 273.0
-    elevation_gain: 64
-  - date: "2026-10-27"
+    elevation_gain: 84
+  - date: "2026-11-29"
     type: Walking
-    distance: 990.0
-    duration: 1346.09
-    calories: 84.0
-    elevation_gain: 26
-  - date: "2026-10-27"
+    distance: 1090.0
+    duration: 1407.26
+    calories: 124.0
+    elevation_gain: 27
+  - date: "2026-11-29"
     type: Walking
-    distance: 646.0
-    duration: 870.87
-    calories: 52.0
-    elevation_gain: 7
-  - date: "2026-10-26"
+    distance: 1228.0
+    duration: 2915.5
+    calories: 205.0
+    elevation_gain: 28
+  - date: "2026-11-29"
+    type: Running
+    distance: 7387.0
+    duration: 2184.88
+    calories: 494.0
+    elevation_gain: 87
+  - date: "2026-11-28"
     type: Walking
-    distance: 1117.0
-    duration: 1308.4
-    calories: 109.0
-    elevation_gain: 25
+    distance: 4080.0
+    duration: 4442.93
+    calories: 272.0
+    elevation_gain: 44
+  - date: "2026-11-28"
+    type: Walking
+    distance: 1509.0
+    duration: 2898.27
+    calories: 256.0
+    elevation_gain: 34
+  - date: "2026-11-27"
+    type: Cycling
+    distance: 12591.0
+    duration: 2783.84
+    calories: 237.0
+    elevation_gain: 73
+  - date: "2026-11-27"
+    type: Cycling
+    distance: 12838.0
+    duration: 2548.72
+    calories: 250.0
+    elevation_gain: 74
+  - date: "2026-11-26"
+    type: Cycling
+    distance: 12425.0
+    duration: 2766.93
+    calories: 218.0
+    elevation_gain: 55
+  - date: "2026-11-26"
+    type: Cycling
+    distance: 12423.0
+    duration: 2498.8
+    calories: 303.0
+    elevation_gain: 65
+  - date: "2026-11-25"
+    type: Cycling
+    distance: 12543.0
+    duration: 3008.07
+    calories: 232.0
+    elevation_gain: 83
+  - date: "2026-11-25"
+    type: Cycling
+    distance: 12826.0
+    duration: 2488.69
+    calories: 321.0
+    elevation_gain: 66
+  - date: "2026-11-24"
+    type: Walking
+    distance: 1133.0
+    duration: 1697.77
+    calories: 113.0
+    elevation_gain: 28
 recent_summary:
   last_30_days:
-    count: 67
-    total_duration: 160540.94
-    total_distance: 425736.36
-    total_calories: 14648.0
-    total_elevation_gain: 3100.0
-    avg_per_day: 2.23
-total_activities: 8077
-total_calories: 2610042
-total_distance_km: 68719.1
-total_duration_hours: 5376
-total_elevation_gain_m: 456340
+    count: 76
+    total_duration: 182996.38
+    total_distance: 411536.63
+    total_calories: 17981.0
+    total_elevation_gain: 3831.0
+    avg_per_day: 2.53
+total_activities: 8148
+total_calories: 2627447
+total_distance_km: 69107.3
+total_duration_hours: 5425
+total_elevation_gain_m: 459994
 totals:
-  duration_seconds: 19354145.08
-  duration_hours: 5376.15
-  distance_meters: 68719089.45
-  distance_kilometers: 68719.09
-  calories: 2610042.0
-  elevation_gain_meters: 456340.0
-  elevation_loss_meters: 394346.0
-  activities_with_elevation: 6936
+  duration_seconds: 19531351.19
+  duration_hours: 5425.38
+  distance_meters: 69107332.43
+  distance_kilometers: 69107.33
+  calories: 2627447.0
+  elevation_gain_meters: 459994.0
+  elevation_loss_meters: 397353.0
+  activities_with_elevation: 7007
   max_elevation_in_activity: 2808.0
   min_elevation_in_activity: 1.0
 daily_counts:
-  "2025-11-02": 5
-  "2025-11-03": 2
-  "2025-11-04": 2
-  "2025-11-05": 3
-  "2025-11-06": 3
-  "2025-11-07": 2
-  "2025-11-09": 1
-  "2025-11-10": 2
-  "2025-11-11": 3
-  "2025-11-12": 3
-  "2025-11-13": 1
-  "2025-11-14": 3
-  "2025-11-15": 2
-  "2025-11-16": 2
-  "2025-11-17": 4
-  "2025-11-18": 2
-  "2025-11-19": 3
-  "2025-11-20": 2
-  "2025-11-21": 2
-  "2025-11-22": 4
-  "2025-11-23": 2
-  "2025-11-24": 1
-  "2025-11-25": 3
-  "2025-11-26": 2
-  "2025-11-27": 1
-  "2025-11-28": 3
-  "2025-11-29": 2
-  "2025-11-30": 2
-  "2025-12-01": 1
   "2025-12-02": 1
   "2025-12-03": 1
   "2025-12-04": 3
@@ -854,13 +825,43 @@ daily_counts:
   "2026-10-31": 3
   "2026-11-01": 2
   "2026-11-02": 5
+  "2026-11-03": 3
+  "2026-11-04": 2
+  "2026-11-05": 2
+  "2026-11-06": 1
+  "2026-11-07": 1
+  "2026-11-08": 2
+  "2026-11-09": 5
+  "2026-11-10": 3
+  "2026-11-11": 2
+  "2026-11-12": 3
+  "2026-11-13": 2
+  "2026-11-14": 2
+  "2026-11-15": 6
+  "2026-11-16": 3
+  "2026-11-17": 3
+  "2026-11-18": 1
+  "2026-11-19": 1
+  "2026-11-20": 2
+  "2026-11-21": 2
+  "2026-11-22": 1
+  "2026-11-23": 3
+  "2026-11-24": 2
+  "2026-11-25": 2
+  "2026-11-26": 2
+  "2026-11-27": 2
+  "2026-11-28": 2
+  "2026-11-29": 3
+  "2026-11-30": 4
+  "2026-12-01": 2
+  "2026-12-02": 2
 yearly_stats:
   - year: "2026"
-    count: 782
-    distance: 3662565.5
-    duration: 1853504.24
-    calories: 156351.0
-    elevation_gain: 31439
+    count: 853
+    distance: 4050808.48
+    duration: 2030710.35
+    calories: 173756.0
+    elevation_gain: 35093
   - year: "2025"
     count: 826
     distance: 4297487.61
