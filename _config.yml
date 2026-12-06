@@ -1,7 +1,10 @@
 ---
 name: bds.run
 url: https://bds.run
-author: "Benjamin Dos Santos"
+lang: fr_FR
+author:
+  name: "Benjamin Dos Santos"
+  twitter: benjamin_ds
 email: "benjamin[dot]dossantos[at]gmail[dot]com"
 timezone: Europe/Paris
 markdown: kramdown
@@ -15,17 +18,27 @@ exclude:
   - LICENSE
   - README.md
   - Rakefile
+  - _scripts
   - docker-compose.yml
+  - jampack.config.js
+  - mise.toml
   - node_modules
+  - package.json
+  - package-lock.json
+  - rungap-export.csv
+  - strava-oauth-token
+  - tmp
+  - vendor
+  - "%.gz"
 plugins:
   - jekyll-feed
   - jekyll-redirect-from
   - jekyll-seo-tag
   - jekyll-sitemap
 permalink: /:year/:month/:day/:title.html
-google_verify: "J4i94TW6V0a5ka7ZluORmLjmPWkMZNm67tOjXuDyB0I"
 twitter:
   username: benjamin_ds
+  card: summary
 social:
   name: Benjamin Dos Santos
   links:

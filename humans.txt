@@ -2,7 +2,7 @@
 ---
 
 /* TEAM */
-Creator: {{ site.author }}
+Creator: {{ site.author.name | default: site.author }}
 Contact: {{ site.email }}
 Twitter: @{{ site.twitter.username }}
 Location: {{ site.timezone }}
@@ -21,5 +21,5 @@ Debian : https://www.debian.org/
 /* SITE */
 Last update: {{ site.time | date: '%F' }}
 Standards: HTML5, CSS3
-Components: Picoss
+Components: Pico CSS
 Software: Jekyll, Vim, Git, Mac OS X
