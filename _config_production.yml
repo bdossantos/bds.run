@@ -1,11 +1,3 @@
 ---
-assets:
-  compress:
-    css: true
-    js: true
-  cdn:
-    baseurl: false
-    destination: "/assets"
-    url: https://bds.run
 lsi: false
 future: false
