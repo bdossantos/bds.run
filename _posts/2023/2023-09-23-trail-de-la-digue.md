@@ -33,7 +33,7 @@ Voilà, vous savez tout.
 
 ### Ma course
 
-{% include strava_embed.md id='8936984585' %}
+{% include strava_embed.md id='9905230200' %}
 
 <!--
 vim:spell spelllang=fr

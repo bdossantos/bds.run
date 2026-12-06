@@ -1,6 +1,6 @@
 ---
 layout: post
-title: TansAubrac 50K
+title: TransAubrac 50K
 description: Compte rendu de ma TransAubrac 50K
 category: compétition
 country: France
