@@ -1,77 +1,107 @@
 <!DOCTYPE html>
-<html class="no-js">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     {% seo %}
 
-    <!-- Cosmetic -->
-    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
-    <meta name="theme-color" content="#ffffff">
+    <!-- Icons & Manifest -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#13171f" media="(prefers-color-scheme: dark)" />
 
-    <!-- Prefetch -->
-    <link rel="dns-prefetch" href="https://bds.run" />
-    <link rel="dns-prefetch" href="https://www.strava.com" />
+    {% if content contains 'strava-embed-placeholder' %}
     <link rel="dns-prefetch" href="https://strava-embeds.com" />
-    <link
-      rel="dns-prefetch"
-      href="https://fonts.googleapis.com"
-      data-proofer-ignore
-    />
-
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {% endif %}
 
     {% feed_meta %}
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/assets/css/pico.min.css" />
     <link rel="stylesheet" href="/assets/css/custom.css" />
+    {% if page.leaflet %}
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    {% endif %}
+    <script src="/assets/js/theme.js" defer></script>
   </head>
   <body>
-    <main class="container">
-      <header>
-        <hgroup>
-          <h1>
-            <a href="/">bds.run</a>
-          </h1>
-          <i>Carnet d'entrainement, récits de course, etc …</i>
+    <header class="container site-header">
+      <hgroup>
+        <h1>
+          <a href="/">bds.run</a>
+        </h1>
+        <p>Carnet d'entrainement, récits de course, etc…</p>
+      </hgroup>
 
-          <nav>
-            <ul>
-              {% for link in site.links %}
-              <li>
-                <b><a href="{{ link.url }}">{{ link.title }}</a></b>
-              </li>
-              {% endfor %}
-            </ul>
-          </nav>
-        </hgroup>
-      </header>
+      <nav aria-label="Navigation principale">
+        <ul>
+          {% for link in site.links %}
+          {% assign is_current = false %}
+          {% if page.url == link.url %}
+            {% assign is_current = true %}
+          {% elsif link.url == '/' and page.url == '/index.html' %}
+            {% assign is_current = true %}
+          {% endif %}
+          <li>
+            <a href="{{ link.url }}"{% if is_current %} aria-current="page"{% endif %}><strong>{{ link.title }}</strong></a>
+          </li>
+          {% endfor %}
+        </ul>
+        <ul>
+          <li>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="theme-toggle"
+              aria-label="Changer de thème"
+              title="Changer de thème"
+            >
+              <span aria-hidden="true" id="theme-toggle-icon">◐</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-      <main>{{ content }}</main>
+    <main class="container">{{ content }}</main>
 
-      <footer>
-        <hr />
-        <center>
-          <small class="secondary">© {{ site.time | date: "%Y" }} bds.run</small>
-        </center>
-      </footer>
-    </main>
+    <footer class="container site-footer">
+      <hr />
+      <small class="secondary">
+        © {{ site.time | date: "%Y" }} bds.run · <a href="/atom.xml">Flux RSS</a>
+      </small>
+    </footer>
   </body>
 </html>
