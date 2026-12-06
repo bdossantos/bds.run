@@ -3,9 +3,10 @@ name: CI
 
 on:
   push:
-  #branches: [master]
   pull_request:
-  #branches: [master]
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -24,6 +25,8 @@ jobs:
           key: jampack-${{ github.run_id }}
           restore-keys: |
             jampack
+      - name: Test
+        run: ruby _scripts/test_activity_summary.rb
       - name: Build
         run: |
           env JEKYLL_ENV=production bundle exec rake build
