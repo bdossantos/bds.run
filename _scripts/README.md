@@ -40,35 +40,44 @@ rake generate_activity_summary
 The generated YAML file (`_data/activity_summary.yml`) contains:
 
 ```yaml
-generated_at: "2025-07-28 20:50:30 UTC"
-total_activities: 6916
+activity_type_details:
+  Cycling:
+    count: 3199
+    total_duration: 7508537.25
+    total_distance: 41809254.35
+    total_calories: 921128.0
+    total_elevation_gain: 169878.0
+    avg_duration: 2347.15
+    avg_distance: 13094.04
+    avg_calories: 308.69
+    avg_elevation_gain: 57.61
+  # ... more activity types
 date_range:
   earliest: "2009-02-07"
-  latest: "2025-07-28"
-  span_days: 6015
-by_activity_type:
-  Cycling:
-    count: 2936
-    total_duration: 6881814.59
-    total_distance: 38732841.35
-    total_calories: 796507.0
-    avg_duration: 2343.94
-    avg_distance: 13219.4
-    avg_calories: 292.62
-  # ... more activity types
+  latest: "2026-12-02"
+  span_days: 6507
+  active_days: 3867
+streaks:
+  current_days: 389
+  current_start: "2025-11-09"
+  current_end: "2026-12-02"
+  longest_days: 389
+  longest_start: "2025-11-09"
+  longest_end: "2026-12-02"
 totals:
-  duration_hours: 4084.75
-  distance_kilometers: 58239.12
-  calories: 2372545.0
-  elevation_gain_meters: 1234567.0
+  duration_hours: 5425.38
+  distance_kilometers: 69107.33
+  calories: 2627447.0
+  elevation_gain_meters: 459994.0
 monthly_trends:
-  "2025-07": { count: 72, total_duration: 150718.12, ... }
-  # ... more months
-recent_activity:
+  "2026-12": { count: 4, total_duration: 8458.33, ... }
+  # ... last 12 months
+recent_summary:
   last_30_days:
-    count: 72
-    avg_per_day: 2.4
-    # ... more stats
+    count: 76
+    avg_per_day: 2.53
+    # ... 30-day window anchored to latest activity date
+total_activities: 8148
 ```
 
 ## Input CSV Format
