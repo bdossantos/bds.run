@@ -1,5 +1,17 @@
-<ul>
-  {% for post in site.related_posts limit:4 %}
-  <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-  {% endfor %}
-</ul>
+{% assign primary_category = page.categories | first %}
+{% assign related = site.categories[primary_category] | where_exp: "p", "p.url != page.url" %}
+{% if related and related.size > 0 %}
+<footer>
+  <section>
+    <h4>Sur le même thème :</h4>
+    <ul>
+      {% for post in related limit:4 %}
+      <li>
+        <a href="{{ post.url }}">{{ post.title }}</a>
+        <small class="secondary">({{ post.date | date: "%d/%m/%Y" }})</small>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+</footer>
+{% endif %}

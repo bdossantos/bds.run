@@ -1,11 +1,11 @@
-<section>
-  <figure>
-    <img
-      class="ctr img-thumbnail"
-      src="/assets/images/{{ include.photo }}"
-      alt="Photo of {{ page.title }}"
-      loading="lazy"
-      data-proofer-ignore
-    />
-  </figure>
-</section>
+<figure class="post-photo">
+  <img
+    src="/assets/images/{{ include.photo }}"
+    alt="Photo de {{ page.title | escape }}"
+    loading="lazy"
+    decoding="async"
+  />
+  {% if include.caption %}
+  <figcaption>{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>

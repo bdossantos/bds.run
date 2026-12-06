@@ -5,21 +5,29 @@ description: Carnet d'entrainement, récits de course, photos de course.
 ---
 
 {% for post in site.posts limit:8 %}
-<section>
+<section class="post-preview">
   <hgroup>
     <h2>
-      <a itemprop="name" href="{{ post.url }}">{{ post.title }}</a>
+      <a href="{{ post.url }}">{{ post.title }}</a>
     </h2>
     <p>
-      <time pubdate datetime="{{ post.date | date: '%Y-%m-%d' }}">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">
         {{ post.date | date: "%d/%m/%Y" }}
       </time>
-      {% for category in post.categories %}
-      {% unless forloop.first %} · {% endunless %}{{ category }}
-      {% endfor %}
+      {%- if post.categories.size > 0 %} · {{ post.categories | join: ' · ' }}{% endif -%}
     </p>
   </hgroup>
-  <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+  {% if post.distance or post.elevation or post.time %}
+  <p class="post-metrics">
+    {%- if post.country_emoji %}{{ post.country_emoji }} {% endif -%}
+    {%- if post.distance %}{{ post.distance }}{% endif -%}
+    {%- if post.elevation and post.elevation != 'n/a' %} · {{ post.elevation }} D+{% endif -%}
+    {%- if post.time %} · {{ post.time | remove: ' h:m:s' | remove: ' h:m' }}{% endif -%}
+  </p>
+  {% endif %}
+  {% unless post.categories contains 'entrainement' %}
+  <p>{{ post.excerpt | strip_html | strip | truncatewords: 30 }}</p>
+  {% endunless %}
 </section>
 {% endfor %}
 

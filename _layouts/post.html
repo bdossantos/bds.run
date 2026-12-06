@@ -7,43 +7,48 @@ layout: default
     <hgroup>
       <h2>{{ page.title }}</h2>
       <p>
-        <time pubdate datetime="{{ page.date | date: '%Y-%m-%d' }}">
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
           {{ page.date | date: "%d/%m/%Y" }}
         </time>
-        - {{ page.categories | join: ', ' }}
+        {%- if page.categories.size > 0 %} · {{ page.categories | join: ', ' }}{% endif -%}
         {% assign words = content | strip_html | number_of_words %}
         {% assign reading_minutes = words | divided_by: 200 | at_least: 1 %}
-        - <small class="secondary">{{ reading_minutes }} min de lecture</small>
+        · <small class="secondary">{{ reading_minutes }} min de lecture</small>
       </p>
     </hgroup>
+    {% if page.categories contains 'compétition' %}
+    {% if page.distance or page.elevation or page.time %}
+    <p class="post-metrics">
+      {%- if page.country_emoji %}{{ page.country_emoji }} {% endif -%}
+      {%- if page.distance %}{{ page.distance }}{% endif -%}
+      {%- if page.elevation and page.elevation != 'n/a' %} · {{ page.elevation }} D+{% endif -%}
+      {%- if page.time %} · {{ page.time | remove: ' h:m:s' | remove: ' h:m' }}{% endif -%}
+      {%- if page.rank %} · #{{ page.rank }}{% endif -%}
+    </p>
+    {% endif %}
+    {% endif %}
   </header>
 
   <section>{{ content }}</section>
 </article>
 
 {% if page.previous or page.next %}
-<nav>
+<nav aria-label="Navigation entre articles" class="post-nav">
   <ul>
-    <li>
-      {% if page.previous %}
+    {% if page.previous %}
+    <li class="post-nav-prev">
       <a href="{{ page.previous.url }}" rel="prev">← {{ page.previous.title }}</a>
-      {% endif %}
     </li>
-    <li>
-      {% if page.next %}
+    {% endif %}
+  </ul>
+  <ul>
+    {% if page.next %}
+    <li class="post-nav-next">
       <a href="{{ page.next.url }}" rel="next">{{ page.next.title }} →</a>
-      {% endif %}
     </li>
+    {% endif %}
   </ul>
 </nav>
 {% endif %}
 
-{% if site.related_posts and site.related_posts.size > 0 %}
-<footer>
-  <section>
-    <h4>Sur le même thème :</h4>
-
-    {% include related_posts.html %}
-  </section>
-</footer>
-{% endif %}
+{% include related_posts.html %}

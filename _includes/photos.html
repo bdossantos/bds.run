@@ -1,13 +1,10 @@
 {% for i in (1..include.count) %}
-<section>
-  <figure>
-    <img
-      class="ctr img-thumbnail"
-      src="/assets/images/{{ include.photos | append: '-' | append: i | append: '.jpg' }}"
-      alt="Photo of {{ page.title }} #{{ i }}"
-      loading="lazy"
-      data-proofer-ignore
-    />
-  </figure>
-</section>
+<figure class="post-photo">
+  <img
+    src="/assets/images/{{ include.photos | append: '-' | append: i | append: '.jpg' }}"
+    alt="Photo de {{ page.title | escape }} #{{ i }}"
+    loading="lazy"
+    decoding="async"
+  />
+</figure>
 {% endfor %}
