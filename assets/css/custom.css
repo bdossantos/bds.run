@@ -1,14 +1,116 @@
-/* Shared styles used across stats.md, index.md and post layout. */
+/* Shared minimalist styles for bds.run (Pico CSS v2 tokens). */
+
+.site-header {
+  padding-bottom: 0.5rem;
+}
+
+.site-header nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.35rem;
+}
+
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--pico-muted-border-color);
+  color: var(--pico-color);
+  padding: 0.25rem 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1;
+  margin: 0;
+  width: auto;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  border-color: var(--pico-primary);
+  color: var(--pico-primary);
+  background: transparent;
+}
+
+.site-footer {
+  text-align: center;
+}
+
+/* Home & Post typography */
+
+.post-metrics {
+  color: var(--pico-muted-color);
+  font-size: 0.9rem;
+  margin-top: -0.25rem;
+}
+
+.post-nav {
+  margin: 2rem 0;
+  gap: 1rem;
+}
+
+.post-photo {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.post-photo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--pico-border-radius);
+}
+
+.post-photo figcaption {
+  margin-top: 0.5rem;
+  color: var(--pico-muted-color);
+  font-size: 0.85rem;
+}
+
+/* Archives */
+
+.archive-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.archive-filter {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  width: auto;
+  margin: 0;
+}
+
+.archive-years {
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.archive-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.archive-list li {
+  margin-bottom: 0.45rem;
+}
+
+.archive-list time {
+  font-variant-numeric: tabular-nums;
+  color: var(--pico-muted-color);
+  margin-right: 0.6rem;
+  font-size: 0.9rem;
+}
+
+/* Stats dashboard */
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 1rem;
-  margin: 2rem 0;
+  margin: 1.5rem 0 2rem 0;
 }
 
 .stats-grid-wide {
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
 .stats-grid-records {
@@ -19,14 +121,15 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
-  margin: 2rem 0;
+  margin: 1.5rem 0 2rem 0;
   align-items: start;
 }
 
 .stat-card {
-  background: var(--pico-background-color);
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
   padding: 1rem;
-  border-radius: 0.25rem;
+  border-radius: var(--pico-border-radius);
   text-align: center;
 }
 
@@ -36,7 +139,7 @@
 
 .stat-card h4,
 .stat-card h5 {
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.4rem 0;
   color: var(--pico-primary);
 }
 
@@ -44,45 +147,68 @@
   margin: 0;
 }
 
-.progress-track {
-  background: var(--pico-muted-border-color);
-  border-radius: 0.25rem;
-  overflow: hidden;
-  height: 0.5rem;
+.stat-progress {
+  margin-top: 0.75rem;
 }
 
-.progress-track-lg {
-  height: 1.5rem;
-  margin: 0.25rem 0;
+.stat-progress progress {
+  margin-bottom: 0.25rem;
 }
 
-.progress-fill {
-  background: var(--pico-primary);
-  height: 100%;
+.muted-caption {
+  color: var(--pico-muted-color);
 }
 
-.progress-fill-label {
-  height: 100%;
+.yoy-progress {
+  margin: 1rem 0 2rem 0;
+}
+
+.yoy-progress-row {
+  margin-bottom: 0.75rem;
+}
+
+.yoy-progress-row progress {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+.chart-block {
+  margin: 1.5rem 0 2rem 0;
+}
+
+/* Activity heatmap */
+
+.heatmap-scroll {
+  overflow-x: auto;
+  margin: 1.5rem 0 0.6rem 0;
+}
+
+.heatmap-months {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  gap: 2px;
+  padding-left: 18px;
+  margin-bottom: 4px;
+  font-size: 10px;
+  line-height: 1;
+  color: var(--pico-muted-color);
 }
 
-.progress-fill-label small {
-  color: var(--pico-primary-inverse);
-  font-weight: bold;
+.heatmap-month-slot {
+  width: 12px;
+  flex-shrink: 0;
+  overflow: visible;
+  white-space: nowrap;
 }
 
 .heatmap-wrapper {
   display: flex;
-  gap: 1px;
-  overflow-x: auto;
+  gap: 2px;
 }
 
 .heatmap-day-labels {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
   margin-right: 4px;
   justify-content: space-around;
 }
@@ -90,22 +216,63 @@
 .heatmap-day-label {
   width: 12px;
   height: 12px;
-  font-size: 8px;
+  font-size: 9px;
   line-height: 12px;
   text-align: center;
-  color: var(--pico-color);
+  color: var(--pico-muted-color);
 }
 
 .heatmap-week {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
 }
 
 .heatmap-cell {
   width: 12px;
   height: 12px;
   border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.heatmap-cell-empty {
+  background: transparent;
+}
+
+.heatmap-level-0 {
+  background: var(--pico-muted-border-color);
+}
+
+.heatmap-level-1 {
+  background: rgba(16, 149, 193, 0.3);
+}
+
+.heatmap-level-2 {
+  background: rgba(16, 149, 193, 0.55);
+}
+
+.heatmap-level-3 {
+  background: rgba(16, 149, 193, 0.8);
+}
+
+.heatmap-level-4 {
+  background: rgba(16, 149, 193, 1);
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-bottom: 1.5rem;
+  color: var(--pico-muted-color);
+}
+
+.race-map {
+  height: 400px;
+  border-radius: var(--pico-border-radius);
+  margin: 1.5rem 0 2rem 0;
+  z-index: 0;
 }
 
 .visually-hidden {
@@ -122,17 +289,25 @@
 
 @media (max-width: 768px) {
   .stats-grid-2col {
-    grid-template-columns: 1fr !important;
-  }
-
-  .stats-grid-2col table {
-    overflow-x: auto;
-    display: block;
+    grid-template-columns: 1fr;
   }
 
   .heatmap-cell,
   .heatmap-day-label {
-    width: 8px;
-    height: 8px;
+    width: 9px;
+    height: 9px;
+  }
+
+  .heatmap-month-slot {
+    width: 9px;
+  }
+
+  .heatmap-months {
+    padding-left: 15px;
+  }
+
+  .heatmap-day-label {
+    font-size: 7px;
+    line-height: 9px;
   }
 }

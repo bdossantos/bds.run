@@ -1,0 +1,13 @@
+{%- assign raw = include.value | append: "" -%}
+{%- assign parts = raw | split: "." -%}
+{%- assign int_part = parts[0] -%}
+{%- assign dec_part = parts[1] -%}
+{%- assign digits = int_part | split: "" -%}
+{%- assign len = digits | size -%}
+{%- for d in digits -%}
+  {%- assign remaining = len | minus: forloop.index0 -%}
+  {%- assign mod = remaining | modulo: 3 -%}
+  {%- if forloop.index0 > 0 and mod == 0 and d != "-" -%}&nbsp;{%- endif -%}
+  {{- d -}}
+{%- endfor -%}
+{%- if dec_part and dec_part != "0" -%}.{{ dec_part }}{%- endif -%}

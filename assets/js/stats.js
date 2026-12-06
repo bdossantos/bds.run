@@ -11,17 +11,89 @@
     return;
   }
 
-  var primaryColor = getComputedStyle(document.documentElement).getPropertyValue('--pico-primary').trim() || '#1095c1';
-  var textColor = getComputedStyle(document.documentElement).getPropertyValue('--pico-color').trim() || '#333';
-  var gridColor = getComputedStyle(document.documentElement).getPropertyValue('--pico-muted-border-color').trim() || '#e0e0e0';
+  var chartInstances = [];
 
-  if (window.Chart) {
-    Chart.defaults.color = textColor;
-    Chart.defaults.borderColor = gridColor;
+  function getThemeColors() {
+    var styles = getComputedStyle(document.documentElement);
+    return {
+      text: styles.getPropertyValue('--pico-color').trim() || '#333',
+      grid: styles.getPropertyValue('--pico-muted-border-color').trim() || '#e0e0e0'
+    };
   }
 
-  // Lazily instantiate charts only once they are about to enter the viewport,
-  // so below-the-fold charts don't compete with the initial page render.
+  function applyChartThemeDefaults() {
+    if (!window.Chart) return;
+    var colors = getThemeColors();
+    Chart.defaults.color = colors.text;
+    Chart.defaults.borderColor = colors.grid;
+  }
+
+  function refreshChartThemes() {
+    if (!window.Chart) return;
+    var colors = getThemeColors();
+    Chart.defaults.color = colors.text;
+    Chart.defaults.borderColor = colors.grid;
+
+    chartInstances.forEach(function (chart) {
+      if (chart.options && chart.options.plugins && chart.options.plugins.legend && chart.options.plugins.legend.labels) {
+        chart.options.plugins.legend.labels.color = colors.text;
+      }
+      if (chart.options && chart.options.scales) {
+        Object.keys(chart.options.scales).forEach(function (axisKey) {
+          var axis = chart.options.scales[axisKey];
+          if (axis.ticks) axis.ticks.color = colors.text;
+          if (axis.title) axis.title.color = colors.text;
+          if (axis.grid) axis.grid.color = colors.grid;
+        });
+      }
+      chart.update('none');
+    });
+  }
+
+  applyChartThemeDefaults();
+  window.addEventListener('themechange', refreshChartThemes);
+
+  function parseLocalDate(isoDate) {
+    if (!isoDate || typeof isoDate !== 'string') return null;
+    var parts = isoDate.split('-');
+    if (parts.length !== 3) return null;
+    var date = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    return isNaN(date.getTime()) ? null : date;
+  }
+
+  function localDateKey(date) {
+    var year = date.getFullYear();
+    var month = String(date.getMonth() + 1).padStart(2, '0');
+    var day = String(date.getDate()).padStart(2, '0');
+    return year + '-' + month + '-' + day;
+  }
+
+  function formatFrenchDate(date) {
+    var day = String(date.getDate()).padStart(2, '0');
+    var month = String(date.getMonth() + 1).padStart(2, '0');
+    return day + '/' + month + '/' + date.getFullYear();
+  }
+
+  function renderRelativeLastActivity() {
+    var el = document.getElementById('last-activity-relative');
+    if (!el) return;
+    var latest = parseLocalDate(el.getAttribute('data-latest-date') || data.latestDate);
+    if (!latest) return;
+
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
+    var diffDays = Math.floor((today - latest) / 86400000);
+    var formatted = formatFrenchDate(latest);
+
+    if (diffDays <= 0) {
+      el.textContent = "Dernière activité aujourd'hui (" + formatted + ')';
+    } else if (diffDays === 1) {
+      el.textContent = 'Dernière activité hier (' + formatted + ')';
+    } else {
+      el.textContent = 'Dernière activité il y a ' + diffDays + ' jours (' + formatted + ')';
+    }
+  }
+
   function whenVisible(el, callback) {
     if (!el) return;
     if (!('IntersectionObserver' in window)) {
@@ -42,12 +114,13 @@
   function renderYearlyChart() {
     var el = document.getElementById('yearlyChart');
     if (!el || !window.Chart) return;
+    applyChartThemeDefaults();
     var years = (data.yearlyStats || []).slice().reverse();
     var yearlyLabels = years.map(function (y) { return String(y.year); });
     var yearlyDistance = years.map(function (y) { return Math.round(y.distance / 1000); });
     var yearlyCount = years.map(function (y) { return y.count; });
 
-    new Chart(el, {
+    chartInstances.push(new Chart(el, {
       type: 'bar',
       data: {
         labels: yearlyLabels,
@@ -84,12 +157,13 @@
           y1: { type: 'linear', position: 'right', title: { display: true, text: 'Activités' }, beginAtZero: true, grid: { drawOnChartArea: false } }
         }
       }
-    });
+    }));
   }
 
   function renderPieChart() {
     var el = document.getElementById('activityPieChart');
     if (!el || !window.Chart) return;
+    applyChartThemeDefaults();
     var types = Object.keys(data.activityTypeDetails || {}).filter(function (key) {
       return data.activityTypeDetails[key].count > 10;
     });
@@ -113,7 +187,7 @@
       'rgba(158, 158, 158, 0.8)'
     ];
 
-    new Chart(el, {
+    chartInstances.push(new Chart(el, {
       type: 'doughnut',
       data: {
         labels: pieLabels,
@@ -129,12 +203,13 @@
           legend: { position: 'bottom', labels: { boxWidth: 12, padding: 8, font: { size: 11 } } }
         }
       }
-    });
+    }));
   }
 
   function renderMonthlyChart() {
     var el = document.getElementById('monthlyChart');
     if (!el || !window.Chart) return;
+    applyChartThemeDefaults();
     var monthlyTrends = data.monthlyTrends || {};
     var months = Object.keys(monthlyTrends).map(function (key) {
       return [key, monthlyTrends[key]];
@@ -143,7 +218,7 @@
     var monthlyDistance = months.map(function (m) { return Math.round((m[1].total_distance / 1000) * 10) / 10; });
     var monthlyElevation = months.map(function (m) { return Math.round(m[1].total_elevation_gain); });
 
-    new Chart(el, {
+    chartInstances.push(new Chart(el, {
       type: 'line',
       data: {
         labels: monthlyLabels,
@@ -179,49 +254,7 @@
           y1: { type: 'linear', position: 'right', title: { display: true, text: 'Dénivelé (m)' }, beginAtZero: true, grid: { drawOnChartArea: false } }
         }
       }
-    });
-  }
-
-  // Returns the current run of consecutive days (ending today or yesterday)
-  // that have at least one recorded activity.
-  function localDateKey(date) {
-    var year = date.getFullYear();
-    var month = String(date.getMonth() + 1).padStart(2, '0');
-    var day = String(date.getDate()).padStart(2, '0');
-    return year + '-' + month + '-' + day;
-  }
-
-  function computeCurrentStreak(dailyCounts) {
-    var streak = 0;
-    var day = new Date();
-    day.setHours(0, 0, 0, 0);
-
-    // Allow the streak to still count if today has no activity yet.
-    var key = localDateKey(day);
-    if (!dailyCounts[key]) {
-      day.setDate(day.getDate() - 1);
-    }
-
-    while (true) {
-      key = localDateKey(day);
-      if (!dailyCounts[key]) break;
-      streak += 1;
-      day.setDate(day.getDate() - 1);
-    }
-    return streak;
-  }
-
-  function renderStreak() {
-    var el = document.getElementById('streak-stat');
-    var summaryEl = document.getElementById('streak-summary');
-    var dailyCounts = data.dailyCounts || {};
-    var streak = computeCurrentStreak(dailyCounts);
-    if (el) {
-      el.textContent = streak + (streak > 1 ? ' jours' : ' jour');
-    }
-    if (summaryEl) {
-      summaryEl.textContent = 'Série de jours actifs en cours : ' + streak + (streak > 1 ? ' jours.' : ' jour.');
-    }
+    }));
   }
 
   function renderHeatmap() {
@@ -229,18 +262,29 @@
     if (!heatmapEl) return;
     var dailyCounts = data.dailyCounts || {};
 
-    var today = new Date();
-    var startDate = new Date(today);
+    // Anchor the 365-day window on the latest recorded activity date so there
+    // are no misleading blank columns between monthly CSV exports.
+    var endDate = parseLocalDate(data.latestDate) || new Date();
+    endDate.setHours(0, 0, 0, 0);
+
+    var startDate = new Date(endDate);
     startDate.setDate(startDate.getDate() - 364);
-    // Align to Monday
     var dayOfWeek = startDate.getDay();
     var mondayOffset = dayOfWeek === 0 ? -6 : 1 - dayOfWeek;
     startDate.setDate(startDate.getDate() + mondayOffset);
+
+    var scrollContainer = document.createElement('div');
+    scrollContainer.className = 'heatmap-scroll';
+
+    var monthsRow = document.createElement('div');
+    monthsRow.className = 'heatmap-months';
 
     var wrapper = document.createElement('div');
     wrapper.className = 'heatmap-wrapper';
 
     var weekDays = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+    var monthNames = ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Juin', 'Juil', 'Aoû', 'Sep', 'Oct', 'Nov', 'Déc'];
+
     var dayLabels = document.createElement('div');
     dayLabels.className = 'heatmap-day-labels';
     for (var wd = 0; wd < 7; wd++) {
@@ -252,88 +296,72 @@
     wrapper.appendChild(dayLabels);
 
     var current = new Date(startDate);
-    while (current <= today) {
+    var lastLabeledMonth = -1;
+    var weekIndex = 0;
+
+    while (current <= endDate) {
+      var weekStart = new Date(current);
+      var weekMonth = weekStart.getMonth();
+      var monthSlot = document.createElement('div');
+      monthSlot.className = 'heatmap-month-slot';
+      if (weekMonth !== lastLabeledMonth && (weekIndex > 0 || weekStart.getDate() <= 7)) {
+        monthSlot.textContent = monthNames[weekMonth];
+        lastLabeledMonth = weekMonth;
+      }
+      monthsRow.appendChild(monthSlot);
+
       var week = document.createElement('div');
       week.className = 'heatmap-week';
       for (var d = 0; d < 7; d++) {
         var cell = document.createElement('div');
         cell.className = 'heatmap-cell';
-        if (current > today) {
-          week.appendChild(cell);
+        if (current > endDate) {
+          cell.classList.add('heatmap-cell-empty');
         } else {
           var key = localDateKey(current);
           var count = dailyCounts[key] || 0;
-          var color;
-          if (count === 0) color = gridColor;
-          else if (count === 1) color = 'rgba(16, 149, 193, 0.3)';
-          else if (count === 2) color = 'rgba(16, 149, 193, 0.55)';
-          else if (count <= 4) color = 'rgba(16, 149, 193, 0.8)';
-          else color = 'rgba(16, 149, 193, 1)';
-          cell.title = key + ': ' + count + ' activité(s)';
-          cell.style.background = color;
-          week.appendChild(cell);
+          var level;
+          if (count === 0) level = 0;
+          else if (count === 1) level = 1;
+          else if (count === 2) level = 2;
+          else if (count <= 4) level = 3;
+          else level = 4;
+          cell.classList.add('heatmap-level-' + level);
+          cell.title = formatFrenchDate(current) + ' : ' + count + (count > 1 ? ' activités' : ' activité');
         }
+        week.appendChild(cell);
         current.setDate(current.getDate() + 1);
       }
       wrapper.appendChild(week);
+      weekIndex += 1;
     }
 
-    heatmapEl.replaceChildren(wrapper);
-  }
+    scrollContainer.appendChild(monthsRow);
+    scrollContainer.appendChild(wrapper);
 
-  function renderRaceMap() {
-    var mapEl = document.getElementById('race-map');
-    var racesData = data.races;
-    if (!mapEl || !window.L || !racesData || !racesData.features) return;
-
-    var map = L.map(mapEl).setView([46.5, 2.5], 4);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      maxZoom: 18
-    }).addTo(map);
-
-    var bounds = [];
-    var distances = racesData.features
-      .map(function (f) { return f.properties['Distance (km)'] || 0; })
-      .filter(function (d) { return d > 0; });
-    var maxDist = Math.max.apply(null, distances) || 100;
-
-    racesData.features.forEach(function (feature) {
-      var coords = feature.geometry.coordinates;
-      if (!coords || coords[0] === null || coords[1] === null) return;
-      var lat = coords[1];
-      var lng = coords[0];
-      var props = feature.properties;
-      var dist = props['Distance (km)'] || 0;
-      var radius = 5 + (dist / maxDist) * 15;
-      var popup = '<strong>' + (props['Race name'] || '') + '</strong><br>' +
-                  (props['Date'] ? props['Date'].split(' ')[0] : '') + '<br>' +
-                  (props['Distance (km)'] ? props['Distance (km)'] + ' km' : '') +
-                  (props['Total elevation gain (m)'] ? ' · D+ ' + props['Total elevation gain (m)'] + 'm' : '');
-      L.circleMarker([lat, lng], {
-        radius: radius,
-        fillColor: primaryColor,
-        color: '#fff',
-        weight: 2,
-        opacity: 1,
-        fillOpacity: 0.85
-      }).addTo(map)
-        .bindPopup(popup)
-        .bindTooltip(props['Race name'] || '', { direction: 'top', offset: [0, -radius] });
-      bounds.push([lat, lng]);
-    });
-    if (bounds.length > 0) {
-      map.fitBounds(bounds, { padding: [30, 30] });
+    var legend = document.createElement('div');
+    legend.className = 'heatmap-legend';
+    var less = document.createElement('small');
+    less.textContent = 'Moins';
+    legend.appendChild(less);
+    for (var lvl = 0; lvl <= 4; lvl++) {
+      var swatch = document.createElement('span');
+      swatch.className = 'heatmap-cell heatmap-level-' + lvl;
+      legend.appendChild(swatch);
     }
+    var more = document.createElement('small');
+    more.textContent = 'Plus';
+    legend.appendChild(more);
+
+    heatmapEl.replaceChildren(scrollContainer, legend);
   }
 
   // Above (or near) the fold: render immediately.
-  renderStreak();
+  renderRelativeLastActivity();
   renderHeatmap();
 
-  // Below the fold: defer until each element is about to be scrolled into view.
+  // Below the fold: defer until each chart is about to enter the viewport.
   whenVisible(document.getElementById('yearlyChart'), renderYearlyChart);
   whenVisible(document.getElementById('activityPieChart'), renderPieChart);
   whenVisible(document.getElementById('monthlyChart'), renderMonthlyChart);
-  whenVisible(document.getElementById('race-map'), renderRaceMap);
 })();
