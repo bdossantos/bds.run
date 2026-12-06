@@ -7,6 +7,7 @@ redirect_from:
   - /about.html
 permalink: /cv.html
 cover: 2016/11/MR65-3.jpg
+leaflet: true
 ---
 
 ## CV Sportif
@@ -21,7 +22,7 @@ cover: 2016/11/MR65-3.jpg
 {% if current_month < birth_month %}{% assign age = age | minus: 1 %}{% endif %}
 Benjamin Dos Santos, {{ age }} ans, chausse du 42½, modeste routard reconverti à l'ultra trail.
 
-❤️ J'aime bien  : le Fartlek, les côtes, le zéro drop, les moutons Mérino, faire
+❤️ J'aime bien : le Fartlek, les côtes, le zéro drop, les moutons Mérino, faire
 du vélo, voyager, le saumon, le minimalisme.
 
 💔 J'aime pas trop : courir en ville, les descentes trop techniques, les filtres
@@ -29,75 +30,52 @@ snapchat, les foulées d'instagrameuses.
 
 ### Compétitions
 
-{% assign year = 2013 %}
+{% assign race_year = "" %}
 {% for post in site.categories["compétition"] %}
-  {% capture thisyear %}
-    {{ post.date | date: '%Y' }}
-  {% endcapture %}
-  {% if year != thisyear %}
-  {% assign year=thisyear %}
+  {% assign thisyear = post.date | date: "%Y" %}
+  {% if race_year != thisyear %}
+    {% unless race_year == "" %}
+</ul>
+    {% endunless %}
+    {% assign race_year = thisyear %}
 <h4>{{ thisyear }}</h4>
+<ul>
   {% endif %}
-
-  {{ post.country_emoji | append: ' ' }}[{{ post.title }}]({{ post.url }}) - <i>{{ post.distance }}, {{ post.elevation }}, {{ post.time }}</i>
+  <li>{{ post.country_emoji }} <a href="{{ post.url }}">{{ post.title }}</a> — <i>{{ post.distance }}, {{ post.elevation }}, {{ post.time }}</i></li>
 {% endfor %}
+</ul>
 
 #### 2009 à 2014
 
 Principalement des courses sur route, dont entre autre les [10km Paris centre](https://www.10kmpariscentre.com/),
 [10km de Reims](https://www.runinreims.com/fr), [10km l'Equipe](https://www.10km.lequipe.fr/),
 [20km de Paris](https://www.20kmparis.com), [Paris-Versailles](https://www.parisversailles.com),
-[Sedan-Charleville](#), [Semi-Marathon de Paris](https://www.semideparis.com) [...]
+Sedan-Charleville, [Semi-Marathon de Paris](https://www.semideparis.com) [...]
 
-#### Map
+#### Carte des courses
 
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-<div id="races-map" style="height: 400px; width: 100%;"></div>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script>
-  (function () {
-    var map = L.map('races-map').setView([20, 10], 2);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 18
-    }).addTo(map);
-    fetch('https://raw.githubusercontent.com/bdossantos/bds.run/master/_data/races.geojson')
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        L.geoJSON(data, {
-          filter: function (feature) {
-            return feature.geometry &&
-              feature.geometry.coordinates &&
-              feature.geometry.coordinates[0] !== null &&
-              feature.geometry.coordinates[1] !== null;
-          },
-          pointToLayer: function (feature, latlng) {
-            return L.circleMarker(latlng, { radius: 6, color: '#fc4c02', fillColor: '#fc4c02', fillOpacity: 0.8 });
-          },
-          onEachFeature: function (feature, layer) {
-            if (feature.properties && feature.properties['Race name']) {
-              layer.bindPopup(feature.properties['Race name']);
-            }
-          }
-        }).addTo(map);
-      })
-      .catch(function (err) {
-        console.error('Failed to load races GeoJSON:', err);
-      });
-  })();
-</script>
+<div id="races-map" class="race-map" data-race-map="cv-races-payload" role="region" aria-label="Carte des courses effectuées"></div>
+<script id="cv-races-payload" type="application/json">{{ site.data.races | jsonify }}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="/assets/js/race-map.js" defer></script>
 
 ### Index de performance ITRA*
 
+<div class="overflow-auto" markdown="1">
+
 Distance category           | General   | Half Marathon | 50K   | 50M   |
 :---------------------------|:----------|:--------------|:------|:------|
-ITRA Performance Index	    |	598       | 598           | 421   | 421   |
-Best ITRA Score             |	616       | 616           | 534   | 0     |
-Races Finished              | 19/20	    | 6/6           | 7/7   | 0/0   |
+ITRA Performance Index      | 598       | 598           | 421   | 421   |
+Best ITRA Score             | 616       | 616           | 534   | 0     |
+Races Finished              | 19/20     | 6/6           | 7/7   | 0/0   |
+
+</div>
 
 _* [International Trail Running Association][ITRA] — données statiques, voir le [profil live](https://itra.run/RunnerSpace/DOS.SANTOS.Benjamin/557280) pour les chiffres à jour._
 
 ### Références chronométriques
+
+<div class="overflow-auto" markdown="1">
 
 **Distance**  | **Temps**   | **Course**                        | **Année**
 :-------------|:------------|:----------------------------------|:--------------
@@ -110,6 +88,8 @@ Marathon      | N/A         | N/A                               | N/A
 50Km          | 6:29:44     | [Ecotrail Reykjavik 82 Km][50k]   | 2018
 100Km         | 13:25:00    | [Ecotrail Reykjavik 82 Km][100k]  | 2018
 
+</div>
+
 ### Formations
 
 #### 2010 - 2012
@@ -120,7 +100,8 @@ courir.
 
 ### Me contacter
 
-* [Site personnel][bds]
+* [GitHub][github]
+* [LinkedIn][linkedin]
 * [Twitter][twitter]
 * [Strava][strava]
 
@@ -132,7 +113,8 @@ courir.
 [100k]: {% post_url /2018/2018-07-06-ecotrail-reykjavik-82km %}
 [ASPTT]: https://asptt08.athle.com/
 [ITRA]: https://itra.run/RunnerSpace/DOS.SANTOS.Benjamin/557280
-[bds]: https://bds.run
+[github]: https://github.com/bdossantos
+[linkedin]: https://www.linkedin.com/in/benjaminds
 [twitter]: https://twitter.com/benjamin_ds
 [strava]: https://www.strava.com/athletes/6925704
 
