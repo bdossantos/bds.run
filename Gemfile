@@ -2,16 +2,10 @@
 
 source 'https://rubygems.org'
 
-gem 'classifier-reborn'
 gem 'html-proofer', '~> 5.2'
-gem 'image_optim'
-gem 'image_optim_pack'
-gem "jekyll"
-gem 'mini_magick'
+gem 'jekyll'
 gem 'rake'
 gem 'sass-embedded'
-gem 'strava-ruby-client'
-gem 'uglifier'
 
 group :jekyll_plugins do
   gem 'jekyll-compose'

@@ -8,7 +8,7 @@ site by Benjamin Dos Santos. It is a static website powered by
 
 ## Prerequisites
 
-- [Ruby](https://www.ruby-lang.org/) 3.4
+- [Ruby](https://www.ruby-lang.org/) 4.0
 - [Bundler](https://bundler.io/)
 - [Node.js](https://nodejs.org/) and npm
 
@@ -39,14 +39,14 @@ The build output goes to `_build/`.
 
 ### Rake tasks
 
-| Task                         | Description                              |
-| ---------------------------- | ---------------------------------------- |
-| `rake jekyll_build`          | Build the site with Jekyll               |
-| `rake minify_html`           | Minify all HTML files                    |
-| `rake gzip_all`              | GZip HTML, CSS, and JS files             |
-| `rake check_html`            | Check for broken internal links          |
-| `rake build`                 | Full build (all of the above)            |
-| `rake generate_activity_summary` | Regenerate activity summary from CSV |
+| Task                             | Description                              |
+| -------------------------------- | ---------------------------------------- |
+| `rake jekyll_build`              | Build the site with Jekyll               |
+| `rake minify_html`               | Minify all HTML files                    |
+| `rake check_html`                | Check for broken internal links & images |
+| `rake test`                      | Run activity summary unit tests          |
+| `rake build`                     | Full build (build, minify, verify)       |
+| `rake generate_activity_summary` | Regenerate activity summary from CSV     |
 
 ## Testing
 
