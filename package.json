@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "dependencies": {
     "@picocss/pico": "^2.1.1",
-    "html-minifier": "5.4.2"
+    "html-minifier": "5.5.2"
   },
   "devDependencies": {
     "@divriots/jampack": "^0.35.0"
