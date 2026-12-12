@@ -2,6 +2,9 @@
 
 export default {
   css: {
-    inline_critical_css: true,
+    // Disabled because critters@0.0.22 reads stylesheets via Promise.all and
+    // appends deferred <link> tags in completion order, randomly placing
+    // custom.css before pico.min.css.
+    inline_critical_css: false,
   },
 };

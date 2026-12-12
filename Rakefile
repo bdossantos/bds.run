@@ -75,6 +75,20 @@ task :check_html do
       disable_external: true
     }
   ).run
+
+  puts '--> Check stylesheet order'
+  bad_order = Dir.glob("#{BUILD_DIR}/**/*.html").select do |path|
+    html = File.read(path)
+    sheets = html.scan(/<link\b[^>]*>/i).map do |tag|
+      next unless tag.match?(/\brel=["']?stylesheet\b/i)
+
+      tag[%r{\bhref=["']?(/assets/css/[^"'\s>]+)}i, 1]
+    end.compact
+    pico_idx = sheets.index('/assets/css/pico.min.css')
+    custom_idx = sheets.index('/assets/css/custom.css')
+    pico_idx && custom_idx && pico_idx > custom_idx
+  end
+  raise "Reversed stylesheet order in: #{bad_order.join(', ')}" unless bad_order.empty?
 end
 
 desc 'Fix files permissions'
