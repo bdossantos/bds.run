@@ -5,6 +5,7 @@ require 'html-proofer'
 
 BUILD_DIR = '_build'
 NPM = ENV.fetch('NPM', 'npm')
+NODE = ENV.fetch('NODE', 'node')
 JAMPACK = './node_modules/.bin/jampack'
 JEKYLL_ENV = ENV['JEKYLL_ENV'] || 'development'
 
@@ -38,8 +39,12 @@ end
 
 desc 'npm install'
 task :npm_install do
-  puts '--> Grab front-end packages with npm'
-  run_command([NPM, 'install'])
+  if ENV['CI'] == 'true' && Dir.exist?('node_modules')
+    puts '--> Skipping npm install (installed via npm ci in CI)'
+  else
+    puts '--> Grab front-end packages with npm'
+    run_command([NPM, 'install'])
+  end
 end
 
 desc 'Minify all html'
@@ -99,11 +104,16 @@ task :fix_files_permissions do
   end
 end
 
-desc 'Run Ruby script tests'
+desc 'Run Ruby script tests and JS syntax checks'
 task :test do
-  puts '--> Running tests'
+  puts '--> Running Ruby tests'
   run_command(['ruby', '_scripts/test_activity_summary.rb'])
   run_command(['ruby', '_scripts/test_race_tracks.rb'])
+
+  puts '--> Checking JS syntax'
+  Dir.glob('assets/js/*.js').sort.each do |js_file|
+    run_command([NODE, '--check', js_file])
+  end
 end
 
 desc 'Full build task'
