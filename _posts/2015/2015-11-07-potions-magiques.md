@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Potions magiques
-description: Hydratation avant, pendant et après l'effort
+description: "Recettes maison de boissons d'effort et de récupération (Ti'citron au thé oolong, Sang de vikings, shots Banana split) pour s'hydrater naturellement en course."
 category: recettes
 ---
 

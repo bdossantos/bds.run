@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2025
-description: Bilan sportif du mois de mars 2025
+description: "Entraînement de mars 2025 : 262,9 km, 1 757 m D+ et 28h17 (course à pied, vélo et commute)."
 category: entrainement
 distance: 262.9 km
 elevation: 1757 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Consistency
-description: La régularité.
+description: "Citation d'entraînement : sur le long terme, la régularité bat toujours l'intensité ponctuelle."
 category: citation
 ---
 

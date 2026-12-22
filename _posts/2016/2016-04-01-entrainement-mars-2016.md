@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2016
-description: Bilan sportif du mois de mars 2016
+description: "Entraînement de mars 2016 : 174,1 km, 2 755 m D+ et 15h57 d'activités sportives."
 category: entrainement
 ---
 

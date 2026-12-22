@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juillet 2016
-description: Bilan sportif du mois de juillet 2016
+description: "Entraînement de juillet 2016 : 97,2 km, 301 m D+ et 7h50 d'activités sportives."
 category: entrainement
 ---
 

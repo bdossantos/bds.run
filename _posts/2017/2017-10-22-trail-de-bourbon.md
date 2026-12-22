@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Trail de Bourbon - DNF
-description: Mon premier trail s'est soldé par un DNF
+description: "Récit de mon Trail de Bourbon à La Réunion (DNF après 63 km et 4 076 m D+) : jambes solides en montée, descentes ruinées par un souci de semelles, trace GPS."
 category: compétition
 image: assets/2017/10/TDB-3.jpg
 country: France

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2014
-description: Bilan entrainements juin 2014
+description: "Entraînement de juin 2014 : 101,7 km, 95 m D+ et 8h26 d'activités sportives."
 category: entrainement
 ---
 

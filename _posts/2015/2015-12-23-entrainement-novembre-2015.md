@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2015
-description: Bilan sportif du mois de novembre 2015
+description: "Entraînement de novembre 2015 : 3,3 km et 19 min d'activités sportives."
 category: entrainement
 ---
 

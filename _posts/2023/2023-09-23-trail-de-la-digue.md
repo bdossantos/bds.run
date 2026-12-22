@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Trail de la digue
-description: Compte rendu de mon trail de la digue
+description: "Trail de la digue 54 km entre Nantes et Montaigu (600 m D+, 5h19) : départ rapide sans bornes, eau gazeuse au ravito et trois traversées de rivière, trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

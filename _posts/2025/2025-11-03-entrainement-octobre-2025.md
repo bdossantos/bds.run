@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2025
-description: Bilan sportif du mois d'octobre 2025
+description: "Entraînement d'octobre 2025 : 426,5 km, 2 981 m D+ et 36h00 (course à pied, vélo et commute)."
 category: entrainement
 distance: 426.5 km
 elevation: 2981 m

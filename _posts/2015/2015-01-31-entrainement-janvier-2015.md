@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2015
-description: Bilan sportif du mois de janvier 2015
+description: "Entraînement de janvier 2015 : 33,8 km, 15 m D+ et 3h01 d'activités sportives."
 category: entrainement
 ---
 

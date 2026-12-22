@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Trail des Forts
-description: Mon premier trail des Forts de Besançon
+description: "Trail des Forts de Besançon 48 km (2 400 m D+, 7h30) : pluie non-stop, froid et descentes transformées en patinoire, avec trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

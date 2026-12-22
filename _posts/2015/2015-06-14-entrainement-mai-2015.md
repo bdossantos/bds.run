@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2015
-description: Bilan sportif du mois de mai 2015
+description: "Entraînement de mai 2015 : 22 km et 1h55 d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2014
-description: Bilan sportif du mois de décembre 2014
+description: "Entraînement de décembre 2014 : 70 km, 659 m D+ et 6h23 d'activités sportives."
 category: entrainement
 ---
 

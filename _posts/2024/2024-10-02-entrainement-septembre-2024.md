@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2024
-description: Bilan sportif du mois de septembre 2024
+description: "Entraînement de septembre 2024 : 197,4 km, 1 507 m D+ et 24h00 (course à pied, vélo et commute)."
 category: entrainement
 distance: 197.4 km
 elevation: 1507 m

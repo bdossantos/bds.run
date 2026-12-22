@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement decembre 2024
-description: Bilan sportif du mois de decembre 2024
+description: "Entraînement de decembre 2024 : 320,5 km, 2 394 m D+ et 24h13 (course à pied, vélo et commute)."
 category: entrainement
 distance: 320.5 km
 elevation: 2394 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2025
-description: Bilan sportif du mois de février 2025
+description: "Entraînement de février 2025 : 368,3 km, 2 860 m D+ et 30h11 (course à pied, vélo et commute)."
 category: entrainement
 distance: 368.3 km
 elevation: 2860 m

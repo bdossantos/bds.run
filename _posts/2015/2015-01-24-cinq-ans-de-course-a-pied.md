@@ -2,7 +2,7 @@
 layout: post
 title: Cinq ans de course à pied
 category: entrainement
-description: Rétrospective sur cinq années de course à pied
+description: "Rétrospective de mes cinq premières années de course à pied : débuts avec une paire à 50 €, progression, blessures et transition vers le trail."
 ---
 
 Cela fait plus de cinq ans que je cours régulièrement.

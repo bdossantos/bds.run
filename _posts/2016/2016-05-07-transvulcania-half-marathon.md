@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Transvulcania - Half Marathon
-description: Transvulcania half marathon
+description: "Enchaînement sur le Semi-Marathon de la Transvulcania (24 km, 2 075 m D+ en 3h30, 72e) sur sable et roche volcanique à La Palma, photos et trace GPS."
 category: compétition
 image: assets/2016/05/transvulcania-5.jpg
 country: Espagne

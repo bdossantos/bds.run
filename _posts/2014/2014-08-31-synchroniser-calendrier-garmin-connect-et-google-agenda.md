@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Synchroniser votre calendrier Garmin connect avec Google Calendar"
-description: "Récupérer automatiquement votre plan d'entrainement dans Google Calendar"
+description: "Astuce pour synchroniser automatiquement son plan d'entraînement Garmin Connect avec Google Calendar, avec retour sur les délais de mise à jour."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2024
-description: Bilan sportif du mois de février 2024
+description: "Entraînement de février 2024 : 383,6 km, 3 969 m D+ et 32h37 (course à pied, vélo et commute)."
 category: entrainement
 distance: 383.6 km
 elevation: 3969 m

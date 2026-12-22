@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2025
-description: Bilan sportif du mois de mai 2025
+description: "Entraînement de mai 2025 : 389,8 km, 2 750 m D+ et 34h24 (course à pied, vélo et commute)."
 category: entrainement
 distance: 389.8 km
 elevation: 2750 m

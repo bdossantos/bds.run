@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ecotrail Oslo - 30 km
-description: Mon Ecotrail d'Oslo, 30km
+description: "Ecotrail d'Oslo 30 km en Norvège (600 m D+, 2h37, 45e/448) malgré 1 km de détour hors parcours — données de course et trace GPS."
 category: compétition
 country: Norvège
 country_emoji: 🇳🇴

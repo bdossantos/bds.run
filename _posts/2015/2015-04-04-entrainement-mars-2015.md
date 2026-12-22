@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2015
-description: Bilan sportif du mois de mars 2015
+description: "Entraînement de mars 2015 : 4,1 km et 23 min d'activités sportives."
 category: entrainement
 ---
 

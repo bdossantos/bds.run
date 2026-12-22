@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Paris-Versailles
-description: Mon Paris-Versailles 2013
+description: "Récit de mon Paris-Versailles 2013 (16 km en 1h12) : montée de la côte des Gardes, course aux sensations et arrivée face au château en prépa de Sedan-Charleville."
 category: courses
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2016
-description: Bilan sportif du mois de septembre 2016
+description: "Entraînement de septembre 2016 : 269,2 km, 4 563 m D+ et 23h02 d'activités sportives."
 category: entrainement
 ---
 

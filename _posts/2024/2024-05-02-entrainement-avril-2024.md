@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2024
-description: Bilan sportif du mois d'avril 2024
+description: "Entraînement d'avril 2024 : 133,2 km, 2 148 m D+ et 23h43 (course à pied, vélo et commute)."
 category: entrainement
 distance: 133.2 km
 elevation: 2148 m

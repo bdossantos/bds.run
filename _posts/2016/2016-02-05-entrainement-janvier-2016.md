@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2016
-description: Bilan sportif du mois de janvier 2016
+description: "Entraînement de janvier 2016 : 69,1 km et 5h39 d'activités sportives."
 category: entrainement
 ---
 

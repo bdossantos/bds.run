@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2015
-description: Bilan sportif du mois d'octobre 2015
+description: "Entraînement d'octobre 2015 : 84,5 km, 2 587 m D+ et 11h03 d'activités sportives."
 category: entrainement
 ---
 

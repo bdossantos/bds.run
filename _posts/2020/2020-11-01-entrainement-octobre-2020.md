@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2020
-description: Bilan sportif du mois d'octobre 2020
+description: "Entraînement d'octobre 2020 : 847 km, 2 564 m D+ et 49h50 (course à pied, vélo et commute)."
 category: entrainement
 distance: 847 km
 elevation: 2564 m

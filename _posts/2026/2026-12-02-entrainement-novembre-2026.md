@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2026
-description: Bilan sportif du mois de novembre 2026
+description: "Entraînement de novembre 2026 : 383,9 km, 3 650 m D+ et 37h46 (course à pied, vélo et commute)."
 category: entrainement
 distance: 383.9 km
 elevation: 3650 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2018
-description: Bilan sportif du mois d'août 2018
+description: "Entraînement d'août 2018 : 394,3 km, 3 828 m D+ et 22h46 (course à pied et vélo)."
 category: entrainement
 distance: 394.3 km
 elevation: 3828 m

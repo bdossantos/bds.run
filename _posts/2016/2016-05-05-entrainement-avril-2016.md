@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2016
-description: Bilan sportif du mois de avril 2016
+description: "Entraînement d'avril 2016 : 86,3 km, 530 m D+ et 6h58 d'activités sportives."
 category: entrainement
 ---
 

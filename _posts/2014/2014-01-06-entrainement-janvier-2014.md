@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2014
-description: Mon plan d'entrainement de janvier 2014
+description: "Plan d'entraînement de janvier 2014 : reprise structurée et séances hebdomadaires de début d'année."
 category: entrainement
 ---
 

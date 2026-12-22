@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mad'Trail KV
-description: Compte rendu de mon Mad'Trail KV
+description: "Mad'Trail Kilomètre Vertical à Valmorel (3 km, 1 000 m D+, 1h18) : départ malade, explosion, pause et second souffle sur la fin, avec trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2022
-description: Bilan sportif du mois d'avril 2022
+description: "Entraînement d'avril 2022 : 806,4 km, 3 979 m D+ et 43h35 (course à pied, vélo et commute)."
 category: entrainement
 distance: 806.4 km
 elevation: 3979 m

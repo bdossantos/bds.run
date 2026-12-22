@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2021
-description: Bilan sportif du mois de mars 2021
+description: "Entraînement de mars 2021 : 379,5 km, 1 108 m D+ et 22h32 (course à pied, vélo et commute)."
 category: entrainement
 distance: 379.5 km
 elevation: 1108 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juillet 2015
-description: Bilan sportif du mois de juillet 2015
+description: "Entraînement de juillet 2015 : 70,6 km, 125 m D+ et 6h02 d'activités sportives."
 category: entrainement
 ---
 

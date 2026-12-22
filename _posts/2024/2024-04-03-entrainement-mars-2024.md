@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2024
-description: Bilan sportif du mois de mars 2024
+description: "Entraînement de mars 2024 : 242,5 km, 2 983 m D+ et 23h23 (course à pied, vélo et commute)."
 category: entrainement
 distance: 242.5 km
 elevation: 2983 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2018
-description: Bilan sportif du mois de juin 2018
+description: "Entraînement de juin 2018 : 362 km, 3 949 m D+ et 20h45 (course à pied et vélo)."
 category: entrainement
 ---
 

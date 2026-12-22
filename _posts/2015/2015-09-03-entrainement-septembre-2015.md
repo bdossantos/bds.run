@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2015
-description: Bilan sportif du mois de septembre 2015
+description: "Entraînement de septembre 2015 : 75 km, 517 m D+ et 6h24 d'activités sportives."
 category: entrainement
 ---
 

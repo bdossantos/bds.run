@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2014
-description: Bilan entrainements octobre 2014
+description: "Entraînement d'octobre 2014 : 125,4 km, 625 m D+ et 10h19 d'activités sportives."
 category: entrainement
 ---
 

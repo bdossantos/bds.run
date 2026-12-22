@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2017
-description: Bilan sportif du mois d'octobre 2017
+description: "Entraînement d'octobre 2017 : 101,2 km, 4 851 m D+ (course à pied et vélo)."
 category: entrainement
 ---
 

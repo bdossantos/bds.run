@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ecotrail de Paris 30 km
-description: Reprise de la compétition avec l'Ecotrail de Paris 30K
+description: "Reprise sur l'Ecotrail de Paris 30 km (575 m D+, 2h25, 76e) : objectif 2h20 freiné par une douleur au genou et une erreur de parcours, avec trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

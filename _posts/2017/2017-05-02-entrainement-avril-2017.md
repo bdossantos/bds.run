@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2017
-description: Bilan sportif du mois d'avril 2017
+description: "Entraînement d'avril 2017 : 418,1 km, 3 916 m D+ et 33h49 d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2021
-description: Bilan sportif du mois de décembre 2021
+description: "Entraînement de décembre 2021 : 801,4 km, 2 758 m D+ et 40h43 (course à pied, vélo et commute)."
 category: entrainement
 distance: 801.4 km
 elevation: 2758 m

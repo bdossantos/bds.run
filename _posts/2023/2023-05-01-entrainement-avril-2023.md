@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2023
-description: Bilan sportif du mois d'avril 2023
+description: "Entraînement d'avril 2023 : 767,9 km, 6 973 m D+ et 58h17 (course à pied, vélo et commute)."
 category: entrainement
 distance: 767.9 km
 elevation: 6973 m

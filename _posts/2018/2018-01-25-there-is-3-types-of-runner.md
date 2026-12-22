@@ -1,7 +1,7 @@
 ---
 layout: post
 title: There is 3 types of runner
-description: A story about injury
+description: "Citation de coureur : les trois types de runners face à la blessure — celui qui est blessé, celui qui récupère et celui qui va bientôt l'être."
 category: citation
 ---
 

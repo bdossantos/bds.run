@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mes premiers 20 Km de Paris'
-description: 'Récit de course : mes 20 Km de Paris 2014'
+description: "Récit de mes premiers 20 km de Paris (1h20'35, 15 km en 1h00'11) : gestion d'allure solide autour de 4'00/km et détail complet des temps au kilomètre."
 category: courses
 ---
 

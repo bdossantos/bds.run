@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ecotrail Stockholm 45 km
-description: Mon Ecotrail de Stockholm
+description: "Ecotrail Stockholm 45 km en Suède (1 200 m D+, 4h52, 16e) : chaleur, crampes sur les 10 derniers kilomètres et petit détour, avec trace GPS."
 category: compétition
 image: assets/2017/06/ST-2.jpg
 country: Suède

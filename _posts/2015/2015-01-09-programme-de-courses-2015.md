@@ -2,7 +2,7 @@
 layout: post
 title: Programme 2015
 category: entrainement
-description: Mon programme de courses pour la saison 2015
+description: "Calendrier envisagé pour la saison 2015 : défi distance sur l'Eco-Trail de Paris 30 km, Foulées de Clichy, Lyon Urban Trail et l'Ardéchois Trail."
 image: assets/2015/01/ardechois_trail.jpg
 ---
 

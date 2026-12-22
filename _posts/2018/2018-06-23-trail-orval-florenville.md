@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Trail d'Orval de Florenville 19 km
-description: Trail d'Orval de Florenville 19 km
+description: "Trail d'Orval de Florenville 20 km en Belgique (800 m D+, 1h48, 28e) : départ prudent sur une gêne à l'ischio et bonnes sensations, avec trace GPS."
 category: compétition
 country: Belgique
 country_emoji: 🇧🇪

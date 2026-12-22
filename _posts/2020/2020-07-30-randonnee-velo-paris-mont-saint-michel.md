@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Randonnée à vélo : Paris-Mont Saint-Michel'
-description: Bilan sportif du mois de décembre 2019
+description: "Premier voyage à vélo en solo : 1 000 km en 5 jours de Paris à Longeville-sur-Mer puis au Mont-Saint-Michel (avec une étape de 195 km), bilan et matériel."
 category: cycling
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2019
-description: Bilan sportif du mois de mars 2019
+description: "Entraînement de mars 2019 : 570,8 km, 6 666 m D+ et 38h20 (course à pied et vélo)."
 category: entrainement
 distance: 570.8 km
 elevation: 6666 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ecotrail Reykjavik 82 km
-description: Compte rendu de mon Reykjavik 82 Km
+description: "Ecotrail Reykjavik en Islande : 82 km prévus transformés en premier 101 km (1 886 m D+, 13h31, 13e) entre balisage joueur et paysages islandais, trace GPS."
 category: compétition
 country: Iceland
 country_emoji: 🇮🇸

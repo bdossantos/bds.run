@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2021
-description: Bilan sportif du mois de février 2021
+description: "Entraînement de février 2021 : 419,3 km, 845 m D+ et 25h38 (course à pied, vélo et commute)."
 category: entrainement
 distance: 419.3 km
 elevation: 845 m

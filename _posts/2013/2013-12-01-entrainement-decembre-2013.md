@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2013
-description: Mon plan d'entrainement de décembre 2013
+description: "Plan d'entraînement de décembre 2013 : détail des séances semaine par semaine pour clôturer la saison."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2016
-description: Bilan sportif du mois de août 2016
+description: "Entraînement d'août 2016 : 180,9 km, 1 690 m D+ et 13h21 d'activités sportives."
 category: entrainement
 ---
 

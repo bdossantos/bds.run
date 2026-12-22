@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juillet 2021
-description: Bilan sportif du mois de juillet 2021
+description: "Entraînement de juillet 2021 : 998,9 km, 4 472 m D+ et 50h15 (course à pied, vélo et commute)."
 category: entrainement
 distance: 998.9 km
 elevation: 4472 m

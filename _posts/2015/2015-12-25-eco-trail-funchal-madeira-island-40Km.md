@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Eco-Trail Funchal-Madeira Island 40 km
-description: Récit de mon Funchal-Madeira Island 40 km
+description: "Première édition de l'Eco-Trail Funchal-Madeira 40 km (3 200 m D+, 6h58) : parcours technique à Madère, tendinite du fascia lata, photos et trace GPS."
 category: compétition
 image: assets/2015/12/eco-trail-funchal-madeira-island-40-4.jpg
 country: Portugal

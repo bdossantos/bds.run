@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2014
-description: Bilan entrainements août 2014
+description: "Entraînement d'août 2014 : 108 km, 27 m D+ et 9h13 d'activités sportives."
 category: entrainement
 ---
 

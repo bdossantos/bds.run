@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2025
-description: Bilan sportif du mois de novembre 2025
+description: "Entraînement de novembre 2025 : 306,8 km, 2 689 m D+ et 35h26 (course à pied, vélo et commute)."
 category: entrainement
 distance: 306.8 km
 elevation: 2689 m

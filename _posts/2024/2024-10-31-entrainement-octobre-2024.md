@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2024
-description: Bilan sportif du mois d'octobre 2024
+description: "Entraînement d'octobre 2024 : 224,3 km, 2 020 m D+ et 25h16 (course à pied, vélo et commute)."
 category: entrainement
 distance: 224.3 km
 elevation: 2020 m

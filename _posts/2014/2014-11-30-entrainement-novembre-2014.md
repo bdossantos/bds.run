@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2014
-description: Bilan entrainements novembre 2014
+description: "Entraînement de novembre 2014 : 102,5 km, 100 m D+ et 9h22 d'activités sportives."
 category: entrainement
 ---
 

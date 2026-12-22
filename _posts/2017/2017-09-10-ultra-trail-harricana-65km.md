@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ultra-Trail Harricana 65 km
-description: Mon UTHC 65
+description: "Récit de l'Ultra-Trail Harricana 65 km au Québec (2 000 m D+, 8h36, 69e) : terrain détrempé et sentiers techniques au Canada, avec trace GPS et profil."
 category: compétition
 country: Canada
 country_emoji: 🇨🇦

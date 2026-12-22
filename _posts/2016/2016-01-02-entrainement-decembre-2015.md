@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2015
-description: Bilan sportif du mois de décembre 2015
+description: "Entraînement de décembre 2015 : 36,6 km et 3h34 d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2014
-description: Bilan entrainements de mars 2014
+description: "Entraînement de mars 2014 : 64,6 km, 294 m D+ et 5h38 d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mes 10 Km l'Equipe 2014
-description: Compte rendu de mes 10 Km l'Equipe
+description: "Compte rendu des 10 km L'Équipe 2014 (41'00 officiel) : galère aux Halles avant le départ, bonnes sensations de reprise et Garmin un peu à la ramasse."
 category: courses
 ---
 

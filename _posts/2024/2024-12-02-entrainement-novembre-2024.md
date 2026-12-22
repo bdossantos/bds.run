@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2024
-description: Bilan sportif du mois de novembre 2024
+description: "Entraînement de novembre 2024 : 358,5 km, 4 336 m D+ et 26h32 (course à pied, vélo et commute)."
 category: entrainement
 distance: 358.5 km
 elevation: 4336 m

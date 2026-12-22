@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2023
-description: Bilan sportif du mois de mars 2023
+description: "Entraînement de mars 2023 : 590,2 km, 2 325 m D+ et 39h15 (course à pied, vélo et commute)."
 category: entrainement
 distance: 590.2 km
 elevation: 2325 m

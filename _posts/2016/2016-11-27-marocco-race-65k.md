@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Morocco Race 65K
-description: Ma Morocco Race 65K 2016
+description: "Inscription de dernière minute sur la Morocco Race 65K dans l'Atlas (2 875 m D+, 9h33, 29e) : récit, photos et trace GPS."
 category: compétition
 image: assets/2016/11/MR65-3.jpg
 country: Maroc
