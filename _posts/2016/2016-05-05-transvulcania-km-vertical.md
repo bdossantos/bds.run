@@ -45,6 +45,6 @@ dénivelé.
 Magnifique course, avec une fin de parcours très technique et escarpé. A
 refaire, mais avec une meilleure préparation et sans sac à dos ...
 
-{% include strava_embed.md id='566719309' %}
+{% include race_activity.html id='2016-05-05-transvulcania-km-vertical' %}
 
 [1]: https://transvulcania.info/events-item/km-v/

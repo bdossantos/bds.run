@@ -16,4 +16,4 @@ me fera perdre pas mal de temps (manque de technique).
 
 ### Ma course
 
-{% include strava_embed.md id='1176431872' %}
+{% include race_activity.html id='2017-09-10-ultra-trail-harricana-65km' %}

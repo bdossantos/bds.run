@@ -37,11 +37,9 @@ Les moins :
 	car dès le départ j'ai eu des crampes d'estomac : eau trop froide ?
 - Manque de grip dans les portions grasses
 
-<!--
 ### Ma course
 
-{% include strava_embed.md id='6315194967' %}
--->
+{% include race_activity.html id='2022-12-03-saintexpress' %}
 
 <!--
 vim:spell spelllang=fr

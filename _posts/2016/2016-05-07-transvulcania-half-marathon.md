@@ -31,7 +31,7 @@ pouvais mieux faire. Je termine 72 / 468.
 
 ### Ma course
 
-{% include strava_embed.md id='568110091' %}
+{% include race_activity.html id='2016-05-07-transvulcania-half-marathon' %}
 
 ### Photos
 

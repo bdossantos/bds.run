@@ -28,7 +28,7 @@ l'eau + sucre. Côté solide je me suis contenté de bananes chopés aux ravitos
 
 36 sur 200 et quelques finisher.
 
-{% include strava_embed.md id='752344313' %}
+{% include race_activity.html id='2016-10-22-cappadocia-trail-60k' %}
 
 ### Photos
 

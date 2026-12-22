@@ -26,7 +26,7 @@ jobs:
           restore-keys: |
             jampack
       - name: Test
-        run: ruby _scripts/test_activity_summary.rb
+        run: bundle exec rake test
       - name: Build
         run: |
           env JEKYLL_ENV=production bundle exec rake build

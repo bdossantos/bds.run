@@ -23,7 +23,7 @@ Le détail de ma course est sur [Strava][2].
 
 Maintenant place à la récupération, la saison va être chargée.
 
-{% include strava_embed.md id='520826081' %}
+{% include race_activity.html id='2016-03-19-ecotrail-de-paris-30km' %}
 
 [1]: https://www.traildeparis.com/
 [2]: https://www.strava.com/athletes/6925704

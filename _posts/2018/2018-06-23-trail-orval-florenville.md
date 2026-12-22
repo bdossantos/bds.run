@@ -21,7 +21,7 @@ Merci Florenville, je reviendrai.
 
 ### Ma course
 
-{% include strava_embed.md id='1656948799' %}
+{% include race_activity.html id='2018-06-23-trail-orval-florenville' %}
 
 <!--
 vim:spell spelllang=fr

@@ -19,4 +19,4 @@ saison en Mai sur Kilomètre Vertical et Ultra trail "Moyenne" distance.
 
 ### Ma course
 
-{% include strava_embed.md id='934234360' %}
+{% include race_activity.html id='2017-04-09-marathon-de-paris' %}

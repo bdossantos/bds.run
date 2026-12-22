@@ -21,7 +21,7 @@ Des difficultés à m'alimenter, douleurs à l'estomac et légère déshydratati
 
 ### Ma course
 
-{% include strava_embed.md id='2433911647' %}
+{% include race_activity.html id='2019-06-08-le-trail-du-gevaudan' %}
 
 <!--
 vim:spell spelllang=fr

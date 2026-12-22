@@ -18,7 +18,7 @@ vers la fin.
 
 ### Ma course
 
-{% include strava_embed.md id='1040917318' %}
+{% include race_activity.html id='2017-06-17-ecotrail-stockholm-45km' %}
 
 ### Photos
 

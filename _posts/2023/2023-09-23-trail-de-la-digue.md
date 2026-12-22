@@ -33,7 +33,7 @@ Voilà, vous savez tout.
 
 ### Ma course
 
-{% include strava_embed.md id='9905230200' %}
+{% include race_activity.html id='2023-09-23-trail-de-la-digue' %}
 
 <!--
 vim:spell spelllang=fr

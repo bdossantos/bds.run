@@ -26,10 +26,6 @@
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#13171f" media="(prefers-color-scheme: dark)" />
 
-    {% if content contains 'strava-embed-placeholder' %}
-    <link rel="dns-prefetch" href="https://strava-embeds.com" />
-    {% endif %}
-
     {% feed_meta %}
 
     <script>
@@ -45,8 +41,11 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="/assets/css/pico.min.css" />
-    <link rel="stylesheet" href="/assets/css/custom.css" />
-    {% if page.leaflet %}
+    {% assign has_race_activity = false %}
+    {% if content contains 'data-track-url' %}
+      {% assign has_race_activity = true %}
+    {% endif %}
+    {% if page.leaflet or has_race_activity %}
     <link
       rel="stylesheet"
       href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -54,6 +53,7 @@
       crossorigin=""
     />
     {% endif %}
+    <link rel="stylesheet" href="/assets/css/custom.css" />
     <script src="/assets/js/theme.js" defer></script>
   </head>
   <body>
@@ -103,5 +103,11 @@
         © {{ site.time | date: "%Y" }} bds.run · <a href="/atom.xml">Flux RSS</a>
       </small>
     </footer>
+    {% if has_race_activity %}
+    {% unless page.leaflet %}
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    {% endunless %}
+    <script src="/assets/js/race-activity.js" defer></script>
+    {% endif %}
   </body>
 </html>

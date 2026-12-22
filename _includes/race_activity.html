@@ -1,0 +1,108 @@
+{% assign race = site.data.race_tracks[include.id] %}
+{% if race %}
+<section
+  class="race-activity"
+  data-race-activity="{{ include.id }}"
+  {% if race.has_track and race.track_url %}
+  data-track-url="{{ race.track_url }}"
+  data-race-title="{{ race.title | escape }}"
+  data-default-layer="{{ race.default_layer | default: 'relief' }}"
+  {% endif %}
+  aria-label="Données de course : {{ race.title | escape }}"
+>
+<div class="race-metrics-grid">
+{% if race.metrics.distance_km %}
+<div class="race-metric">
+<strong>{{ race.metrics.distance_km }}&nbsp;km</strong>
+<small>Distance</small>
+</div>
+{% endif %}
+{% if race.metrics.elevation_gain_m %}
+<div class="race-metric">
+<strong>+{% include format_number.html value=race.metrics.elevation_gain_m %}&nbsp;m</strong>
+<small>Dénivelé D+{% if race.metrics.elevation_loss_m %} · -{% include format_number.html value=race.metrics.elevation_loss_m %}&nbsp;m{% endif %}</small>
+</div>
+{% endif %}
+{% if race.metrics.duration_formatted %}
+<div class="race-metric">
+<strong>{{ race.metrics.duration_formatted }}</strong>
+<small>Temps montre</small>
+</div>
+{% endif %}
+{% if race.metrics.avg_pace_formatted %}
+<div class="race-metric">
+<strong>{{ race.metrics.avg_pace_formatted }}</strong>
+<small>Allure{% if race.metrics.avg_speed_kmh %} · {{ race.metrics.avg_speed_kmh }}&nbsp;km/h{% endif %}</small>
+</div>
+{% endif %}
+{% if race.metrics.avg_hr %}
+<div class="race-metric">
+<strong>{{ race.metrics.avg_hr }}&nbsp;bpm</strong>
+<small>FC moy.{% if race.metrics.max_hr %} · max {{ race.metrics.max_hr }}{% endif %}</small>
+</div>
+{% endif %}
+{% if race.metrics.min_elevation_m != nil and race.metrics.max_elevation_m != nil %}
+<div class="race-metric">
+<strong>{% include format_number.html value=race.metrics.min_elevation_m %}–{% include format_number.html value=race.metrics.max_elevation_m %}&nbsp;m</strong>
+<small>Altitude</small>
+</div>
+{% endif %}
+</div>
+{% if race.note %}
+<p class="race-note"><small class="secondary">{{ race.note }}</small></p>
+{% endif %}
+{% if race.has_track and race.track_url %}
+<div class="race-track-map" role="region" aria-label="Tracé GPS de {{ race.title | escape }}"></div>
+{% if race.has_elevation %}
+<div class="race-elevation-wrapper">
+<div class="race-elevation-header">
+<div class="race-elevation-readout" aria-live="polite">
+<small class="secondary">Survolez le profil ou le tracé pour inspecter l'altitude et l'allure</small>
+</div>
+{% if race.has_hr %}
+<button type="button" class="outline secondary race-hr-toggle" data-hr-toggle aria-pressed="false">FC (bpm)</button>
+{% endif %}
+</div>
+<div class="race-elevation" role="img" aria-label="Profil altimétrique de {{ race.title | escape }}"></div>
+</div>
+{% endif %}
+<div class="race-actions">
+<small class="secondary">
+Source : {% if race.source == 'suunto' %}Suunto{% elsif race.source == 'strava_archive' %}Archive Strava{% else %}Trace GPS{% endif %}{% if race.date %} · {{ race.date | date: "%d/%m/%Y" }}{% endif %}
+</small>
+<button type="button" class="outline secondary race-gpx-btn" data-gpx-download disabled>↓ Télécharger GPX</button>
+</div>
+{% endif %}
+{% if race.splits and race.splits.size > 0 %}
+{% assign has_split_hr = false %}
+{% for split in race.splits %}{% if split.avg_hr %}{% assign has_split_hr = true %}{% endif %}{% endfor %}
+<details class="race-splits">
+<summary>Temps de passage (par {{ race.split_distance_km }} km)</summary>
+<div class="overflow-auto">
+<table>
+<thead>
+<tr>
+<th>Portion</th>
+<th>Temps</th>
+<th>Allure</th>
+<th>D+ / D-</th>
+{% if has_split_hr %}<th>FC moy.</th>{% endif %}
+</tr>
+</thead>
+<tbody>
+{% for split in race.splits %}
+<tr>
+<td>{{ split.label }}</td>
+<td>{{ split.duration_formatted | default: "—" }}</td>
+<td>{{ split.pace_formatted | default: "—" }}</td>
+<td>+{{ split.elevation_gain_m | default: 0 }} m / -{{ split.elevation_loss_m | default: 0 }} m</td>
+{% if has_split_hr %}<td>{% if split.avg_hr %}{{ split.avg_hr }} bpm{% else %}—{% endif %}</td>{% endif %}
+</tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+</details>
+{% endif %}
+</section>
+{% endif %}

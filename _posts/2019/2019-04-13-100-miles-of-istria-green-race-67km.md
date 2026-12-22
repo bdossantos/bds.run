@@ -24,7 +24,7 @@ Pas de difficulté à m'alimenter, pas de gros bobos.
 
 ### Ma course
 
-{% include strava_embed.md id='2287591446' %}
+{% include race_activity.html id='2019-04-13-100-miles-of-istria-green-race-67km' %}
 
 <!--
 vim:spell spelllang=fr

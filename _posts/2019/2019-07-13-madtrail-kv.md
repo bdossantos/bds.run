@@ -14,7 +14,7 @@ Malade, explosion complète au début, pause, puis second souffle fin du parcour
 
 ### Ma course
 
-{% include strava_embed.md id='2528160342' %}
+{% include race_activity.html id='2019-07-13-madtrail-kv' %}
 
 <!--
 vim:spell spelllang=fr

@@ -31,7 +31,7 @@ jusqu'à la fin et m’ont évité l’abandon.
 
 ### Ma course
 
-{% include strava_embed.md id='786321977' %}
+{% include race_activity.html id='2016-11-27-marocco-race-65k' %}
 
 ### Photos
 

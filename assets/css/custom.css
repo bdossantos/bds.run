@@ -276,6 +276,392 @@
   z-index: 0;
 }
 
+/* Self-hosted race activity card */
+
+.race-activity {
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1rem;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.race-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.race-metric {
+  background: var(--pico-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 0.65rem 0.75rem;
+  text-align: center;
+}
+
+.race-metric strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--pico-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.race-metric small {
+  color: var(--pico-muted-color);
+  font-size: 0.78rem;
+}
+
+.race-note {
+  margin: 0 0 0.9rem 0;
+}
+
+.race-track-map {
+  height: 380px;
+  border-radius: var(--pico-border-radius);
+  border: 1px solid var(--pico-muted-border-color);
+  margin-bottom: 1rem;
+  z-index: 0;
+}
+
+.race-elevation-wrapper {
+  background: var(--pico-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 0.75rem 0.75rem 0.4rem 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.race-elevation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 1.8rem;
+  margin-bottom: 0.35rem;
+}
+
+.race-elevation-readout {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.race-readout-values {
+  color: var(--pico-color);
+  font-weight: 600;
+}
+
+.race-hr-toggle,
+.race-gpx-btn {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.78rem;
+  line-height: 1.2;
+  margin: 0;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.race-hr-toggle[aria-pressed="true"] {
+  border-color: #e5534b;
+  color: #e5534b;
+}
+
+.race-elevation-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.race-ele-grad-top {
+  stop-color: var(--pico-primary);
+  stop-opacity: 0.35;
+}
+
+.race-ele-grad-bottom {
+  stop-color: var(--pico-primary);
+  stop-opacity: 0.03;
+}
+
+.race-ele-grid {
+  stroke: var(--pico-muted-border-color);
+  stroke-width: 1;
+  stroke-dasharray: 3, 3;
+}
+
+.race-ele-axis-label {
+  fill: var(--pico-muted-color);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.race-ele-line {
+  stroke: var(--pico-primary);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.race-hr-line {
+  stroke: #e5534b;
+  stroke-width: 1.5;
+  stroke-opacity: 0.75;
+  stroke-dasharray: 4, 2;
+}
+
+.race-ele-crosshair {
+  stroke: var(--pico-muted-color);
+  stroke-width: 1;
+  stroke-dasharray: 3, 3;
+}
+
+.race-ele-dot {
+  fill: #ff6b35;
+  stroke: var(--pico-background-color);
+  stroke-width: 2;
+}
+
+.race-hr-dot {
+  fill: #e5534b;
+  stroke: var(--pico-background-color);
+  stroke-width: 1.5;
+}
+
+.race-ele-hitarea {
+  cursor: crosshair;
+}
+
+.race-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.race-splits {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  border-top: 1px solid var(--pico-muted-border-color);
+  padding-top: 0.75rem;
+}
+
+.race-splits summary {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.race-splits table {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Isolate Leaflet controls from Pico CSS v2 [role="button"] & form styles */
+.leaflet-container .leaflet-bar {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.leaflet-container .leaflet-bar a,
+.leaflet-container .leaflet-bar a[role="button"] {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 0;
+  background-color: #ffffff;
+  color: #1f2937;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.leaflet-container .leaflet-bar a:last-child,
+.leaflet-container .leaflet-bar a[role="button"]:last-child {
+  border-bottom: 0;
+}
+
+.leaflet-container .leaflet-bar a:hover,
+.leaflet-container .leaflet-bar a[role="button"]:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.leaflet-container .leaflet-bar a.leaflet-disabled,
+.leaflet-container .leaflet-bar a[role="button"].leaflet-disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.leaflet-container .leaflet-control-layers {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2937;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.leaflet-container .leaflet-control-layers-toggle,
+.leaflet-container .leaflet-control-layers-toggle[role="button"] {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 5px;
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%231f2937' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  box-shadow: none;
+  display: block;
+}
+
+.leaflet-container .leaflet-control-layers-toggle:hover,
+.leaflet-container .leaflet-control-layers-toggle[role="button"]:hover {
+  background-color: #f3f4f6;
+}
+
+.leaflet-container .leaflet-control-layers-expanded {
+  padding: 0.45rem 0.7rem;
+}
+
+.leaflet-container .leaflet-control-layers label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.2rem 0;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  cursor: pointer;
+  color: inherit;
+}
+
+.leaflet-container .leaflet-control-layers label > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.leaflet-container .leaflet-control-layers-selector {
+  width: 0.9rem;
+  height: 0.9rem;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+/* Dark-mode Leaflet tiles, controls & popups (keyless OSM dark filter on tile pane only) */
+[data-theme="dark"] .race-map .leaflet-tile-pane,
+[data-theme="dark"] .race-track-map:not(.race-map-natural-tiles) .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+[data-theme="dark"] .race-track-map.race-map-natural-tiles .leaflet-tile-pane {
+  filter: brightness(85%) contrast(105%);
+}
+
+[data-theme="dark"] .leaflet-container .leaflet-bar,
+[data-theme="dark"] .leaflet-container .leaflet-control-layers {
+  border-color: var(--pico-muted-border-color);
+  background: var(--pico-card-background-color);
+  color: var(--pico-color);
+}
+
+[data-theme="dark"] .leaflet-container .leaflet-bar a,
+[data-theme="dark"] .leaflet-container .leaflet-bar a[role="button"] {
+  background-color: var(--pico-card-background-color);
+  color: var(--pico-color);
+  border-bottom-color: var(--pico-muted-border-color);
+}
+
+[data-theme="dark"] .leaflet-container .leaflet-bar a:hover,
+[data-theme="dark"] .leaflet-container .leaflet-bar a[role="button"]:hover,
+[data-theme="dark"] .leaflet-container .leaflet-control-layers-toggle:hover,
+[data-theme="dark"] .leaflet-container .leaflet-control-layers-toggle[role="button"]:hover {
+  background-color: var(--pico-secondary-background);
+}
+
+[data-theme="dark"] .leaflet-container .leaflet-control-layers-toggle,
+[data-theme="dark"] .leaflet-container .leaflet-control-layers-toggle[role="button"] {
+  background-color: var(--pico-card-background-color);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23e5e7eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3C/svg%3E");
+}
+
+[data-theme="dark"] .leaflet-popup-content-wrapper,
+[data-theme="dark"] .leaflet-popup-tip {
+  background: var(--pico-card-background-color);
+  color: var(--pico-color);
+  border-color: var(--pico-muted-border-color);
+}
+
+[data-theme="dark"] .leaflet-control-attribution {
+  background: rgba(19, 23, 31, 0.82);
+  color: var(--pico-muted-color);
+}
+
+[data-theme="dark"] .leaflet-control-attribution a {
+  color: var(--pico-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .race-map .leaflet-tile-pane,
+  :root:not([data-theme="light"]) .race-track-map:not(.race-map-natural-tiles) .leaflet-tile-pane {
+    filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+  }
+
+  :root:not([data-theme="light"]) .race-track-map.race-map-natural-tiles .leaflet-tile-pane {
+    filter: brightness(85%) contrast(105%);
+  }
+
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-bar,
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-control-layers {
+    border-color: var(--pico-muted-border-color);
+    background: var(--pico-card-background-color);
+    color: var(--pico-color);
+  }
+
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-bar a,
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-bar a[role="button"] {
+    background-color: var(--pico-card-background-color);
+    color: var(--pico-color);
+    border-bottom-color: var(--pico-muted-border-color);
+  }
+
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-control-layers-toggle,
+  :root:not([data-theme="light"]) .leaflet-container .leaflet-control-layers-toggle[role="button"] {
+    background-color: var(--pico-card-background-color);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23e5e7eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3C/svg%3E");
+  }
+
+  :root:not([data-theme="light"]) .leaflet-popup-content-wrapper,
+  :root:not([data-theme="light"]) .leaflet-popup-tip {
+    background: var(--pico-card-background-color);
+    color: var(--pico-color);
+    border-color: var(--pico-muted-border-color);
+  }
+
+  :root:not([data-theme="light"]) .leaflet-control-attribution {
+    background: rgba(19, 23, 31, 0.82);
+    color: var(--pico-muted-color);
+  }
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -291,6 +677,14 @@
 @media (max-width: 768px) {
   .stats-grid-2col {
     grid-template-columns: 1fr;
+  }
+
+  .race-track-map {
+    height: 300px;
+  }
+
+  .race-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .heatmap-cell,
