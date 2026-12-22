@@ -19,4 +19,4 @@ morceau).
 
 ### Ma course
 
-{% include strava_embed.md id='1006659692' %}
+{% include race_activity.html id='2017-05-26-azores-trail-run-pico-vertical-kilometer' %}

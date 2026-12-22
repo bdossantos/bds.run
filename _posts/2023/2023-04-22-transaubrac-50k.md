@@ -56,7 +56,7 @@ problème.
 
 ### Ma course
 
-{% include strava_embed.md id='8936984585' %}
+{% include race_activity.html id='2023-04-22-transaubrac-50k' %}
 
 <!--
 vim:spell spelllang=fr

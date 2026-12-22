@@ -23,7 +23,7 @@ Je termine 18 sur 407 finisher.
 
 ### Ma course
 
-{% include strava_embed.md id='723122337' %}
+{% include race_activity.html id='2016-09-26-vietnam-mountain-marathon' %}
 
 ### Photos
 

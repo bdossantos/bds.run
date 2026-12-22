@@ -20,7 +20,7 @@ Pas de défaillance ni de gros bobos.
 
 ### Ma course
 
-{% include strava_embed.md id='2904875567' %}
+{% include race_activity.html id='2019-11-30-saintelyon' %}
 
 <!--
 vim:spell spelllang=fr

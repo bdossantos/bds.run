@@ -110,5 +110,46 @@ No additional gems required.
 
 Run the test suite:
 ```bash
-ruby _scripts/test_activity_summary.rb
+bundle exec rake test
 ```
+
+---
+
+# Race Tracks Fetch & Consolidation Pipeline
+
+Replaces third-party Strava embeds with self-hosted, offline-consolidated GPS traces, interactive SVG elevation profiles, collapsible splits tables, and client-side GPX downloads.
+
+## Files
+
+- `_data/race_manifest.yml` — Canonical mapping of race posts (`slug`, `url`, `suunto_ids`, `strava_id`, optional `note`).
+- `_scripts/fetch_race_tracks.rb` — One-shot Suunto / Sports Tracker downloader caching raw `.gpx`/`.fit` files in `tmp/race_tracks_raw/` (gitignored).
+- `_scripts/consolidate_race_tracks.rb` — Parses GPX, TCX, and binary FIT files (plus `.gz` and Strava Account Export `.zip` archives), stitches multi-segment watch-crash tracks, simplifies geometry via Douglas-Peucker, computes smoothed elevation & splits, and writes:
+  - `_data/race_tracks.yml` (compact SSR metrics + splits)
+  - `assets/data/races/<slug>.json` (simplified map geometry + 200-point elevation/HR profile)
+  - `_data/races.json` (refreshed overview map GeoJSON with blog post links)
+
+## One-Shot Extraction (Suunto / Sports Tracker)
+
+1. Log in to [sports-tracker.com](https://www.sports-tracker.com) with your Suunto App account.
+2. Copy the `sessionkey` cookie from DevTools → Application → Cookies (or run `document.cookie.match(/sessionkey=([^;]+)/)[1]` in the console).
+3. Fetch and consolidate:
+
+```bash
+SUUNTO_SESSION_KEY="your_sessionkey" bundle exec rake fetch_race_tracks
+bundle exec rake consolidate_race_tracks
+```
+
+## Alternative: Local GPX / FIT / Strava Archive Import
+
+Pass any directory of `.gpx`/`.fit`/`.tcx` files (e.g., from RunGap or Suunto App) or a Strava Account Export `.zip`:
+
+```bash
+bundle exec rake consolidate_race_tracks[/path/to/export_or_zip]
+```
+
+## Adding a Future Race
+
+1. Add a new entry to `_data/race_manifest.yml`.
+2. Add `{% include race_activity.html id='<slug>' %}` to the race post.
+3. Run `bundle exec rake consolidate_race_tracks[/path/to/race.gpx]` (or fetch via `SUUNTO_SESSION_KEY`).
+4. Verify with `bundle exec rake test` and commit the updated files.

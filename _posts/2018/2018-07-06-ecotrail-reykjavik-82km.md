@@ -24,7 +24,7 @@ Place à la récupération.
 
 ### Ma course
 
-{% include strava_embed.md id='1685950333' %}
+{% include race_activity.html id='2018-07-06-ecotrail-reykjavik-82km' %}
 
 ### Photos
 

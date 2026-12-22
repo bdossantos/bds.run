@@ -1,0 +1,3698 @@
+---
+2015-12-25-eco-trail-funchal-madeira-island-40km:
+  title: Eco-Trail Funchal-Madeira Island 40 km
+  date: '2015-10-31'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2015-12-25-eco-trail-funchal-madeira-island-40km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 35.48
+    duration_s: 22603
+    duration_formatted: 6h16:43
+    elevation_gain_m: 2222
+    elevation_loss_m: 2819
+    min_elevation_m: 223
+    max_elevation_m: 1524
+    avg_pace_s_per_km: 637
+    avg_pace_formatted: 10'37/km
+    avg_speed_kmh: 5.65
+    calories: 1609
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.02
+    duration_s: 3941
+    duration_formatted: 1h05:41
+    pace_s_per_km: 785
+    pace_formatted: 13'05/km
+    elevation_gain_m: 521
+    elevation_loss_m: 416
+  - label: 5–10 km
+    distance_km: 5.01
+    duration_s: 4174
+    duration_formatted: 1h09:34
+    pace_s_per_km: 834
+    pace_formatted: 13'54/km
+    elevation_gain_m: 632
+    elevation_loss_m: 394
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 4818
+    duration_formatted: 1h20:18
+    pace_s_per_km: 962
+    pace_formatted: 16'02/km
+    elevation_gain_m: 499
+    elevation_loss_m: 77
+  - label: 15–20 km
+    distance_km: 5.02
+    duration_s: 4443
+    duration_formatted: 1h14:03
+    pace_s_per_km: 886
+    pace_formatted: 14'46/km
+    elevation_gain_m: 438
+    elevation_loss_m: 317
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2810
+    duration_formatted: '46:50'
+    pace_s_per_km: 562
+    pace_formatted: 9'22/km
+    elevation_gain_m: 0
+    elevation_loss_m: 926
+  - label: 25–29.8 km
+    distance_km: 4.8
+    duration_s: 2392
+    duration_formatted: '39:52'
+    pace_s_per_km: 498
+    pace_formatted: 8'18/km
+    elevation_gain_m: 66
+    elevation_loss_m: 408
+2016-03-19-ecotrail-de-paris-30km:
+  title: Ecotrail de Paris 30 km
+  date: '2016-03-19'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-03-19-ecotrail-de-paris-30km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 30.8
+    duration_s: 8708
+    duration_formatted: 2h25:08
+    elevation_gain_m: 537
+    elevation_loss_m: 600
+    min_elevation_m: 33
+    max_elevation_m: 173
+    avg_pace_s_per_km: 283
+    avg_pace_formatted: 4'43/km
+    avg_speed_kmh: 12.73
+    calories: 1923
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.01
+    duration_s: 1350
+    duration_formatted: '22:30'
+    pace_s_per_km: 270
+    pace_formatted: 4'30/km
+    elevation_gain_m: 71
+    elevation_loss_m: 15
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1556
+    duration_formatted: '25:56'
+    pace_s_per_km: 311
+    pace_formatted: 5'11/km
+    elevation_gain_m: 143
+    elevation_loss_m: 185
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 1550
+    duration_formatted: '25:50'
+    pace_s_per_km: 310
+    pace_formatted: 5'10/km
+    elevation_gain_m: 138
+    elevation_loss_m: 116
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1359
+    duration_formatted: '22:39'
+    pace_s_per_km: 272
+    pace_formatted: 4'32/km
+    elevation_gain_m: 58
+    elevation_loss_m: 125
+  - label: 20–25 km
+    distance_km: 5.01
+    duration_s: 1383
+    duration_formatted: '23:03'
+    pace_s_per_km: 276
+    pace_formatted: 4'36/km
+    elevation_gain_m: 66
+    elevation_loss_m: 118
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 1321
+    duration_formatted: '22:01'
+    pace_s_per_km: 264
+    pace_formatted: 4'24/km
+    elevation_gain_m: 22
+    elevation_loss_m: 19
+  - label: 30–30.8 km
+    distance_km: 0.77
+    duration_s: 200
+    duration_formatted: '3:20'
+    pace_s_per_km: 260
+    pace_formatted: 4'20/km
+    elevation_gain_m: 3
+    elevation_loss_m: 0
+2016-05-05-transvulcania-km-vertical:
+  title: Transvulcania - KM Vertical
+  date: '2016-05-05'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-05-05-transvulcania-km-vertical.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 7.15
+    duration_s: 5580
+    duration_formatted: 1h33:00
+    elevation_gain_m: 1155
+    elevation_loss_m: 20
+    min_elevation_m: 20
+    max_elevation_m: 1166
+    avg_pace_s_per_km: 780
+    avg_pace_formatted: 13'00/km
+    avg_speed_kmh: 4.61
+    avg_hr: 184
+    max_hr: 195
+    calories: 1893
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 585
+    duration_formatted: '9:45'
+    pace_s_per_km: 584
+    pace_formatted: 9'44/km
+    elevation_gain_m: 160
+    elevation_loss_m: 0
+    avg_hr: 187
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 726
+    duration_formatted: '12:06'
+    pace_s_per_km: 725
+    pace_formatted: 12'05/km
+    elevation_gain_m: 191
+    elevation_loss_m: 0
+    avg_hr: 190
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 817
+    duration_formatted: '13:37'
+    pace_s_per_km: 816
+    pace_formatted: 13'36/km
+    elevation_gain_m: 157
+    elevation_loss_m: 0
+    avg_hr: 183
+  - label: 3–4 km
+    distance_km: 1.0
+    duration_s: 784
+    duration_formatted: '13:04'
+    pace_s_per_km: 783
+    pace_formatted: 13'03/km
+    elevation_gain_m: 146
+    elevation_loss_m: 0
+    avg_hr: 181
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 810
+    duration_formatted: '13:30'
+    pace_s_per_km: 809
+    pace_formatted: 13'29/km
+    elevation_gain_m: 127
+    elevation_loss_m: 11
+    avg_hr: 182
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 890
+    duration_formatted: '14:50'
+    pace_s_per_km: 890
+    pace_formatted: 14'50/km
+    elevation_gain_m: 156
+    elevation_loss_m: 3
+    avg_hr: 180
+  - label: 6–7 km
+    distance_km: 1.0
+    duration_s: 911
+    duration_formatted: '15:11'
+    pace_s_per_km: 910
+    pace_formatted: 15'10/km
+    elevation_gain_m: 177
+    elevation_loss_m: 6
+    avg_hr: 184
+2016-05-07-transvulcania-half-marathon:
+  title: Transvulcania - Half Marathon
+  date: '2016-05-07'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-05-07-transvulcania-half-marathon.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 24.02
+    duration_s: 12653
+    duration_formatted: 3h30:53
+    elevation_gain_m: 2147
+    elevation_loss_m: 702
+    min_elevation_m: 11
+    max_elevation_m: 1936
+    avg_pace_s_per_km: 527
+    avg_pace_formatted: 8'47/km
+    avg_speed_kmh: 6.83
+    avg_hr: 175
+    max_hr: 193
+    calories: 3767
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 545
+    duration_formatted: '9:05'
+    pace_s_per_km: 544
+    pace_formatted: 9'04/km
+    elevation_gain_m: 118
+    elevation_loss_m: 0
+    avg_hr: 172
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 568
+    duration_formatted: '9:28'
+    pace_s_per_km: 567
+    pace_formatted: 9'27/km
+    elevation_gain_m: 124
+    elevation_loss_m: 0
+    avg_hr: 181
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 521
+    duration_formatted: '8:41'
+    pace_s_per_km: 520
+    pace_formatted: 8'40/km
+    elevation_gain_m: 95
+    elevation_loss_m: 0
+    avg_hr: 181
+  - label: 3–4 km
+    distance_km: 1.0
+    duration_s: 403
+    duration_formatted: '6:43'
+    pace_s_per_km: 403
+    pace_formatted: 6'43/km
+    elevation_gain_m: 60
+    elevation_loss_m: 0
+    avg_hr: 184
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 379
+    duration_formatted: '6:19'
+    pace_s_per_km: 379
+    pace_formatted: 6'19/km
+    elevation_gain_m: 59
+    elevation_loss_m: 0
+    avg_hr: 185
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 643
+    duration_formatted: '10:43'
+    pace_s_per_km: 643
+    pace_formatted: 10'43/km
+    elevation_gain_m: 144
+    elevation_loss_m: 0
+    avg_hr: 181
+  - label: 6–7 km
+    distance_km: 1.0
+    duration_s: 455
+    duration_formatted: '7:35'
+    pace_s_per_km: 455
+    pace_formatted: 7'35/km
+    elevation_gain_m: 102
+    elevation_loss_m: 0
+    avg_hr: 183
+  - label: 7–8 km
+    distance_km: 1.0
+    duration_s: 501
+    duration_formatted: '8:21'
+    pace_s_per_km: 501
+    pace_formatted: 8'21/km
+    elevation_gain_m: 102
+    elevation_loss_m: 0
+    avg_hr: 182
+  - label: 8–9 km
+    distance_km: 1.0
+    duration_s: 684
+    duration_formatted: '11:24'
+    pace_s_per_km: 683
+    pace_formatted: 11'23/km
+    elevation_gain_m: 164
+    elevation_loss_m: 0
+    avg_hr: 178
+  - label: 9–10 km
+    distance_km: 1.0
+    duration_s: 583
+    duration_formatted: '9:43'
+    pace_s_per_km: 583
+    pace_formatted: 9'43/km
+    elevation_gain_m: 128
+    elevation_loss_m: 3
+    avg_hr: 179
+  - label: 10–11 km
+    distance_km: 1.0
+    duration_s: 522
+    duration_formatted: '8:42'
+    pace_s_per_km: 521
+    pace_formatted: 8'41/km
+    elevation_gain_m: 102
+    elevation_loss_m: 0
+    avg_hr: 178
+  - label: 11–12 km
+    distance_km: 1.0
+    duration_s: 553
+    duration_formatted: '9:13'
+    pace_s_per_km: 552
+    pace_formatted: 9'12/km
+    elevation_gain_m: 98
+    elevation_loss_m: 11
+    avg_hr: 176
+  - label: 12–13 km
+    distance_km: 1.0
+    duration_s: 806
+    duration_formatted: '13:26'
+    pace_s_per_km: 805
+    pace_formatted: 13'25/km
+    elevation_gain_m: 176
+    elevation_loss_m: 0
+    avg_hr: 174
+  - label: 13–14 km
+    distance_km: 1.0
+    duration_s: 739
+    duration_formatted: '12:19'
+    pace_s_per_km: 737
+    pace_formatted: 12'17/km
+    elevation_gain_m: 145
+    elevation_loss_m: 3
+    avg_hr: 173
+  - label: 14–15 km
+    distance_km: 1.0
+    duration_s: 480
+    duration_formatted: '8:00'
+    pace_s_per_km: 479
+    pace_formatted: 7'59/km
+    elevation_gain_m: 65
+    elevation_loss_m: 28
+    avg_hr: 172
+  - label: 15–16 km
+    distance_km: 1.0
+    duration_s: 839
+    duration_formatted: '13:59'
+    pace_s_per_km: 837
+    pace_formatted: 13'57/km
+    elevation_gain_m: 159
+    elevation_loss_m: 0
+    avg_hr: 168
+  - label: 16–17 km
+    distance_km: 1.0
+    duration_s: 700
+    duration_formatted: '11:40'
+    pace_s_per_km: 699
+    pace_formatted: 11'39/km
+    elevation_gain_m: 104
+    elevation_loss_m: 17
+    avg_hr: 165
+  - label: 17–18 km
+    distance_km: 1.0
+    duration_s: 433
+    duration_formatted: '7:13'
+    pace_s_per_km: 432
+    pace_formatted: 7'12/km
+    elevation_gain_m: 25
+    elevation_loss_m: 117
+    avg_hr: 171
+  - label: 18–19 km
+    distance_km: 1.01
+    duration_s: 603
+    duration_formatted: '10:03'
+    pace_s_per_km: 600
+    pace_formatted: 10'00/km
+    elevation_gain_m: 94
+    elevation_loss_m: 5
+    avg_hr: 173
+  - label: 19–20 km
+    distance_km: 1.0
+    duration_s: 366
+    duration_formatted: '6:06'
+    pace_s_per_km: 365
+    pace_formatted: 6'05/km
+    elevation_gain_m: 15
+    elevation_loss_m: 123
+    avg_hr: 170
+  - label: 20–21 km
+    distance_km: 1.0
+    duration_s: 361
+    duration_formatted: '6:01'
+    pace_s_per_km: 360
+    pace_formatted: 6'00/km
+    elevation_gain_m: 0
+    elevation_loss_m: 82
+    avg_hr: 168
+  - label: 21–22 km
+    distance_km: 1.0
+    duration_s: 287
+    duration_formatted: '4:47'
+    pace_s_per_km: 287
+    pace_formatted: 4'47/km
+    elevation_gain_m: 0
+    elevation_loss_m: 87
+    avg_hr: 168
+  - label: 22–23 km
+    distance_km: 1.01
+    duration_s: 377
+    duration_formatted: '6:17'
+    pace_s_per_km: 373
+    pace_formatted: 6'13/km
+    elevation_gain_m: 35
+    elevation_loss_m: 64
+    avg_hr: 172
+  - label: 23–24 km
+    distance_km: 0.99
+    duration_s: 294
+    duration_formatted: '4:54'
+    pace_s_per_km: 298
+    pace_formatted: 4'58/km
+    elevation_gain_m: 0
+    elevation_loss_m: 144
+    avg_hr: 169
+2016-05-24-ecotrail-oslo-30km:
+  title: Ecotrail Oslo - 30 km
+  date: '2016-05-21'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-05-24-ecotrail-oslo-30km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 29.72
+    duration_s: 9523
+    duration_formatted: 2h38:43
+    elevation_gain_m: 482
+    elevation_loss_m: 634
+    min_elevation_m: 4
+    max_elevation_m: 355
+    avg_pace_s_per_km: 320
+    avg_pace_formatted: 5'20/km
+    avg_speed_kmh: 11.24
+    avg_hr: 183
+    max_hr: 190
+    calories: 3267
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1737
+    duration_formatted: '28:57'
+    pace_s_per_km: 347
+    pace_formatted: 5'47/km
+    elevation_gain_m: 238
+    elevation_loss_m: 53
+    avg_hr: 185
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1761
+    duration_formatted: '29:21'
+    pace_s_per_km: 352
+    pace_formatted: 5'52/km
+    elevation_gain_m: 75
+    elevation_loss_m: 215
+    avg_hr: 182
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 1359
+    duration_formatted: '22:39'
+    pace_s_per_km: 272
+    pace_formatted: 4'32/km
+    elevation_gain_m: 27
+    elevation_loss_m: 104
+    avg_hr: 181
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1821
+    duration_formatted: '30:21'
+    pace_s_per_km: 364
+    pace_formatted: 6'04/km
+    elevation_gain_m: 105
+    elevation_loss_m: 209
+    avg_hr: 183
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 1426
+    duration_formatted: '23:46'
+    pace_s_per_km: 285
+    pace_formatted: 4'45/km
+    elevation_gain_m: 5
+    elevation_loss_m: 21
+    avg_hr: 183
+  - label: 25–29.7 km
+    distance_km: 4.72
+    duration_s: 1417
+    duration_formatted: '23:37'
+    pace_s_per_km: 300
+    pace_formatted: 5'00/km
+    elevation_gain_m: 5
+    elevation_loss_m: 8
+    avg_hr: 182
+2016-06-29-cortina-trail:
+  title: Cortina Trail
+  date: '2016-06-25'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-06-29-cortina-trail.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 47.62
+    duration_s: 25921
+    duration_formatted: 7h12:01
+    elevation_gain_m: 2369
+    elevation_loss_m: 2342
+    min_elevation_m: 1226
+    max_elevation_m: 2415
+    avg_pace_s_per_km: 544
+    avg_pace_formatted: 9'04/km
+    avg_speed_kmh: 6.61
+    calories: 2869
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2338
+    duration_formatted: '38:58'
+    pace_s_per_km: 467
+    pace_formatted: 7'47/km
+    elevation_gain_m: 367
+    elevation_loss_m: 9
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2126
+    duration_formatted: '35:26'
+    pace_s_per_km: 425
+    pace_formatted: 7'05/km
+    elevation_gain_m: 192
+    elevation_loss_m: 113
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 2708
+    duration_formatted: '45:08'
+    pace_s_per_km: 541
+    pace_formatted: 9'01/km
+    elevation_gain_m: 291
+    elevation_loss_m: 142
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 3881
+    duration_formatted: 1h04:41
+    pace_s_per_km: 776
+    pace_formatted: 12'56/km
+    elevation_gain_m: 512
+    elevation_loss_m: 121
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2349
+    duration_formatted: '39:09'
+    pace_s_per_km: 470
+    pace_formatted: 7'50/km
+    elevation_gain_m: 140
+    elevation_loss_m: 347
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 3951
+    duration_formatted: 1h05:51
+    pace_s_per_km: 790
+    pace_formatted: 13'10/km
+    elevation_gain_m: 504
+    elevation_loss_m: 204
+  - label: 30–35 km
+    distance_km: 5.01
+    duration_s: 3066
+    duration_formatted: '51:06'
+    pace_s_per_km: 612
+    pace_formatted: 10'12/km
+    elevation_gain_m: 214
+    elevation_loss_m: 266
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2292
+    duration_formatted: '38:12'
+    pace_s_per_km: 458
+    pace_formatted: 7'38/km
+    elevation_gain_m: 108
+    elevation_loss_m: 407
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2283
+    duration_formatted: '38:03'
+    pace_s_per_km: 456
+    pace_formatted: 7'36/km
+    elevation_gain_m: 34
+    elevation_loss_m: 651
+  - label: 45–47.6 km
+    distance_km: 2.61
+    duration_s: 925
+    duration_formatted: '15:25'
+    pace_s_per_km: 354
+    pace_formatted: 5'54/km
+    elevation_gain_m: 20
+    elevation_loss_m: 83
+2016-09-26-vietnam-mountain-marathon:
+  title: Vietnam Mountain Marathon
+  date: '2016-09-24'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-09-26-vietnam-mountain-marathon.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 42.04
+    duration_s: 21272
+    duration_formatted: 5h54:32
+    elevation_gain_m: 1462
+    elevation_loss_m: 2166
+    min_elevation_m: 958
+    max_elevation_m: 1766
+    avg_pace_s_per_km: 506
+    avg_pace_formatted: 8'26/km
+    avg_speed_kmh: 7.11
+    calories: 2593
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2595
+    duration_formatted: '43:15'
+    pace_s_per_km: 519
+    pace_formatted: 8'39/km
+    elevation_gain_m: 153
+    elevation_loss_m: 371
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2640
+    duration_formatted: '44:00'
+    pace_s_per_km: 528
+    pace_formatted: 8'48/km
+    elevation_gain_m: 233
+    elevation_loss_m: 181
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2440
+    duration_formatted: '40:40'
+    pace_s_per_km: 488
+    pace_formatted: 8'08/km
+    elevation_gain_m: 111
+    elevation_loss_m: 248
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2530
+    duration_formatted: '42:10'
+    pace_s_per_km: 506
+    pace_formatted: 8'26/km
+    elevation_gain_m: 95
+    elevation_loss_m: 209
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2462
+    duration_formatted: '41:02'
+    pace_s_per_km: 492
+    pace_formatted: 8'12/km
+    elevation_gain_m: 288
+    elevation_loss_m: 28
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2030
+    duration_formatted: '33:50'
+    pace_s_per_km: 406
+    pace_formatted: 6'46/km
+    elevation_gain_m: 169
+    elevation_loss_m: 225
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2163
+    duration_formatted: '36:03'
+    pace_s_per_km: 432
+    pace_formatted: 7'12/km
+    elevation_gain_m: 78
+    elevation_loss_m: 398
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 3505
+    duration_formatted: '58:25'
+    pace_s_per_km: 701
+    pace_formatted: 11'41/km
+    elevation_gain_m: 288
+    elevation_loss_m: 356
+  - label: 40–42.6 km
+    distance_km: 2.55
+    duration_s: 904
+    duration_formatted: '15:04'
+    pace_s_per_km: 355
+    pace_formatted: 5'55/km
+    elevation_gain_m: 3
+    elevation_loss_m: 110
+2016-10-22-cappadocia-trail-60k:
+  title: Cappadocia Trail 60 km
+  date: '2016-10-22'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-10-22-cappadocia-trail-60k.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 59.77
+    duration_s: 29132
+    duration_formatted: 8h05:32
+    elevation_gain_m: 1929
+    elevation_loss_m: 1931
+    min_elevation_m: 1028
+    max_elevation_m: 1467
+    avg_pace_s_per_km: 487
+    avg_pace_formatted: 8'07/km
+    avg_speed_kmh: 7.39
+    avg_hr: 153
+    max_hr: 187
+    calories: 4967
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1712
+    duration_formatted: '28:32'
+    pace_s_per_km: 342
+    pace_formatted: 5'42/km
+    elevation_gain_m: 164
+    elevation_loss_m: 81
+    avg_hr: 179
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1751
+    duration_formatted: '29:11'
+    pace_s_per_km: 350
+    pace_formatted: 5'50/km
+    elevation_gain_m: 140
+    elevation_loss_m: 111
+    avg_hr: 176
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2348
+    duration_formatted: '39:08'
+    pace_s_per_km: 469
+    pace_formatted: 7'49/km
+    elevation_gain_m: 278
+    elevation_loss_m: 27
+    avg_hr: 171
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1852
+    duration_formatted: '30:52'
+    pace_s_per_km: 370
+    pace_formatted: 6'10/km
+    elevation_gain_m: 3
+    elevation_loss_m: 325
+    avg_hr: 172
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2197
+    duration_formatted: '36:37'
+    pace_s_per_km: 439
+    pace_formatted: 7'19/km
+    elevation_gain_m: 196
+    elevation_loss_m: 90
+    avg_hr: 166
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 3148
+    duration_formatted: '52:28'
+    pace_s_per_km: 629
+    pace_formatted: 10'29/km
+    elevation_gain_m: 175
+    elevation_loss_m: 298
+    avg_hr: 152
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2577
+    duration_formatted: '42:57'
+    pace_s_per_km: 515
+    pace_formatted: 8'35/km
+    elevation_gain_m: 92
+    elevation_loss_m: 122
+    avg_hr: 152
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2749
+    duration_formatted: '45:49'
+    pace_s_per_km: 550
+    pace_formatted: 9'10/km
+    elevation_gain_m: 161
+    elevation_loss_m: 161
+    avg_hr: 152
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 3210
+    duration_formatted: '53:30'
+    pace_s_per_km: 642
+    pace_formatted: 10'42/km
+    elevation_gain_m: 167
+    elevation_loss_m: 207
+    avg_hr: 154
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 3049
+    duration_formatted: '50:49'
+    pace_s_per_km: 610
+    pace_formatted: 10'10/km
+    elevation_gain_m: 323
+    elevation_loss_m: 44
+    avg_hr: 152
+  - label: 50–55 km
+    distance_km: 5.0
+    duration_s: 2212
+    duration_formatted: '36:52'
+    pace_s_per_km: 442
+    pace_formatted: 7'22/km
+    elevation_gain_m: 44
+    elevation_loss_m: 274
+    avg_hr: 147
+  - label: 55–60 km
+    distance_km: 5.0
+    duration_s: 2224
+    duration_formatted: '37:04'
+    pace_s_per_km: 445
+    pace_formatted: 7'25/km
+    elevation_gain_m: 137
+    elevation_loss_m: 116
+    avg_hr: 153
+  - label: 60–60.3 km
+    distance_km: 0.27
+    duration_s: 99
+    duration_formatted: '1:39'
+    pace_s_per_km: 372
+    pace_formatted: 6'12/km
+    elevation_gain_m: 0
+    elevation_loss_m: 22
+    avg_hr: 145
+2016-11-27-marocco-race-65k:
+  title: Morocco Race 65K
+  date: '2016-11-26'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2016-11-27-marocco-race-65k.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 56.81
+    duration_s: 34268
+    duration_formatted: 9h31:08
+    elevation_gain_m: 1876
+    elevation_loss_m: 1864
+    min_elevation_m: 1060
+    max_elevation_m: 1877
+    avg_pace_s_per_km: 603
+    avg_pace_formatted: 10'03/km
+    avg_speed_kmh: 5.97
+    avg_hr: 130
+    max_hr: 185
+    calories: 4451
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2898
+    duration_formatted: '48:18'
+    pace_s_per_km: 579
+    pace_formatted: 9'39/km
+    elevation_gain_m: 313
+    elevation_loss_m: 95
+    avg_hr: 171
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2439
+    duration_formatted: '40:39'
+    pace_s_per_km: 488
+    pace_formatted: 8'08/km
+    elevation_gain_m: 146
+    elevation_loss_m: 189
+    avg_hr: 167
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2348
+    duration_formatted: '39:08'
+    pace_s_per_km: 470
+    pace_formatted: 7'50/km
+    elevation_gain_m: 164
+    elevation_loss_m: 151
+    avg_hr: 158
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 3591
+    duration_formatted: '59:51'
+    pace_s_per_km: 718
+    pace_formatted: 11'58/km
+    elevation_gain_m: 496
+    elevation_loss_m: 33
+    avg_hr: 153
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2510
+    duration_formatted: '41:50'
+    pace_s_per_km: 502
+    pace_formatted: 8'22/km
+    elevation_gain_m: 79
+    elevation_loss_m: 107
+    avg_hr: 152
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2796
+    duration_formatted: '46:36'
+    pace_s_per_km: 559
+    pace_formatted: 9'19/km
+    elevation_gain_m: 136
+    elevation_loss_m: 95
+    avg_hr: 149
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 3018
+    duration_formatted: '50:18'
+    pace_s_per_km: 603
+    pace_formatted: 10'03/km
+    elevation_gain_m: 152
+    elevation_loss_m: 96
+    avg_hr: 144
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 3683
+    duration_formatted: 1h01:23
+    pace_s_per_km: 736
+    pace_formatted: 12'16/km
+    elevation_gain_m: 60
+    elevation_loss_m: 185
+    avg_hr: 140
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 3544
+    duration_formatted: '59:04'
+    pace_s_per_km: 709
+    pace_formatted: 11'49/km
+    elevation_gain_m: 28
+    elevation_loss_m: 406
+    avg_hr: 122
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 3294
+    duration_formatted: '54:54'
+    pace_s_per_km: 659
+    pace_formatted: 10'59/km
+    elevation_gain_m: 96
+    elevation_loss_m: 232
+    avg_hr: 128
+  - label: 50–55 km
+    distance_km: 5.0
+    duration_s: 3221
+    duration_formatted: '53:41'
+    pace_s_per_km: 644
+    pace_formatted: 10'44/km
+    elevation_gain_m: 154
+    elevation_loss_m: 128
+    avg_hr: 120
+  - label: 55–56.9 km
+    distance_km: 1.9
+    duration_s: 1059
+    duration_formatted: '17:39'
+    pace_s_per_km: 557
+    pace_formatted: 9'17/km
+    elevation_gain_m: 0
+    elevation_loss_m: 95
+    avg_hr: 114
+2017-04-09-marathon-de-paris:
+  title: Marathon de Paris - DNF
+  date: '2017-04-09'
+  sport: Running
+  race_type: road
+  default_layer: plan
+  source: suunto
+  track_url: "/assets/data/races/2017-04-09-marathon-de-paris.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 27.3
+    duration_s: 7344
+    duration_formatted: 2h02:24
+    elevation_gain_m: 71
+    elevation_loss_m: 81
+    min_elevation_m: 39
+    max_elevation_m: 78
+    avg_pace_s_per_km: 269
+    avg_pace_formatted: 4'29/km
+    avg_speed_kmh: 13.38
+    calories: 1789
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1267
+    duration_formatted: '21:07'
+    pace_s_per_km: 253
+    pace_formatted: 4'13/km
+    elevation_gain_m: 3
+    elevation_loss_m: 10
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1289
+    duration_formatted: '21:29'
+    pace_s_per_km: 258
+    pace_formatted: 4'18/km
+    elevation_gain_m: 30
+    elevation_loss_m: 11
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 1330
+    duration_formatted: '22:10'
+    pace_s_per_km: 266
+    pace_formatted: 4'26/km
+    elevation_gain_m: 21
+    elevation_loss_m: 13
+  - label: 15–20 km
+    distance_km: 5.01
+    duration_s: 1320
+    duration_formatted: '22:00'
+    pace_s_per_km: 264
+    pace_formatted: 4'24/km
+    elevation_gain_m: 3
+    elevation_loss_m: 32
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 1355
+    duration_formatted: '22:35'
+    pace_s_per_km: 271
+    pace_formatted: 4'31/km
+    elevation_gain_m: 5
+    elevation_loss_m: 11
+  - label: 25–27.3 km
+    distance_km: 2.28
+    duration_s: 774
+    duration_formatted: '12:54'
+    pace_s_per_km: 339
+    pace_formatted: 5'39/km
+    elevation_gain_m: 8
+    elevation_loss_m: 8
+2017-05-26-azores-trail-run-pico-vertical-kilometer:
+  title: Azores Trail Run - Pico Vertical Kilometer
+  date: '2017-05-26'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2017-05-26-azores-trail-run-pico-vertical-kilometer.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 2.14
+    duration_s: 2908
+    duration_formatted: '48:28'
+    elevation_gain_m: 742
+    elevation_loss_m: 51
+    min_elevation_m: 1229
+    max_elevation_m: 1922
+    avg_pace_s_per_km: 1359
+    avg_pace_formatted: 22'39/km
+    avg_speed_kmh: 2.65
+    avg_hr: 179
+    max_hr: 187
+    calories: 698
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 961
+    duration_formatted: '16:01'
+    pace_s_per_km: 960
+    pace_formatted: 16'00/km
+    elevation_gain_m: 237
+    elevation_loss_m: 3
+    avg_hr: 181
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 1688
+    duration_formatted: '28:08'
+    pace_s_per_km: 1688
+    pace_formatted: 28'08/km
+    elevation_gain_m: 403
+    elevation_loss_m: 0
+    avg_hr: 179
+2017-05-27-azores-trail-run-faial-costa-a-costa:
+  title: Azores Trail Run - Faial Costa a Costa
+  date: '2017-05-27'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2017-05-27-azores-trail-run-faial-costa-a-costa.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 42.48
+    duration_s: 22988
+    duration_formatted: 6h23:08
+    elevation_gain_m: 2467
+    elevation_loss_m: 2545
+    min_elevation_m: 9
+    max_elevation_m: 1072
+    avg_pace_s_per_km: 541
+    avg_pace_formatted: 9'01/km
+    avg_speed_kmh: 6.65
+    avg_hr: 151
+    max_hr: 182
+    calories: 3410
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 3108
+    duration_formatted: '51:48'
+    pace_s_per_km: 621
+    pace_formatted: 10'21/km
+    elevation_gain_m: 485
+    elevation_loss_m: 224
+    avg_hr: 170
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2626
+    duration_formatted: '43:46'
+    pace_s_per_km: 525
+    pace_formatted: 8'45/km
+    elevation_gain_m: 194
+    elevation_loss_m: 136
+    avg_hr: 154
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 3047
+    duration_formatted: '50:47'
+    pace_s_per_km: 609
+    pace_formatted: 10'09/km
+    elevation_gain_m: 332
+    elevation_loss_m: 30
+    avg_hr: 141
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 3137
+    duration_formatted: '52:17'
+    pace_s_per_km: 627
+    pace_formatted: 10'27/km
+    elevation_gain_m: 486
+    elevation_loss_m: 234
+    avg_hr: 148
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2292
+    duration_formatted: '38:12'
+    pace_s_per_km: 458
+    pace_formatted: 7'38/km
+    elevation_gain_m: 32
+    elevation_loss_m: 356
+    avg_hr: 144
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 3322
+    duration_formatted: '55:22'
+    pace_s_per_km: 664
+    pace_formatted: 11'04/km
+    elevation_gain_m: 166
+    elevation_loss_m: 577
+    avg_hr: 144
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2447
+    duration_formatted: '40:47'
+    pace_s_per_km: 489
+    pace_formatted: 8'09/km
+    elevation_gain_m: 217
+    elevation_loss_m: 290
+    avg_hr: 158
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2073
+    duration_formatted: '34:33'
+    pace_s_per_km: 414
+    pace_formatted: 6'54/km
+    elevation_gain_m: 120
+    elevation_loss_m: 229
+    avg_hr: 154
+  - label: 40–42.5 km
+    distance_km: 2.5
+    duration_s: 935
+    duration_formatted: '15:35'
+    pace_s_per_km: 374
+    pace_formatted: 6'14/km
+    elevation_gain_m: 16
+    elevation_loss_m: 53
+    avg_hr: 152
+2017-06-17-ecotrail-stockholm-45km:
+  title: Ecotrail Stockholm 45 km
+  date: '2017-06-17'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2017-06-17-ecotrail-stockholm-45km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 45.21
+    duration_s: 17532
+    duration_formatted: 4h52:12
+    elevation_gain_m: 949
+    elevation_loss_m: 958
+    min_elevation_m: -1
+    max_elevation_m: 80
+    avg_pace_s_per_km: 388
+    avg_pace_formatted: 6'28/km
+    avg_speed_kmh: 9.28
+    avg_hr: 159
+    max_hr: 181
+    calories: 3122
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1810
+    duration_formatted: '30:10'
+    pace_s_per_km: 362
+    pace_formatted: 6'02/km
+    elevation_gain_m: 112
+    elevation_loss_m: 122
+    avg_hr: 169
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1536
+    duration_formatted: '25:36'
+    pace_s_per_km: 307
+    pace_formatted: 5'07/km
+    elevation_gain_m: 68
+    elevation_loss_m: 46
+    avg_hr: 174
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2006
+    duration_formatted: '33:26'
+    pace_s_per_km: 401
+    pace_formatted: 6'41/km
+    elevation_gain_m: 123
+    elevation_loss_m: 98
+    avg_hr: 170
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1718
+    duration_formatted: '28:38'
+    pace_s_per_km: 344
+    pace_formatted: 5'44/km
+    elevation_gain_m: 57
+    elevation_loss_m: 92
+    avg_hr: 168
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2049
+    duration_formatted: '34:09'
+    pace_s_per_km: 410
+    pace_formatted: 6'50/km
+    elevation_gain_m: 108
+    elevation_loss_m: 112
+    avg_hr: 165
+  - label: 25–30 km
+    distance_km: 5.01
+    duration_s: 2034
+    duration_formatted: '33:54'
+    pace_s_per_km: 406
+    pace_formatted: 6'46/km
+    elevation_gain_m: 60
+    elevation_loss_m: 61
+    avg_hr: 157
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2024
+    duration_formatted: '33:44'
+    pace_s_per_km: 405
+    pace_formatted: 6'45/km
+    elevation_gain_m: 129
+    elevation_loss_m: 99
+    avg_hr: 160
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2174
+    duration_formatted: '36:14'
+    pace_s_per_km: 435
+    pace_formatted: 7'15/km
+    elevation_gain_m: 91
+    elevation_loss_m: 97
+    avg_hr: 153
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2115
+    duration_formatted: '35:15'
+    pace_s_per_km: 423
+    pace_formatted: 7'03/km
+    elevation_gain_m: 47
+    elevation_loss_m: 68
+    avg_hr: 149
+2017-09-10-ultra-trail-harricana-65km:
+  title: Ultra-Trail Harricana 65 km
+  date: '2017-09-09'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2017-09-10-ultra-trail-harricana-65km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 63.19
+    duration_s: 30982
+    duration_formatted: 8h36:22
+    elevation_gain_m: 1686
+    elevation_loss_m: 1526
+    min_elevation_m: 203
+    max_elevation_m: 792
+    avg_pace_s_per_km: 490
+    avg_pace_formatted: 8'10/km
+    avg_speed_kmh: 7.34
+    avg_hr: 164
+    max_hr: 180
+    calories: 1848
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1469
+    duration_formatted: '24:29'
+    pace_s_per_km: 294
+    pace_formatted: 4'54/km
+    elevation_gain_m: 11
+    elevation_loss_m: 30
+    avg_hr: 166
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2558
+    duration_formatted: '42:38'
+    pace_s_per_km: 511
+    pace_formatted: 8'31/km
+    elevation_gain_m: 169
+    elevation_loss_m: 38
+    avg_hr: 169
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 3634
+    duration_formatted: 1h00:34
+    pace_s_per_km: 725
+    pace_formatted: 12'05/km
+    elevation_gain_m: 277
+    elevation_loss_m: 34
+    avg_hr: 161
+  - label: 15–20 km
+    distance_km: 5.01
+    duration_s: 2518
+    duration_formatted: '41:58'
+    pace_s_per_km: 502
+    pace_formatted: 8'22/km
+    elevation_gain_m: 86
+    elevation_loss_m: 100
+    avg_hr: 164
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2967
+    duration_formatted: '49:27'
+    pace_s_per_km: 593
+    pace_formatted: 9'53/km
+    elevation_gain_m: 133
+    elevation_loss_m: 92
+    avg_hr: 169
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2102
+    duration_formatted: '35:02'
+    pace_s_per_km: 420
+    pace_formatted: 7'00/km
+    elevation_gain_m: 101
+    elevation_loss_m: 110
+    avg_hr: 169
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 1898
+    duration_formatted: '31:38'
+    pace_s_per_km: 380
+    pace_formatted: 6'20/km
+    elevation_gain_m: 123
+    elevation_loss_m: 201
+    avg_hr: 169
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2440
+    duration_formatted: '40:40'
+    pace_s_per_km: 488
+    pace_formatted: 8'08/km
+    elevation_gain_m: 26
+    elevation_loss_m: 104
+    avg_hr: 169
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2847
+    duration_formatted: '47:27'
+    pace_s_per_km: 569
+    pace_formatted: 9'29/km
+    elevation_gain_m: 219
+    elevation_loss_m: 33
+    avg_hr: 169
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 2767
+    duration_formatted: '46:07'
+    pace_s_per_km: 553
+    pace_formatted: 9'13/km
+    elevation_gain_m: 173
+    elevation_loss_m: 181
+    avg_hr: 169
+  - label: 50–55 km
+    distance_km: 5.0
+    duration_s: 2528
+    duration_formatted: '42:08'
+    pace_s_per_km: 505
+    pace_formatted: 8'25/km
+    elevation_gain_m: 199
+    elevation_loss_m: 105
+    avg_hr: 169
+  - label: 55–60 km
+    distance_km: 5.0
+    duration_s: 1981
+    duration_formatted: '33:01'
+    pace_s_per_km: 396
+    pace_formatted: 6'36/km
+    elevation_gain_m: 57
+    elevation_loss_m: 325
+    avg_hr: 169
+  - label: 60–63.2 km
+    distance_km: 3.18
+    duration_s: 1270
+    duration_formatted: '21:10'
+    pace_s_per_km: 400
+    pace_formatted: 6'40/km
+    elevation_gain_m: 34
+    elevation_loss_m: 86
+    avg_hr: 169
+2017-10-22-trail-de-bourbon:
+  title: Trail de Bourbon - DNF
+  date: '2017-10-20'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2017-10-22-trail-de-bourbon.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 62.76
+    duration_s: 69237
+    duration_formatted: 19h13:57
+    elevation_gain_m: 4076
+    elevation_loss_m: 3310
+    min_elevation_m: 852
+    max_elevation_m: 2453
+    avg_pace_s_per_km: 1103
+    avg_pace_formatted: 18'23/km
+    avg_speed_kmh: 3.26
+    calories: 3730
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2569
+    duration_formatted: '42:49'
+    pace_s_per_km: 513
+    pace_formatted: 8'33/km
+    elevation_gain_m: 248
+    elevation_loss_m: 93
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 6605
+    duration_formatted: 1h50:05
+    pace_s_per_km: 1320
+    pace_formatted: 22'00/km
+    elevation_gain_m: 1059
+    elevation_loss_m: 46
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 4769
+    duration_formatted: 1h19:29
+    pace_s_per_km: 953
+    pace_formatted: 15'53/km
+    elevation_gain_m: 91
+    elevation_loss_m: 463
+  - label: 15–20 km
+    distance_km: 5.01
+    duration_s: 3663
+    duration_formatted: 1h01:03
+    pace_s_per_km: 731
+    pace_formatted: 12'11/km
+    elevation_gain_m: 53
+    elevation_loss_m: 639
+  - label: 20–27.2 km
+    distance_km: 7.16
+    duration_s: 1002
+    duration_formatted: '16:42'
+    pace_s_per_km: 140
+    pace_formatted: 2'20/km
+    elevation_gain_m: 184
+    elevation_loss_m: 515
+  - label: 27.2–32.2 km
+    distance_km: 5.01
+    duration_s: 5644
+    duration_formatted: 1h34:04
+    pace_s_per_km: 1126
+    pace_formatted: 18'46/km
+    elevation_gain_m: 524
+    elevation_loss_m: 118
+  - label: 32.2–37.2 km
+    distance_km: 5.01
+    duration_s: 6913
+    duration_formatted: 1h55:13
+    pace_s_per_km: 1380
+    pace_formatted: 23'00/km
+    elevation_gain_m: 466
+    elevation_loss_m: 193
+  - label: 37.2–42.2 km
+    distance_km: 5.0
+    duration_s: 7875
+    duration_formatted: 2h11:15
+    pace_s_per_km: 1575
+    pace_formatted: 26'15/km
+    elevation_gain_m: 136
+    elevation_loss_m: 384
+  - label: 42.2–47.2 km
+    distance_km: 5.0
+    duration_s: 6025
+    duration_formatted: 1h40:25
+    pace_s_per_km: 1204
+    pace_formatted: 20'04/km
+    elevation_gain_m: 174
+    elevation_loss_m: 335
+  - label: 47.2–52.2 km
+    distance_km: 5.01
+    duration_s: 9745
+    duration_formatted: 2h42:25
+    pace_s_per_km: 1945
+    pace_formatted: 32'25/km
+    elevation_gain_m: 253
+    elevation_loss_m: 331
+  - label: 52.2–55.5 km
+    distance_km: 3.28
+    duration_s: 5687
+    duration_formatted: 1h34:47
+    pace_s_per_km: 1732
+    pace_formatted: 28'52/km
+    elevation_gain_m: 698
+    elevation_loss_m: 11
+2018-05-14-trail-des-forts:
+  title: Trail des Forts
+  date: '2018-05-13'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2018-05-14-trail-des-forts.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 47.4
+    duration_s: 27005
+    duration_formatted: 7h30:05
+    elevation_gain_m: 2262
+    elevation_loss_m: 2267
+    min_elevation_m: 240
+    max_elevation_m: 507
+    avg_pace_s_per_km: 570
+    avg_pace_formatted: 9'30/km
+    avg_speed_kmh: 6.32
+    avg_hr: 156
+    max_hr: 183
+    calories: 4624
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.01
+    duration_s: 1968
+    duration_formatted: '32:48'
+    pace_s_per_km: 393
+    pace_formatted: 6'33/km
+    elevation_gain_m: 216
+    elevation_loss_m: 94
+    avg_hr: 175
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1553
+    duration_formatted: '25:53'
+    pace_s_per_km: 310
+    pace_formatted: 5'10/km
+    elevation_gain_m: 11
+    elevation_loss_m: 137
+    avg_hr: 173
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2812
+    duration_formatted: '46:52'
+    pace_s_per_km: 562
+    pace_formatted: 9'22/km
+    elevation_gain_m: 395
+    elevation_loss_m: 175
+    avg_hr: 163
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 3140
+    duration_formatted: '52:20'
+    pace_s_per_km: 628
+    pace_formatted: 10'28/km
+    elevation_gain_m: 281
+    elevation_loss_m: 504
+    avg_hr: 158
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 3619
+    duration_formatted: 1h00:19
+    pace_s_per_km: 724
+    pace_formatted: 12'04/km
+    elevation_gain_m: 323
+    elevation_loss_m: 255
+    avg_hr: 165
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 3475
+    duration_formatted: '57:55'
+    pace_s_per_km: 695
+    pace_formatted: 11'35/km
+    elevation_gain_m: 293
+    elevation_loss_m: 133
+    avg_hr: 159
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 3025
+    duration_formatted: '50:25'
+    pace_s_per_km: 605
+    pace_formatted: 10'05/km
+    elevation_gain_m: 262
+    elevation_loss_m: 304
+    avg_hr: 162
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 3733
+    duration_formatted: 1h02:13
+    pace_s_per_km: 746
+    pace_formatted: 12'26/km
+    elevation_gain_m: 220
+    elevation_loss_m: 210
+    avg_hr: 150
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2747
+    duration_formatted: '45:47'
+    pace_s_per_km: 549
+    pace_formatted: 9'09/km
+    elevation_gain_m: 191
+    elevation_loss_m: 259
+    avg_hr: 151
+  - label: 45–47.4 km
+    distance_km: 2.35
+    duration_s: 930
+    duration_formatted: '15:30'
+    pace_s_per_km: 396
+    pace_formatted: 6'36/km
+    elevation_gain_m: 17
+    elevation_loss_m: 134
+    avg_hr: 153
+2018-06-23-trail-orval-florenville:
+  title: Trail d'Orval de Florenville 19 km
+  date: '2018-06-23'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2018-06-23-trail-orval-florenville.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 20.15
+    duration_s: 6485
+    duration_formatted: 1h48:05
+    elevation_gain_m: 605
+    elevation_loss_m: 604
+    min_elevation_m: 290
+    max_elevation_m: 400
+    avg_pace_s_per_km: 322
+    avg_pace_formatted: 5'22/km
+    avg_speed_kmh: 11.19
+    calories: 1303
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.01
+    duration_s: 322
+    duration_formatted: '5:22'
+    pace_s_per_km: 319
+    pace_formatted: 5'19/km
+    elevation_gain_m: 27
+    elevation_loss_m: 24
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 247
+    duration_formatted: '4:07'
+    pace_s_per_km: 247
+    pace_formatted: 4'07/km
+    elevation_gain_m: 0
+    elevation_loss_m: 38
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 272
+    duration_formatted: '4:32'
+    pace_s_per_km: 271
+    pace_formatted: 4'31/km
+    elevation_gain_m: 5
+    elevation_loss_m: 3
+  - label: 3–4 km
+    distance_km: 1.01
+    duration_s: 297
+    duration_formatted: '4:57'
+    pace_s_per_km: 293
+    pace_formatted: 4'53/km
+    elevation_gain_m: 16
+    elevation_loss_m: 8
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 284
+    duration_formatted: '4:44'
+    pace_s_per_km: 283
+    pace_formatted: 4'43/km
+    elevation_gain_m: 3
+    elevation_loss_m: 42
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 338
+    duration_formatted: '5:38'
+    pace_s_per_km: 336
+    pace_formatted: 5'36/km
+    elevation_gain_m: 46
+    elevation_loss_m: 0
+  - label: 6–7 km
+    distance_km: 1.01
+    duration_s: 289
+    duration_formatted: '4:49'
+    pace_s_per_km: 287
+    pace_formatted: 4'47/km
+    elevation_gain_m: 6
+    elevation_loss_m: 42
+  - label: 7–8 km
+    distance_km: 1.01
+    duration_s: 323
+    duration_formatted: '5:23'
+    pace_s_per_km: 321
+    pace_formatted: 5'21/km
+    elevation_gain_m: 30
+    elevation_loss_m: 32
+  - label: 8–9.1 km
+    distance_km: 1.01
+    duration_s: 488
+    duration_formatted: '8:08'
+    pace_s_per_km: 485
+    pace_formatted: 8'05/km
+    elevation_gain_m: 46
+    elevation_loss_m: 9
+  - label: 9.1–10.1 km
+    distance_km: 1.0
+    duration_s: 362
+    duration_formatted: '6:02'
+    pace_s_per_km: 361
+    pace_formatted: 6'01/km
+    elevation_gain_m: 51
+    elevation_loss_m: 0
+  - label: 10.1–11.1 km
+    distance_km: 1.01
+    duration_s: 323
+    duration_formatted: '5:23'
+    pace_s_per_km: 320
+    pace_formatted: 5'20/km
+    elevation_gain_m: 8
+    elevation_loss_m: 44
+  - label: 11.1–12.1 km
+    distance_km: 1.01
+    duration_s: 277
+    duration_formatted: '4:37'
+    pace_s_per_km: 274
+    pace_formatted: 4'34/km
+    elevation_gain_m: 0
+    elevation_loss_m: 27
+  - label: 12.1–13.1 km
+    distance_km: 1.0
+    duration_s: 361
+    duration_formatted: '6:01'
+    pace_s_per_km: 361
+    pace_formatted: 6'01/km
+    elevation_gain_m: 41
+    elevation_loss_m: 38
+  - label: 13.1–14.1 km
+    distance_km: 1.0
+    duration_s: 315
+    duration_formatted: '5:15'
+    pace_s_per_km: 314
+    pace_formatted: 5'14/km
+    elevation_gain_m: 27
+    elevation_loss_m: 3
+  - label: 14.1–15.1 km
+    distance_km: 1.01
+    duration_s: 338
+    duration_formatted: '5:38'
+    pace_s_per_km: 335
+    pace_formatted: 5'35/km
+    elevation_gain_m: 10
+    elevation_loss_m: 51
+  - label: 15.1–16.1 km
+    distance_km: 1.0
+    duration_s: 339
+    duration_formatted: '5:39'
+    pace_s_per_km: 338
+    pace_formatted: 5'38/km
+    elevation_gain_m: 17
+    elevation_loss_m: 15
+  - label: 16.1–17.1 km
+    distance_km: 1.0
+    duration_s: 331
+    duration_formatted: '5:31'
+    pace_s_per_km: 330
+    pace_formatted: 5'30/km
+    elevation_gain_m: 25
+    elevation_loss_m: 5
+  - label: 17.1–18.1 km
+    distance_km: 1.0
+    duration_s: 279
+    duration_formatted: '4:39'
+    pace_s_per_km: 279
+    pace_formatted: 4'39/km
+    elevation_gain_m: 3
+    elevation_loss_m: 28
+  - label: 18.1–19.1 km
+    distance_km: 1.0
+    duration_s: 347
+    duration_formatted: '5:47'
+    pace_s_per_km: 347
+    pace_formatted: 5'47/km
+    elevation_gain_m: 11
+    elevation_loss_m: 19
+  - label: 19.1–20.1 km
+    distance_km: 1.0
+    duration_s: 341
+    duration_formatted: '5:41'
+    pace_s_per_km: 340
+    pace_formatted: 5'40/km
+    elevation_gain_m: 54
+    elevation_loss_m: 0
+2018-07-06-ecotrail-reykjavik-82km:
+  title: Ecotrail Reykjavik 82 km
+  date: '2018-07-06'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2018-07-06-ecotrail-reykjavik-82km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 101.22
+    duration_s: 48719
+    duration_formatted: 13h31:59
+    elevation_gain_m: 1553
+    elevation_loss_m: 1568
+    min_elevation_m: 8
+    max_elevation_m: 335
+    avg_pace_s_per_km: 481
+    avg_pace_formatted: 8'01/km
+    avg_speed_kmh: 7.48
+    calories: 6158
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2520
+    duration_formatted: '42:00'
+    pace_s_per_km: 504
+    pace_formatted: 8'24/km
+    elevation_gain_m: 221
+    elevation_loss_m: 201
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2496
+    duration_formatted: '41:36'
+    pace_s_per_km: 499
+    pace_formatted: 8'19/km
+    elevation_gain_m: 102
+    elevation_loss_m: 69
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2223
+    duration_formatted: '37:03'
+    pace_s_per_km: 445
+    pace_formatted: 7'25/km
+    elevation_gain_m: 79
+    elevation_loss_m: 103
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2429
+    duration_formatted: '40:29'
+    pace_s_per_km: 486
+    pace_formatted: 8'06/km
+    elevation_gain_m: 145
+    elevation_loss_m: 49
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 1923
+    duration_formatted: '32:03'
+    pace_s_per_km: 384
+    pace_formatted: 6'24/km
+    elevation_gain_m: 67
+    elevation_loss_m: 15
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2461
+    duration_formatted: '41:01'
+    pace_s_per_km: 492
+    pace_formatted: 8'12/km
+    elevation_gain_m: 184
+    elevation_loss_m: 94
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2340
+    duration_formatted: '39:00'
+    pace_s_per_km: 468
+    pace_formatted: 7'48/km
+    elevation_gain_m: 69
+    elevation_loss_m: 155
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 1799
+    duration_formatted: '29:59'
+    pace_s_per_km: 360
+    pace_formatted: 6'00/km
+    elevation_gain_m: 26
+    elevation_loss_m: 5
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2654
+    duration_formatted: '44:14'
+    pace_s_per_km: 531
+    pace_formatted: 8'51/km
+    elevation_gain_m: 50
+    elevation_loss_m: 86
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 3302
+    duration_formatted: '55:02'
+    pace_s_per_km: 660
+    pace_formatted: 11'00/km
+    elevation_gain_m: 72
+    elevation_loss_m: 56
+  - label: 50–55 km
+    distance_km: 5.03
+    duration_s: 2028
+    duration_formatted: '33:48'
+    pace_s_per_km: 403
+    pace_formatted: 6'43/km
+    elevation_gain_m: 27
+    elevation_loss_m: 3
+  - label: 55–60 km
+    distance_km: 5.0
+    duration_s: 2451
+    duration_formatted: '40:51'
+    pace_s_per_km: 490
+    pace_formatted: 8'10/km
+    elevation_gain_m: 23
+    elevation_loss_m: 119
+  - label: 60–65 km
+    distance_km: 5.0
+    duration_s: 3006
+    duration_formatted: '50:06'
+    pace_s_per_km: 601
+    pace_formatted: 10'01/km
+    elevation_gain_m: 29
+    elevation_loss_m: 58
+  - label: 65–70 km
+    distance_km: 5.0
+    duration_s: 2376
+    duration_formatted: '39:36'
+    pace_s_per_km: 475
+    pace_formatted: 7'55/km
+    elevation_gain_m: 32
+    elevation_loss_m: 31
+  - label: 70–75 km
+    distance_km: 5.0
+    duration_s: 2183
+    duration_formatted: '36:23'
+    pace_s_per_km: 437
+    pace_formatted: 7'17/km
+    elevation_gain_m: 95
+    elevation_loss_m: 49
+  - label: 75–80 km
+    distance_km: 5.0
+    duration_s: 2539
+    duration_formatted: '42:19'
+    pace_s_per_km: 508
+    pace_formatted: 8'28/km
+    elevation_gain_m: 59
+    elevation_loss_m: 68
+  - label: 80–85 km
+    distance_km: 5.0
+    duration_s: 2245
+    duration_formatted: '37:25'
+    pace_s_per_km: 449
+    pace_formatted: 7'29/km
+    elevation_gain_m: 22
+    elevation_loss_m: 66
+  - label: 85–90 km
+    distance_km: 5.0
+    duration_s: 2539
+    duration_formatted: '42:19'
+    pace_s_per_km: 508
+    pace_formatted: 8'28/km
+    elevation_gain_m: 33
+    elevation_loss_m: 45
+  - label: 90–95 km
+    distance_km: 5.0
+    duration_s: 2369
+    duration_formatted: '39:29'
+    pace_s_per_km: 474
+    pace_formatted: 7'54/km
+    elevation_gain_m: 33
+    elevation_loss_m: 91
+  - label: 95–100 km
+    distance_km: 5.0
+    duration_s: 2318
+    duration_formatted: '38:38'
+    pace_s_per_km: 463
+    pace_formatted: 7'43/km
+    elevation_gain_m: 29
+    elevation_loss_m: 39
+  - label: 100–101.3 km
+    distance_km: 1.29
+    duration_s: 511
+    duration_formatted: '8:31'
+    pace_s_per_km: 397
+    pace_formatted: 6'37/km
+    elevation_gain_m: 9
+    elevation_loss_m: 13
+2019-04-13-100-miles-of-istria-green-race-67km:
+  title: 100 Miles of Istria - Green race 67 km
+  date: '2019-04-13'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2019-04-13-100-miles-of-istria-green-race-67km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 66.52
+    duration_s: 32379
+    duration_formatted: 8h59:39
+    elevation_gain_m: 2245
+    elevation_loss_m: 2302
+    min_elevation_m: 8
+    max_elevation_m: 412
+    avg_pace_s_per_km: 487
+    avg_pace_formatted: 8'07/km
+    avg_speed_kmh: 7.4
+    avg_hr: 157
+    max_hr: 188
+    calories: 5658
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.01
+    duration_s: 2206
+    duration_formatted: '36:46'
+    pace_s_per_km: 441
+    pace_formatted: 7'21/km
+    elevation_gain_m: 335
+    elevation_loss_m: 118
+    avg_hr: 174
+  - label: 5–10 km
+    distance_km: 5.01
+    duration_s: 2395
+    duration_formatted: '39:55'
+    pace_s_per_km: 478
+    pace_formatted: 7'58/km
+    elevation_gain_m: 295
+    elevation_loss_m: 215
+    avg_hr: 176
+  - label: 10–15 km
+    distance_km: 5.01
+    duration_s: 2275
+    duration_formatted: '37:55'
+    pace_s_per_km: 454
+    pace_formatted: 7'34/km
+    elevation_gain_m: 133
+    elevation_loss_m: 455
+    avg_hr: 167
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 3139
+    duration_formatted: '52:19'
+    pace_s_per_km: 627
+    pace_formatted: 10'27/km
+    elevation_gain_m: 387
+    elevation_loss_m: 26
+    avg_hr: 168
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2407
+    duration_formatted: '40:07'
+    pace_s_per_km: 481
+    pace_formatted: 8'01/km
+    elevation_gain_m: 102
+    elevation_loss_m: 392
+    avg_hr: 159
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2457
+    duration_formatted: '40:57'
+    pace_s_per_km: 491
+    pace_formatted: 8'11/km
+    elevation_gain_m: 150
+    elevation_loss_m: 262
+    avg_hr: 160
+  - label: 30–35 km
+    distance_km: 5.01
+    duration_s: 3675
+    duration_formatted: 1h01:15
+    pace_s_per_km: 733
+    pace_formatted: 12'13/km
+    elevation_gain_m: 375
+    elevation_loss_m: 109
+    avg_hr: 157
+  - label: 35–40.1 km
+    distance_km: 5.01
+    duration_s: 2274
+    duration_formatted: '37:54'
+    pace_s_per_km: 454
+    pace_formatted: 7'34/km
+    elevation_gain_m: 129
+    elevation_loss_m: 233
+    avg_hr: 161
+  - label: 40.1–45.1 km
+    distance_km: 5.01
+    duration_s: 2595
+    duration_formatted: '43:15'
+    pace_s_per_km: 518
+    pace_formatted: 8'38/km
+    elevation_gain_m: 215
+    elevation_loss_m: 95
+    avg_hr: 155
+  - label: 45.1–50.1 km
+    distance_km: 5.0
+    duration_s: 1895
+    duration_formatted: '31:35'
+    pace_s_per_km: 379
+    pace_formatted: 6'19/km
+    elevation_gain_m: 18
+    elevation_loss_m: 84
+    avg_hr: 159
+  - label: 50.1–55.1 km
+    distance_km: 5.0
+    duration_s: 2407
+    duration_formatted: '40:07'
+    pace_s_per_km: 481
+    pace_formatted: 8'01/km
+    elevation_gain_m: 88
+    elevation_loss_m: 160
+    avg_hr: 149
+  - label: 55.1–60.1 km
+    distance_km: 5.01
+    duration_s: 2249
+    duration_formatted: '37:29'
+    pace_s_per_km: 449
+    pace_formatted: 7'29/km
+    elevation_gain_m: 28
+    elevation_loss_m: 128
+    avg_hr: 151
+  - label: 60.1–65.1 km
+    distance_km: 5.0
+    duration_s: 1928
+    duration_formatted: '32:08'
+    pace_s_per_km: 385
+    pace_formatted: 6'25/km
+    elevation_gain_m: 5
+    elevation_loss_m: 44
+    avg_hr: 157
+  - label: 65.1–66.5 km
+    distance_km: 1.39
+    duration_s: 468
+    duration_formatted: '7:48'
+    pace_s_per_km: 336
+    pace_formatted: 5'36/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+    avg_hr: 166
+2019-06-08-le-trail-du-gevaudan:
+  title: Le Trail du Gévaudan
+  date: '2019-06-08'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2019-06-08-le-trail-du-gevaudan.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 49.7
+    duration_s: 24696
+    duration_formatted: 6h51:36
+    elevation_gain_m: 2024
+    elevation_loss_m: 1945
+    min_elevation_m: 574
+    max_elevation_m: 1422
+    avg_pace_s_per_km: 497
+    avg_pace_formatted: 8'17/km
+    avg_speed_kmh: 7.24
+    avg_hr: 159
+    max_hr: 188
+    calories: 4394
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 2971
+    duration_formatted: '49:31'
+    pace_s_per_km: 594
+    pace_formatted: 9'54/km
+    elevation_gain_m: 498
+    elevation_loss_m: 45
+  - label: 5–10 km
+    distance_km: 5.01
+    duration_s: 1929
+    duration_formatted: '32:09'
+    pace_s_per_km: 385
+    pace_formatted: 6'25/km
+    elevation_gain_m: 45
+    elevation_loss_m: 456
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2972
+    duration_formatted: '49:32'
+    pace_s_per_km: 594
+    pace_formatted: 9'54/km
+    elevation_gain_m: 467
+    elevation_loss_m: 160
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2921
+    duration_formatted: '48:41'
+    pace_s_per_km: 584
+    pace_formatted: 9'44/km
+    elevation_gain_m: 320
+    elevation_loss_m: 77
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2670
+    duration_formatted: '44:30'
+    pace_s_per_km: 534
+    pace_formatted: 8'54/km
+    elevation_gain_m: 259
+    elevation_loss_m: 91
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2157
+    duration_formatted: '35:57'
+    pace_s_per_km: 431
+    pace_formatted: 7'11/km
+    elevation_gain_m: 46
+    elevation_loss_m: 377
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2007
+    duration_formatted: '33:27'
+    pace_s_per_km: 401
+    pace_formatted: 6'41/km
+    elevation_gain_m: 11
+    elevation_loss_m: 111
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2349
+    duration_formatted: '39:09'
+    pace_s_per_km: 470
+    pace_formatted: 7'50/km
+    elevation_gain_m: 127
+    elevation_loss_m: 127
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2472
+    duration_formatted: '41:12'
+    pace_s_per_km: 494
+    pace_formatted: 8'14/km
+    elevation_gain_m: 130
+    elevation_loss_m: 266
+  - label: 45–49.7 km
+    distance_km: 4.72
+    duration_s: 2247
+    duration_formatted: '37:27'
+    pace_s_per_km: 476
+    pace_formatted: 7'56/km
+    elevation_gain_m: 95
+    elevation_loss_m: 216
+2019-07-13-madtrail-kv:
+  title: Mad'Trail KV
+  date: '2019-07-13'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2019-07-13-madtrail-kv.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 3.18
+    duration_s: 4718
+    duration_formatted: 1h18:38
+    elevation_gain_m: 986
+    elevation_loss_m: 6
+    min_elevation_m: 1335
+    max_elevation_m: 2321
+    avg_pace_s_per_km: 1484
+    avg_pace_formatted: 24'44/km
+    avg_speed_kmh: 2.43
+    avg_hr: 170
+    max_hr: 187
+    calories: 1011
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 445
+    duration_formatted: '7:25'
+    pace_s_per_km: 444
+    pace_formatted: 7'24/km
+    elevation_gain_m: 84
+    elevation_loss_m: 10
+    avg_hr: 174
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 1643
+    duration_formatted: '27:23'
+    pace_s_per_km: 1637
+    pace_formatted: 27'17/km
+    elevation_gain_m: 334
+    elevation_loss_m: 0
+    avg_hr: 172
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 2336
+    duration_formatted: '38:56'
+    pace_s_per_km: 2336
+    pace_formatted: 38'56/km
+    elevation_gain_m: 492
+    elevation_loss_m: 0
+    avg_hr: 169
+2019-07-14-madtrail-19km:
+  title: Mad'Trail 19K
+  date: '2019-07-14'
+  sport: Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2019-07-14-madtrail-19km.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 18.2
+    duration_s: 9921
+    duration_formatted: 2h45:21
+    elevation_gain_m: 1265
+    elevation_loss_m: 1257
+    min_elevation_m: 1218
+    max_elevation_m: 2335
+    avg_pace_s_per_km: 545
+    avg_pace_formatted: 9'05/km
+    avg_speed_kmh: 6.6
+    avg_hr: 168
+    max_hr: 183
+    calories: 2048
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 583
+    duration_formatted: '9:43'
+    pace_s_per_km: 581
+    pace_formatted: 9'41/km
+    elevation_gain_m: 86
+    elevation_loss_m: 3
+    avg_hr: 157
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 681
+    duration_formatted: '11:21'
+    pace_s_per_km: 680
+    pace_formatted: 11'20/km
+    elevation_gain_m: 153
+    elevation_loss_m: 0
+    avg_hr: 174
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 399
+    duration_formatted: '6:39'
+    pace_s_per_km: 398
+    pace_formatted: 6'38/km
+    elevation_gain_m: 11
+    elevation_loss_m: 25
+    avg_hr: 174
+  - label: 3–4 km
+    distance_km: 1.0
+    duration_s: 566
+    duration_formatted: '9:26'
+    pace_s_per_km: 566
+    pace_formatted: 9'26/km
+    elevation_gain_m: 118
+    elevation_loss_m: 0
+    avg_hr: 174
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 769
+    duration_formatted: '12:49'
+    pace_s_per_km: 768
+    pace_formatted: 12'48/km
+    elevation_gain_m: 179
+    elevation_loss_m: 0
+    avg_hr: 172
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 596
+    duration_formatted: '9:56'
+    pace_s_per_km: 594
+    pace_formatted: 9'54/km
+    elevation_gain_m: 126
+    elevation_loss_m: 0
+    avg_hr: 171
+  - label: 6–7 km
+    distance_km: 1.0
+    duration_s: 773
+    duration_formatted: '12:53'
+    pace_s_per_km: 771
+    pace_formatted: 12'51/km
+    elevation_gain_m: 158
+    elevation_loss_m: 25
+    avg_hr: 167
+  - label: 7–8 km
+    distance_km: 1.0
+    duration_s: 1018
+    duration_formatted: '16:58'
+    pace_s_per_km: 1016
+    pace_formatted: 16'56/km
+    elevation_gain_m: 204
+    elevation_loss_m: 31
+    avg_hr: 168
+  - label: 8–9 km
+    distance_km: 1.0
+    duration_s: 530
+    duration_formatted: '8:50'
+    pace_s_per_km: 528
+    pace_formatted: 8'48/km
+    elevation_gain_m: 10
+    elevation_loss_m: 85
+    avg_hr: 164
+  - label: 9–10 km
+    distance_km: 1.0
+    duration_s: 568
+    duration_formatted: '9:28'
+    pace_s_per_km: 567
+    pace_formatted: 9'27/km
+    elevation_gain_m: 3
+    elevation_loss_m: 197
+    avg_hr: 156
+  - label: 10–11 km
+    distance_km: 1.0
+    duration_s: 513
+    duration_formatted: '8:33'
+    pace_s_per_km: 513
+    pace_formatted: 8'33/km
+    elevation_gain_m: 0
+    elevation_loss_m: 228
+    avg_hr: 157
+  - label: 11–12 km
+    distance_km: 1.01
+    duration_s: 330
+    duration_formatted: '5:30'
+    pace_s_per_km: 328
+    pace_formatted: 5'28/km
+    elevation_gain_m: 0
+    elevation_loss_m: 142
+    avg_hr: 164
+  - label: 12–13 km
+    distance_km: 1.0
+    duration_s: 386
+    duration_formatted: '6:26'
+    pace_s_per_km: 385
+    pace_formatted: 6'25/km
+    elevation_gain_m: 0
+    elevation_loss_m: 160
+    avg_hr: 168
+  - label: 13–14 km
+    distance_km: 1.01
+    duration_s: 340
+    duration_formatted: '5:40'
+    pace_s_per_km: 337
+    pace_formatted: 5'37/km
+    elevation_gain_m: 3
+    elevation_loss_m: 132
+    avg_hr: 170
+  - label: 14–15 km
+    distance_km: 1.01
+    duration_s: 356
+    duration_formatted: '5:56'
+    pace_s_per_km: 353
+    pace_formatted: 5'53/km
+    elevation_gain_m: 0
+    elevation_loss_m: 128
+    avg_hr: 169
+  - label: 15–16 km
+    distance_km: 1.0
+    duration_s: 498
+    duration_formatted: '8:18'
+    pace_s_per_km: 497
+    pace_formatted: 8'17/km
+    elevation_gain_m: 57
+    elevation_loss_m: 17
+    avg_hr: 175
+  - label: 16–17 km
+    distance_km: 1.0
+    duration_s: 502
+    duration_formatted: '8:22'
+    pace_s_per_km: 501
+    pace_formatted: 8'21/km
+    elevation_gain_m: 66
+    elevation_loss_m: 32
+    avg_hr: 171
+  - label: 17–18.1 km
+    distance_km: 1.01
+    duration_s: 464
+    duration_formatted: '7:44'
+    pace_s_per_km: 461
+    pace_formatted: 7'41/km
+    elevation_gain_m: 63
+    elevation_loss_m: 22
+    avg_hr: 173
+2019-11-30-saintelyon:
+  title: SaintéLyon
+  date: '2019-12-01'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2019-11-30-saintelyon.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 77.25
+    duration_s: 37119
+    duration_formatted: 10h18:39
+    elevation_gain_m: 2187
+    elevation_loss_m: 2508
+    min_elevation_m: 161
+    max_elevation_m: 892
+    avg_pace_s_per_km: 481
+    avg_pace_formatted: 8'01/km
+    avg_speed_kmh: 7.49
+    avg_hr: 146
+    max_hr: 182
+    calories: 5603
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1838
+    duration_formatted: '30:38'
+    pace_s_per_km: 367
+    pace_formatted: 6'07/km
+    elevation_gain_m: 159
+    elevation_loss_m: 17
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1939
+    duration_formatted: '32:19'
+    pace_s_per_km: 388
+    pace_formatted: 6'28/km
+    elevation_gain_m: 96
+    elevation_loss_m: 189
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2528
+    duration_formatted: '42:08'
+    pace_s_per_km: 505
+    pace_formatted: 8'25/km
+    elevation_gain_m: 299
+    elevation_loss_m: 97
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2200
+    duration_formatted: '36:40'
+    pace_s_per_km: 440
+    pace_formatted: 7'20/km
+    elevation_gain_m: 109
+    elevation_loss_m: 117
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 3112
+    duration_formatted: '51:52'
+    pace_s_per_km: 622
+    pace_formatted: 10'22/km
+    elevation_gain_m: 332
+    elevation_loss_m: 180
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2363
+    duration_formatted: '39:23'
+    pace_s_per_km: 472
+    pace_formatted: 7'52/km
+    elevation_gain_m: 48
+    elevation_loss_m: 155
+  - label: 30–35 km
+    distance_km: 5.01
+    duration_s: 2396
+    duration_formatted: '39:56'
+    pace_s_per_km: 478
+    pace_formatted: 7'58/km
+    elevation_gain_m: 116
+    elevation_loss_m: 142
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2802
+    duration_formatted: '46:42'
+    pace_s_per_km: 560
+    pace_formatted: 9'20/km
+    elevation_gain_m: 128
+    elevation_loss_m: 290
+  - label: 40–45 km
+    distance_km: 5.01
+    duration_s: 3098
+    duration_formatted: '51:38'
+    pace_s_per_km: 619
+    pace_formatted: 10'19/km
+    elevation_gain_m: 173
+    elevation_loss_m: 230
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 2659
+    duration_formatted: '44:19'
+    pace_s_per_km: 531
+    pace_formatted: 8'51/km
+    elevation_gain_m: 149
+    elevation_loss_m: 241
+  - label: 50–55 km
+    distance_km: 5.0
+    duration_s: 1959
+    duration_formatted: '32:39'
+    pace_s_per_km: 391
+    pace_formatted: 6'31/km
+    elevation_gain_m: 11
+    elevation_loss_m: 147
+  - label: 55–60 km
+    distance_km: 5.0
+    duration_s: 2424
+    duration_formatted: '40:24'
+    pace_s_per_km: 484
+    pace_formatted: 8'04/km
+    elevation_gain_m: 119
+    elevation_loss_m: 147
+  - label: 60–65.1 km
+    distance_km: 5.01
+    duration_s: 2509
+    duration_formatted: '41:49'
+    pace_s_per_km: 501
+    pace_formatted: 8'21/km
+    elevation_gain_m: 108
+    elevation_loss_m: 110
+  - label: 65.1–70.1 km
+    distance_km: 5.0
+    duration_s: 2249
+    duration_formatted: '37:29'
+    pace_s_per_km: 450
+    pace_formatted: 7'30/km
+    elevation_gain_m: 94
+    elevation_loss_m: 176
+  - label: 70.1–75.1 km
+    distance_km: 5.01
+    duration_s: 2381
+    duration_formatted: '39:41'
+    pace_s_per_km: 476
+    pace_formatted: 7'56/km
+    elevation_gain_m: 172
+    elevation_loss_m: 205
+  - label: 75.1–77.2 km
+    distance_km: 2.13
+    duration_s: 661
+    duration_formatted: '11:01'
+    pace_s_per_km: 310
+    pace_formatted: 5'10/km
+    elevation_gain_m: 24
+    elevation_loss_m: 23
+2020-09-12-utv:
+  title: Ultra Trail du Vercors
+  date: '2020-09-12'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2020-09-12-utv.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 61.43
+    duration_s: 39005
+    duration_formatted: 10h50:05
+    elevation_gain_m: 2996
+    elevation_loss_m: 2988
+    min_elevation_m: 1101
+    max_elevation_m: 2185
+    avg_pace_s_per_km: 635
+    avg_pace_formatted: 10'35/km
+    avg_speed_kmh: 5.67
+    avg_hr: 135
+    max_hr: 175
+    calories: 5919
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.01
+    duration_s: 2963
+    duration_formatted: '49:23'
+    pace_s_per_km: 592
+    pace_formatted: 9'52/km
+    elevation_gain_m: 543
+    elevation_loss_m: 0
+    avg_hr: 164
+  - label: 5–10 km
+    distance_km: 5.01
+    duration_s: 4528
+    duration_formatted: 1h15:28
+    pace_s_per_km: 905
+    pace_formatted: 15'05/km
+    elevation_gain_m: 677
+    elevation_loss_m: 211
+    avg_hr: 161
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 4445
+    duration_formatted: 1h14:05
+    pace_s_per_km: 889
+    pace_formatted: 14'49/km
+    elevation_gain_m: 200
+    elevation_loss_m: 632
+    avg_hr: 156
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2758
+    duration_formatted: '45:58'
+    pace_s_per_km: 552
+    pace_formatted: 9'12/km
+    elevation_gain_m: 85
+    elevation_loss_m: 360
+    avg_hr: 157
+  - label: 20–25 km
+    distance_km: 5.01
+    duration_s: 3017
+    duration_formatted: '50:17'
+    pace_s_per_km: 603
+    pace_formatted: 10'03/km
+    elevation_gain_m: 254
+    elevation_loss_m: 250
+    avg_hr: 151
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 3420
+    duration_formatted: '57:00'
+    pace_s_per_km: 684
+    pace_formatted: 11'24/km
+    elevation_gain_m: 85
+    elevation_loss_m: 311
+    avg_hr: 144
+  - label: 30–35 km
+    distance_km: 5.01
+    duration_s: 3382
+    duration_formatted: '56:22'
+    pace_s_per_km: 675
+    pace_formatted: 11'15/km
+    elevation_gain_m: 309
+    elevation_loss_m: 70
+    avg_hr: 142
+  - label: 35–40 km
+    distance_km: 5.01
+    duration_s: 3458
+    duration_formatted: '57:38'
+    pace_s_per_km: 690
+    pace_formatted: 11'30/km
+    elevation_gain_m: 165
+    elevation_loss_m: 284
+    avg_hr: 134
+  - label: 40–45.1 km
+    distance_km: 5.01
+    duration_s: 2938
+    duration_formatted: '48:58'
+    pace_s_per_km: 587
+    pace_formatted: 9'47/km
+    elevation_gain_m: 131
+    elevation_loss_m: 138
+    avg_hr: 140
+  - label: 45.1–50.4 km
+    distance_km: 5.38
+    duration_s: 2715
+    duration_formatted: '45:15'
+    pace_s_per_km: 504
+    pace_formatted: 8'24/km
+    elevation_gain_m: 259
+    elevation_loss_m: 136
+    avg_hr: 137
+  - label: 50.4–54.4 km
+    distance_km: 4.01
+    duration_s: 1706
+    duration_formatted: '28:26'
+    pace_s_per_km: 425
+    pace_formatted: 7'05/km
+    elevation_gain_m: 11
+    elevation_loss_m: 186
+    avg_hr: 122
+2021-11-21-saintesprint:
+  title: La SaintéSprint
+  date: '2021-11-27'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2021-11-21-saintesprint.json"
+  has_track: true
+  has_elevation: true
+  has_hr: false
+  metrics:
+    distance_km: 23.22
+    duration_s: 6798
+    duration_formatted: 1h53:18
+    elevation_gain_m: 439
+    elevation_loss_m: 100
+    min_elevation_m: 233
+    max_elevation_m: 344
+    avg_pace_s_per_km: 293
+    avg_pace_formatted: 4'53/km
+    avg_speed_kmh: 12.3
+    calories: 1532
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 262
+    duration_formatted: '4:22'
+    pace_s_per_km: 261
+    pace_formatted: 4'21/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 240
+    duration_formatted: '4:00'
+    pace_s_per_km: 239
+    pace_formatted: 3'59/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 234
+    duration_formatted: '3:54'
+    pace_s_per_km: 233
+    pace_formatted: 3'53/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 3–4 km
+    distance_km: 1.0
+    duration_s: 302
+    duration_formatted: '5:02'
+    pace_s_per_km: 302
+    pace_formatted: 5'02/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 261
+    duration_formatted: '4:21'
+    pace_s_per_km: 261
+    pace_formatted: 4'21/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 301
+    duration_formatted: '5:01'
+    pace_s_per_km: 301
+    pace_formatted: 5'01/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 6–7 km
+    distance_km: 1.0
+    duration_s: 300
+    duration_formatted: '5:00'
+    pace_s_per_km: 300
+    pace_formatted: 5'00/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 7–8 km
+    distance_km: 1.0
+    duration_s: 291
+    duration_formatted: '4:51'
+    pace_s_per_km: 290
+    pace_formatted: 4'50/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 8–9 km
+    distance_km: 1.0
+    duration_s: 277
+    duration_formatted: '4:37'
+    pace_s_per_km: 277
+    pace_formatted: 4'37/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 9–10 km
+    distance_km: 1.0
+    duration_s: 271
+    duration_formatted: '4:31'
+    pace_s_per_km: 271
+    pace_formatted: 4'31/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 10–11 km
+    distance_km: 1.0
+    duration_s: 274
+    duration_formatted: '4:34'
+    pace_s_per_km: 273
+    pace_formatted: 4'33/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 11–12 km
+    distance_km: 1.0
+    duration_s: 284
+    duration_formatted: '4:44'
+    pace_s_per_km: 284
+    pace_formatted: 4'44/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 12–13 km
+    distance_km: 1.0
+    duration_s: 285
+    duration_formatted: '4:45'
+    pace_s_per_km: 284
+    pace_formatted: 4'44/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 13–14 km
+    distance_km: 1.0
+    duration_s: 320
+    duration_formatted: '5:20'
+    pace_s_per_km: 320
+    pace_formatted: 5'20/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+  - label: 14–15 km
+    distance_km: 1.0
+    duration_s: 310
+    duration_formatted: '5:10'
+    pace_s_per_km: 310
+    pace_formatted: 5'10/km
+    elevation_gain_m: 0
+    elevation_loss_m: 3
+  - label: 15–16 km
+    distance_km: 1.0
+    duration_s: 286
+    duration_formatted: '4:46'
+    pace_s_per_km: 286
+    pace_formatted: 4'46/km
+    elevation_gain_m: 0
+    elevation_loss_m: 13
+  - label: 16–17 km
+    distance_km: 1.0
+    duration_s: 261
+    duration_formatted: '4:21'
+    pace_s_per_km: 260
+    pace_formatted: 4'20/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 17–18 km
+    distance_km: 1.0
+    duration_s: 429
+    duration_formatted: '7:09'
+    pace_s_per_km: 428
+    pace_formatted: 7'08/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 18–19 km
+    distance_km: 1.0
+    duration_s: 350
+    duration_formatted: '5:50'
+    pace_s_per_km: 349
+    pace_formatted: 5'49/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 19–20 km
+    distance_km: 1.0
+    duration_s: 297
+    duration_formatted: '4:57'
+    pace_s_per_km: 296
+    pace_formatted: 4'56/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 20–21 km
+    distance_km: 1.0
+    duration_s: 322
+    duration_formatted: '5:22'
+    pace_s_per_km: 321
+    pace_formatted: 5'21/km
+    elevation_gain_m: 0
+    elevation_loss_m: 5
+  - label: 21–22 km
+    distance_km: 1.0
+    duration_s: 314
+    duration_formatted: '5:14'
+    pace_s_per_km: 314
+    pace_formatted: 5'14/km
+    elevation_gain_m: 0
+    elevation_loss_m: 13
+  - label: 22–23 km
+    distance_km: 1.0
+    duration_s: 263
+    duration_formatted: '4:23'
+    pace_s_per_km: 263
+    pace_formatted: 4'23/km
+    elevation_gain_m: 0
+    elevation_loss_m: 18
+2022-07-21-ut4m-20-vercors:
+  title: Ut4M 20 Vercors
+  date: '2022-07-21'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2022-07-21-ut4m-20-vercors.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 19.77
+    duration_s: 9991
+    duration_formatted: 2h46:31
+    elevation_gain_m: 1745
+    elevation_loss_m: 596
+    min_elevation_m: 246
+    max_elevation_m: 1895
+    avg_pace_s_per_km: 505
+    avg_pace_formatted: 8'25/km
+    avg_speed_kmh: 7.12
+    avg_hr: 156
+    max_hr: 178
+    calories: 2049
+  split_distance_km: 1
+  splits:
+  - label: 0–1 km
+    distance_km: 1.0
+    duration_s: 328
+    duration_formatted: '5:28'
+    pace_s_per_km: 328
+    pace_formatted: 5'28/km
+    elevation_gain_m: 23
+    elevation_loss_m: 16
+    avg_hr: 151
+  - label: 1–2 km
+    distance_km: 1.0
+    duration_s: 345
+    duration_formatted: '5:45'
+    pace_s_per_km: 344
+    pace_formatted: 5'44/km
+    elevation_gain_m: 42
+    elevation_loss_m: 19
+    avg_hr: 155
+  - label: 2–3 km
+    distance_km: 1.0
+    duration_s: 410
+    duration_formatted: '6:50'
+    pace_s_per_km: 410
+    pace_formatted: 6'50/km
+    elevation_gain_m: 76
+    elevation_loss_m: 0
+    avg_hr: 164
+  - label: 3–4 km
+    distance_km: 1.0
+    duration_s: 396
+    duration_formatted: '6:36'
+    pace_s_per_km: 395
+    pace_formatted: 6'35/km
+    elevation_gain_m: 63
+    elevation_loss_m: 11
+    avg_hr: 165
+  - label: 4–5 km
+    distance_km: 1.0
+    duration_s: 381
+    duration_formatted: '6:21'
+    pace_s_per_km: 380
+    pace_formatted: 6'20/km
+    elevation_gain_m: 63
+    elevation_loss_m: 6
+    avg_hr: 162
+  - label: 5–6 km
+    distance_km: 1.0
+    duration_s: 564
+    duration_formatted: '9:24'
+    pace_s_per_km: 563
+    pace_formatted: 9'23/km
+    elevation_gain_m: 132
+    elevation_loss_m: 0
+    avg_hr: 159
+  - label: 6–7 km
+    distance_km: 1.0
+    duration_s: 497
+    duration_formatted: '8:17'
+    pace_s_per_km: 496
+    pace_formatted: 8'16/km
+    elevation_gain_m: 100
+    elevation_loss_m: 0
+    avg_hr: 161
+  - label: 7–8 km
+    distance_km: 1.0
+    duration_s: 525
+    duration_formatted: '8:45'
+    pace_s_per_km: 524
+    pace_formatted: 8'44/km
+    elevation_gain_m: 115
+    elevation_loss_m: 0
+    avg_hr: 160
+  - label: 8–9 km
+    distance_km: 1.0
+    duration_s: 569
+    duration_formatted: '9:29'
+    pace_s_per_km: 568
+    pace_formatted: 9'28/km
+    elevation_gain_m: 137
+    elevation_loss_m: 0
+    avg_hr: 159
+  - label: 9–10 km
+    distance_km: 1.0
+    duration_s: 540
+    duration_formatted: '9:00'
+    pace_s_per_km: 539
+    pace_formatted: 8'59/km
+    elevation_gain_m: 120
+    elevation_loss_m: 0
+    avg_hr: 157
+  - label: 10–11 km
+    distance_km: 1.0
+    duration_s: 771
+    duration_formatted: '12:51'
+    pace_s_per_km: 770
+    pace_formatted: 12'50/km
+    elevation_gain_m: 173
+    elevation_loss_m: 0
+    avg_hr: 156
+  - label: 11–12 km
+    distance_km: 1.0
+    duration_s: 754
+    duration_formatted: '12:34'
+    pace_s_per_km: 753
+    pace_formatted: 12'33/km
+    elevation_gain_m: 177
+    elevation_loss_m: 23
+    avg_hr: 156
+  - label: 12–13 km
+    distance_km: 1.0
+    duration_s: 995
+    duration_formatted: '16:35'
+    pace_s_per_km: 992
+    pace_formatted: 16'32/km
+    elevation_gain_m: 230
+    elevation_loss_m: 11
+    avg_hr: 155
+  - label: 13–14 km
+    distance_km: 1.0
+    duration_s: 992
+    duration_formatted: '16:32'
+    pace_s_per_km: 992
+    pace_formatted: 16'32/km
+    elevation_gain_m: 218
+    elevation_loss_m: 0
+    avg_hr: 153
+  - label: 14–15 km
+    distance_km: 1.0
+    duration_s: 602
+    duration_formatted: '10:02'
+    pace_s_per_km: 602
+    pace_formatted: 10'02/km
+    elevation_gain_m: 37
+    elevation_loss_m: 99
+    avg_hr: 144
+  - label: 15–16 km
+    distance_km: 1.0
+    duration_s: 338
+    duration_formatted: '5:38'
+    pace_s_per_km: 338
+    pace_formatted: 5'38/km
+    elevation_gain_m: 5
+    elevation_loss_m: 87
+    avg_hr: 146
+  - label: 16–17 km
+    distance_km: 1.0
+    duration_s: 289
+    duration_formatted: '4:49'
+    pace_s_per_km: 288
+    pace_formatted: 4'48/km
+    elevation_gain_m: 0
+    elevation_loss_m: 86
+    avg_hr: 152
+  - label: 17–18 km
+    distance_km: 1.0
+    duration_s: 317
+    duration_formatted: '5:17'
+    pace_s_per_km: 316
+    pace_formatted: 5'16/km
+    elevation_gain_m: 0
+    elevation_loss_m: 113
+    avg_hr: 152
+  - label: 18–19 km
+    distance_km: 1.0
+    duration_s: 269
+    duration_formatted: '4:29'
+    pace_s_per_km: 269
+    pace_formatted: 4'29/km
+    elevation_gain_m: 0
+    elevation_loss_m: 94
+    avg_hr: 159
+  - label: 19–19.4 km
+    distance_km: 0.33
+    duration_s: 98
+    duration_formatted: '1:38'
+    pace_s_per_km: 293
+    pace_formatted: 4'53/km
+    elevation_gain_m: 5
+    elevation_loss_m: 8
+    avg_hr: 170
+2022-12-03-saintexpress:
+  title: La SaintExpress
+  date: '2022-12-03'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2022-12-03-saintexpress.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  note: Trace reconstituée à partir de 2 segments suite au crash de la montre vers
+    le km 14,4.
+  metrics:
+    distance_km: 45.32
+    duration_s: 17028
+    duration_formatted: 4h43:48
+    elevation_gain_m: 1100
+    elevation_loss_m: 1623
+    min_elevation_m: 163
+    max_elevation_m: 872
+    avg_pace_s_per_km: 376
+    avg_pace_formatted: 6'16/km
+    avg_speed_kmh: 9.58
+    avg_hr: 158
+    max_hr: 184
+    calories: 2290
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1599
+    duration_formatted: '26:39'
+    pace_s_per_km: 320
+    pace_formatted: 5'20/km
+    elevation_gain_m: 119
+    elevation_loss_m: 71
+    avg_hr: 172
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 2270
+    duration_formatted: '37:50'
+    pace_s_per_km: 454
+    pace_formatted: 7'34/km
+    elevation_gain_m: 223
+    elevation_loss_m: 334
+    avg_hr: 167
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 1844
+    duration_formatted: '30:44'
+    pace_s_per_km: 369
+    pace_formatted: 6'09/km
+    elevation_gain_m: 149
+    elevation_loss_m: 274
+    avg_hr: 163
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1823
+    duration_formatted: '30:23'
+    pace_s_per_km: 364
+    pace_formatted: 6'04/km
+    elevation_gain_m: 97
+    elevation_loss_m: 200
+    avg_hr: 158
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 1750
+    duration_formatted: '29:10'
+    pace_s_per_km: 350
+    pace_formatted: 5'50/km
+    elevation_gain_m: 67
+    elevation_loss_m: 134
+    avg_hr: 159
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 1998
+    duration_formatted: '33:18'
+    pace_s_per_km: 400
+    pace_formatted: 6'40/km
+    elevation_gain_m: 103
+    elevation_loss_m: 96
+    avg_hr: 153
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 1866
+    duration_formatted: '31:06'
+    pace_s_per_km: 373
+    pace_formatted: 6'13/km
+    elevation_gain_m: 60
+    elevation_loss_m: 66
+    avg_hr: 151
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 1997
+    duration_formatted: '33:17'
+    pace_s_per_km: 399
+    pace_formatted: 6'39/km
+    elevation_gain_m: 135
+    elevation_loss_m: 210
+    avg_hr: 150
+  - label: 40–44.7 km
+    distance_km: 4.73
+    duration_s: 1732
+    duration_formatted: '28:52'
+    pace_s_per_km: 366
+    pace_formatted: 6'06/km
+    elevation_gain_m: 73
+    elevation_loss_m: 143
+    avg_hr: 151
+2023-04-22-transaubrac-50k:
+  title: TransAubrac 50K
+  date: '2023-04-22'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2023-04-22-transaubrac-50k.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 53.58
+    duration_s: 24248
+    duration_formatted: 6h44:08
+    elevation_gain_m: 1936
+    elevation_loss_m: 2509
+    min_elevation_m: 424
+    max_elevation_m: 1440
+    avg_pace_s_per_km: 453
+    avg_pace_formatted: 7'33/km
+    avg_speed_kmh: 7.95
+    avg_hr: 143
+    max_hr: 182
+    calories: 2735
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1747
+    duration_formatted: '29:07'
+    pace_s_per_km: 349
+    pace_formatted: 5'49/km
+    elevation_gain_m: 180
+    elevation_loss_m: 23
+    avg_hr: 152
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1945
+    duration_formatted: '32:25'
+    pace_s_per_km: 389
+    pace_formatted: 6'29/km
+    elevation_gain_m: 183
+    elevation_loss_m: 39
+    avg_hr: 158
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 2090
+    duration_formatted: '34:50'
+    pace_s_per_km: 418
+    pace_formatted: 6'58/km
+    elevation_gain_m: 186
+    elevation_loss_m: 142
+    avg_hr: 151
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 2195
+    duration_formatted: '36:35'
+    pace_s_per_km: 439
+    pace_formatted: 7'19/km
+    elevation_gain_m: 151
+    elevation_loss_m: 159
+    avg_hr: 152
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 2129
+    duration_formatted: '35:29'
+    pace_s_per_km: 426
+    pace_formatted: 7'06/km
+    elevation_gain_m: 72
+    elevation_loss_m: 184
+    avg_hr: 147
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 2654
+    duration_formatted: '44:14'
+    pace_s_per_km: 531
+    pace_formatted: 8'51/km
+    elevation_gain_m: 175
+    elevation_loss_m: 73
+    avg_hr: 133
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2027
+    duration_formatted: '33:47'
+    pace_s_per_km: 405
+    pace_formatted: 6'45/km
+    elevation_gain_m: 3
+    elevation_loss_m: 354
+    avg_hr: 143
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 2352
+    duration_formatted: '39:12'
+    pace_s_per_km: 470
+    pace_formatted: 7'50/km
+    elevation_gain_m: 156
+    elevation_loss_m: 296
+    avg_hr: 79
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 2597
+    duration_formatted: '43:17'
+    pace_s_per_km: 519
+    pace_formatted: 8'39/km
+    elevation_gain_m: 193
+    elevation_loss_m: 295
+    avg_hr: 79
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 2122
+    duration_formatted: '35:22'
+    pace_s_per_km: 424
+    pace_formatted: 7'04/km
+    elevation_gain_m: 117
+    elevation_loss_m: 359
+    avg_hr: 79
+  - label: 50–53.2 km
+    distance_km: 3.21
+    duration_s: 1198
+    duration_formatted: '19:58'
+    pace_s_per_km: 373
+    pace_formatted: 6'13/km
+    elevation_gain_m: 16
+    elevation_loss_m: 77
+    avg_hr: 79
+2023-09-23-trail-de-la-digue:
+  title: Trail de la digue
+  date: '2023-09-23'
+  sport: Trail Running
+  race_type: trail
+  default_layer: relief
+  source: suunto
+  track_url: "/assets/data/races/2023-09-23-trail-de-la-digue.json"
+  has_track: true
+  has_elevation: true
+  has_hr: true
+  metrics:
+    distance_km: 54.57
+    duration_s: 19188
+    duration_formatted: 5h19:48
+    elevation_gain_m: 558
+    elevation_loss_m: 531
+    min_elevation_m: 3
+    max_elevation_m: 59
+    avg_pace_s_per_km: 352
+    avg_pace_formatted: 5'52/km
+    avg_speed_kmh: 10.24
+    avg_hr: 161
+    max_hr: 180
+    calories: 4183
+  split_distance_km: 5
+  splits:
+  - label: 0–5 km
+    distance_km: 5.0
+    duration_s: 1403
+    duration_formatted: '23:23'
+    pace_s_per_km: 280
+    pace_formatted: 4'40/km
+    elevation_gain_m: 3
+    elevation_loss_m: 8
+    avg_hr: 169
+  - label: 5–10 km
+    distance_km: 5.0
+    duration_s: 1426
+    duration_formatted: '23:46'
+    pace_s_per_km: 285
+    pace_formatted: 4'45/km
+    elevation_gain_m: 10
+    elevation_loss_m: 8
+    avg_hr: 172
+  - label: 10–15 km
+    distance_km: 5.0
+    duration_s: 1402
+    duration_formatted: '23:22'
+    pace_s_per_km: 280
+    pace_formatted: 4'40/km
+    elevation_gain_m: 0
+    elevation_loss_m: 0
+    avg_hr: 171
+  - label: 15–20 km
+    distance_km: 5.0
+    duration_s: 1533
+    duration_formatted: '25:33'
+    pace_s_per_km: 306
+    pace_formatted: 5'06/km
+    elevation_gain_m: 57
+    elevation_loss_m: 53
+    avg_hr: 170
+  - label: 20–25 km
+    distance_km: 5.0
+    duration_s: 1668
+    duration_formatted: '27:48'
+    pace_s_per_km: 333
+    pace_formatted: 5'33/km
+    elevation_gain_m: 67
+    elevation_loss_m: 26
+    avg_hr: 167
+  - label: 25–30 km
+    distance_km: 5.0
+    duration_s: 1757
+    duration_formatted: '29:17'
+    pace_s_per_km: 351
+    pace_formatted: 5'51/km
+    elevation_gain_m: 66
+    elevation_loss_m: 105
+    avg_hr: 164
+  - label: 30–35 km
+    distance_km: 5.0
+    duration_s: 2444
+    duration_formatted: '40:44'
+    pace_s_per_km: 489
+    pace_formatted: 8'09/km
+    elevation_gain_m: 110
+    elevation_loss_m: 106
+    avg_hr: 155
+  - label: 35–40 km
+    distance_km: 5.0
+    duration_s: 1972
+    duration_formatted: '32:52'
+    pace_s_per_km: 394
+    pace_formatted: 6'34/km
+    elevation_gain_m: 29
+    elevation_loss_m: 27
+    avg_hr: 155
+  - label: 40–45 km
+    distance_km: 5.0
+    duration_s: 1897
+    duration_formatted: '31:37'
+    pace_s_per_km: 379
+    pace_formatted: 6'19/km
+    elevation_gain_m: 51
+    elevation_loss_m: 29
+    avg_hr: 148
+  - label: 45–50 km
+    distance_km: 5.0
+    duration_s: 1930
+    duration_formatted: '32:10'
+    pace_s_per_km: 386
+    pace_formatted: 6'26/km
+    elevation_gain_m: 67
+    elevation_loss_m: 65
+    avg_hr: 159
+  - label: 50–54.5 km
+    distance_km: 4.47
+    duration_s: 1745
+    duration_formatted: '29:05'
+    pace_s_per_km: 390
+    pace_formatted: 6'30/km
+    elevation_gain_m: 34
+    elevation_loss_m: 37
+    avg_hr: 155

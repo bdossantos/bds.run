@@ -16,7 +16,7 @@ rank: 231
 
 231 sur 1235 arrivants.
 
-{% include strava_embed.md id='620283722' %}
+{% include race_activity.html id='2016-06-29-cortina-trail' %}
 
 ### Photos
 

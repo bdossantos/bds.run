@@ -1,6 +1,9 @@
 (function () {
   'use strict';
 
+  var OSM_TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+  var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+
   function getPrimaryColor() {
     return getComputedStyle(document.documentElement).getPropertyValue('--pico-primary').trim() || '#1095c1';
   }
@@ -26,7 +29,14 @@
     var container = document.createElement('div');
 
     var title = document.createElement('strong');
-    title.textContent = props['Race name'] || '';
+    if (props['URL']) {
+      var link = document.createElement('a');
+      link.href = props['URL'];
+      link.textContent = props['Race name'] || '';
+      title.appendChild(link);
+    } else {
+      title.textContent = props['Race name'] || '';
+    }
     container.appendChild(title);
 
     if (props['Date']) {
@@ -68,9 +78,9 @@
     if (!racesData || !racesData.features) return;
 
     var map = L.map(mapEl).setView([46.5, 2.5], 4);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      maxZoom: 18
+    L.tileLayer(OSM_TILES, {
+      attribution: TILE_ATTR,
+      maxZoom: 19
     }).addTo(map);
 
     var bounds = [];

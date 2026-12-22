@@ -15,4 +15,4 @@ rank: 45
 
 Classement 45/448, et environ 1Km dans la mauvaise direction.
 
-{% include strava_embed.md id='583244352' %}
+{% include race_activity.html id='2016-05-24-ecotrail-oslo-30km' %}

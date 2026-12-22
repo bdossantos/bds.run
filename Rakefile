@@ -103,6 +103,7 @@ desc 'Run Ruby script tests'
 task :test do
   puts '--> Running tests'
   run_command(['ruby', '_scripts/test_activity_summary.rb'])
+  run_command(['ruby', '_scripts/test_race_tracks.rb'])
 end
 
 desc 'Full build task'
@@ -120,4 +121,18 @@ desc 'Generate activity summary from CSV data'
 task :generate_activity_summary do
   puts '--> Generating activity summary'
   run_command(['ruby', '_scripts/generate_activity_summary.rb'])
+end
+
+desc 'Fetch raw race GPX/FIT tracks from Suunto / Sports Tracker (requires SUUNTO_SESSION_KEY)'
+task :fetch_race_tracks do
+  puts '--> Fetching raw race tracks from Suunto / Sports Tracker'
+  run_command(['ruby', '_scripts/fetch_race_tracks.rb'])
+end
+
+desc 'Consolidate race tracks and metrics into _data/race_tracks.yml, assets/data/races/, and _data/races.json'
+task :consolidate_race_tracks, [:input] do |_t, args|
+  puts '--> Consolidating race tracks'
+  cmd = ['ruby', '_scripts/consolidate_race_tracks.rb']
+  cmd += ['--input', args[:input]] if args[:input] && !args[:input].empty?
+  run_command(cmd)
 end

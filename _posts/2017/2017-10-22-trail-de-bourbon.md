@@ -39,7 +39,7 @@ Next.
 
 ### Ma course
 
-{% include strava_embed.md id='1240956726' %}
+{% include race_activity.html id='2017-10-22-trail-de-bourbon' %}
 
 ### Photos
 

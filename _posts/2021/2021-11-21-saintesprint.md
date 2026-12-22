@@ -32,7 +32,7 @@ Les moins :
 
 ### Ma course
 
-{% include strava_embed.md id='6315194967' %}
+{% include race_activity.html id='2021-11-21-saintesprint' %}
 
 <!--
 vim:spell spelllang=fr

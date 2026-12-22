@@ -17,7 +17,7 @@ beaucoup de boue, du vent violent sur la Caldera.
 
 ### Ma course
 
-{% include strava_embed.md id='1008465238' %}
+{% include race_activity.html id='2017-05-27-azores-trail-run-faial-costa-a-costa' %}
 
 ### Photos
 

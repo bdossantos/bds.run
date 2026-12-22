@@ -18,7 +18,7 @@ Contre performance, il est temps de s'y remettre sérieusement !
 
 ### Ma course
 
-{% include strava_embed.md id='1569642543' %}
+{% include race_activity.html id='2018-05-14-trail-des-forts' %}
 
 <!--
 vim:spell spelllang=fr

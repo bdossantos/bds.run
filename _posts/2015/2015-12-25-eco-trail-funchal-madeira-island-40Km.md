@@ -27,5 +27,9 @@ vraiment pris cher sachant que je me suis blessé une semaine avant.
 Une bonne [tendinite du fascia lata][2] bien handicapante dans toutes
 les descentes.
 
+### Ma course
+
+{% include race_activity.html id='2015-12-25-eco-trail-funchal-madeira-island-40km' %}
+
 [1]: https://ecotrailmadeira.com/
 [2]: https://entrainement-sportif.fr/tendinite-fascia-lata.htm

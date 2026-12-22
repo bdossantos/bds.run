@@ -1,0 +1,272 @@
+# Canonical manifest of all competition race posts with GPS activities.
+# Used by _scripts/fetch_race_tracks.rb and _scripts/consolidate_race_tracks.rb.
+#
+# To add a future race:
+#   1. Append an entry below with its slug, post path, permalink URL, and Suunto ID(s)
+#      (or drop a matching <slug>.gpx / .fit / .tcx file when consolidating).
+#   2. Add `{% include race_activity.html id='<slug>' %}` to the race post.
+#   3. Run `bundle exec rake consolidate_race_tracks[path/to/file.gpx]`
+#      (or `SUUNTO_SESSION_KEY=... bundle exec rake fetch_race_tracks && bundle exec rake consolidate_race_tracks`).
+
+- slug: 2015-12-25-eco-trail-funchal-madeira-island-40km
+  title: "Eco-Trail Funchal-Madeira Island 40 km"
+  post: _posts/2015/2015-12-25-eco-trail-funchal-madeira-island-40Km.md
+  url: /2015/12/25/eco-trail-funchal-madeira-island-40Km.html
+  race_date: "2015-10-31"
+  suunto_ids:
+    - "5e125792ac2fd0266160deb4"
+  strava_id: "423849803"
+
+- slug: 2016-03-19-ecotrail-de-paris-30km
+  title: "Ecotrail de Paris 30 km"
+  post: _posts/2016/2016-03-19-ecotrail-de-paris-30Km.md
+  url: /2016/03/19/ecotrail-de-paris-30Km.html
+  race_date: "2016-03-19"
+  suunto_ids:
+    - "5e1257a0ac2fd0266160ded7"
+  strava_id: "520826081"
+
+- slug: 2016-05-05-transvulcania-km-vertical
+  title: "Transvulcania - KM Vertical"
+  post: _posts/2016/2016-05-05-transvulcania-km-vertical.md
+  url: /2016/05/05/transvulcania-km-vertical.html
+  race_date: "2016-05-05"
+  suunto_ids:
+    - "5e1257b26cb4f3380160df0a"
+  strava_id: "566719309"
+
+- slug: 2016-05-07-transvulcania-half-marathon
+  title: "Transvulcania - Half Marathon"
+  post: _posts/2016/2016-05-07-transvulcania-half-marathon.md
+  url: /2016/05/07/transvulcania-half-marathon.html
+  race_date: "2016-05-07"
+  suunto_ids:
+    - "5e1257b4ac2fd0266160df0d"
+  strava_id: "568110091"
+
+- slug: 2016-05-24-ecotrail-oslo-30km
+  title: "Ecotrail Oslo - 30 km"
+  post: _posts/2016/2016-05-24-ecotrail-oslo-30km.md
+  url: /2016/05/24/ecotrail-oslo-30km.html
+  race_date: "2016-05-21"
+  suunto_ids:
+    - "5e1257b8ac2fd0266160df17"
+  strava_id: "583244352"
+
+- slug: 2016-06-29-cortina-trail
+  title: "Cortina Trail"
+  post: _posts/2016/2016-06-29-cortina-trail.md
+  url: /2016/06/29/cortina-trail.html
+  race_date: "2016-06-25"
+  suunto_ids:
+    - "5e1257c310c1885b1d60df36"
+  strava_id: "620283722"
+
+- slug: 2016-09-26-vietnam-mountain-marathon
+  title: "Vietnam Mountain Marathon"
+  post: _posts/2016/2016-09-26-vietnam-mountain-marathon.md
+  url: /2016/09/26/vietnam-mountain-marathon.html
+  race_date: "2016-09-24"
+  suunto_ids:
+    - "5e1257e5dcf6df093760df95"
+  strava_id: "723122337"
+
+- slug: 2016-10-22-cappadocia-trail-60k
+  title: "Cappadocia Trail 60 km"
+  post: _posts/2016/2016-10-22-cappadocia-trail-60k.md
+  url: /2016/10/22/cappadocia-trail-60k.html
+  race_date: "2016-10-22"
+  suunto_ids:
+    - "5e1257ef6cb4f3380160dfa6"
+  strava_id: "752344313"
+
+- slug: 2016-11-27-marocco-race-65k
+  title: "Morocco Race 65K"
+  post: _posts/2016/2016-11-27-marocco-race-65k.md
+  url: /2016/11/27/marocco-race-65k.html
+  race_date: "2016-11-26"
+  suunto_ids:
+    - "5e125807dcf6df093760dfd0"
+  strava_id: "786321977"
+
+- slug: 2017-04-09-marathon-de-paris
+  title: "Marathon de Paris - DNF"
+  post: _posts/2017/2017-04-09-marathon-de-paris.md
+  url: /2017/04/09/marathon-de-paris.html
+  race_date: "2017-04-09"
+  race_type: road
+  suunto_ids:
+    - "5e1258336cb4f3380160e03a"
+  strava_id: "934234360"
+
+- slug: 2017-05-26-azores-trail-run-pico-vertical-kilometer
+  title: "Azores Trail Run - Pico Vertical Kilometer"
+  post: _posts/2017/2017-05-26-azores-trail-run-pico-vertical-kilometer.md
+  url: /2017/05/26/azores-trail-run-pico-vertical-kilometer.html
+  race_date: "2017-05-26"
+  suunto_ids:
+    - "5e12585510c1885b1d60e0b5"
+  strava_id: "1006659692"
+
+- slug: 2017-05-27-azores-trail-run-faial-costa-a-costa
+  title: "Azores Trail Run - Faial Costa a Costa"
+  post: _posts/2017/2017-05-27-azores-trail-run-faial-costa-a-costa.md
+  url: /2017/05/27/azores-trail-run-faial-costa-a-costa.html
+  race_date: "2017-05-27"
+  suunto_ids:
+    - "5e125856ac2fd0266160e0b7"
+  strava_id: "1008465238"
+
+- slug: 2017-06-17-ecotrail-stockholm-45km
+  title: "Ecotrail Stockholm 45 km"
+  post: _posts/2017/2017-06-17-ecotrail-stockholm-45km.md
+  url: /2017/06/17/ecotrail-stockholm-45km.html
+  race_date: "2017-06-17"
+  suunto_ids:
+    - "5e12586710c1885b1d60e0ee"
+  strava_id: "1040917318"
+
+- slug: 2017-09-10-ultra-trail-harricana-65km
+  title: "Ultra-Trail Harricana 65 km"
+  post: _posts/2017/2017-09-10-ultra-trail-harricana-65km.md
+  url: /2017/09/10/ultra-trail-harricana-65km.html
+  race_date: "2017-09-09"
+  suunto_ids:
+    - "5e125888ac2fd0266160e12f"
+  strava_id: "1176431872"
+
+- slug: 2017-10-22-trail-de-bourbon
+  title: "Trail de Bourbon - DNF"
+  post: _posts/2017/2017-10-22-trail-de-bourbon.md
+  url: /2017/10/22/trail-de-bourbon.html
+  race_date: "2017-10-20"
+  suunto_ids:
+    - "5e12588f6cb4f3380160e13b"
+  strava_id: "1240956726"
+
+- slug: 2018-05-14-trail-des-forts
+  title: "Trail des Forts"
+  post: _posts/2018/2018-05-14-trail-des-forts.md
+  url: /2018/05/14/trail-des-forts.html
+  race_date: "2018-05-13"
+  suunto_ids:
+    - "5e1258b8ac2fd0266160e18a"
+  strava_id: "1569642543"
+
+- slug: 2018-06-23-trail-orval-florenville
+  title: "Trail d'Orval de Florenville 19 km"
+  post: _posts/2018/2018-06-23-trail-orval-florenville.md
+  url: /2018/06/23/trail-orval-florenville.html
+  race_date: "2018-06-23"
+  suunto_ids:
+    - "5e1258cb10c1885b1d60e1c4"
+  strava_id: "1656948799"
+
+- slug: 2018-07-06-ecotrail-reykjavik-82km
+  title: "Ecotrail Reykjavik 82 km"
+  post: _posts/2018/2018-07-06-ecotrail-reykjavik-82km.md
+  url: /2018/07/06/ecotrail-reykjavik-82km.html
+  race_date: "2018-07-06"
+  suunto_ids:
+    - "5e1258d26cb4f3380160e1d3"
+  strava_id: "1685950333"
+
+- slug: 2019-04-13-100-miles-of-istria-green-race-67km
+  title: "100 Miles of Istria - Green race 67 km"
+  post: _posts/2019/2019-04-13-100-miles-of-istria-green-race-67km.md
+  url: /2019/04/13/100-miles-of-istria-green-race-67km.html
+  race_date: "2019-04-13"
+  suunto_ids:
+    - "5e12597cdcf6df093760e3ad"
+  strava_id: "2287591446"
+
+- slug: 2019-06-08-le-trail-du-gevaudan
+  title: "Le Trail du Gévaudan"
+  post: _posts/2019/2019-06-08-le-trail-du-gevaudan.md
+  url: /2019/06/08/le-trail-du-gevaudan.html
+  race_date: "2019-06-08"
+  suunto_ids:
+    - "5e1259b5e077d8267960e450"
+  strava_id: "2433911647"
+
+- slug: 2019-07-13-madtrail-kv
+  title: "Mad'Trail KV"
+  post: _posts/2019/2019-07-13-madtrail-kv.md
+  url: /2019/07/13/madtrail-kv.html
+  race_date: "2019-07-13"
+  suunto_ids:
+    - "5e1259dd6cb4f3380160e4b3"
+  strava_id: "2528160342"
+
+- slug: 2019-07-14-madtrail-19km
+  title: "Mad'Trail 19K"
+  post: _posts/2019/2019-07-14-madtrail-19km.md
+  url: /2019/07/14/madtrail-19km.html
+  race_date: "2019-07-14"
+  suunto_ids:
+    - "5e1259deac2fd0266160e4b8"
+  strava_id: "2530932238"
+
+- slug: 2019-11-30-saintelyon
+  title: "SaintéLyon"
+  post: _posts/2019/2019-11-30-saintelyon.md
+  url: /2019/11/30/saintelyon.html
+  race_date: "2019-12-01"
+  suunto_ids:
+    - "5e125a4ddcf6df093760e5b1"
+  strava_id: "2904875567"
+
+- slug: 2020-09-12-utv
+  title: "Ultra Trail du Vercors"
+  post: _posts/2020/2020-09-12-utv.md
+  url: /2020/09/12/utv.html
+  race_date: "2020-09-12"
+  suunto_ids:
+    - "5f6b853549b19a69d6671c1f"
+  strava_id: "4053865693"
+
+- slug: 2021-11-21-saintesprint
+  title: "La SaintéSprint"
+  post: _posts/2021/2021-11-21-saintesprint.md
+  url: /2021/11/21/saintesprint.html
+  race_date: "2021-11-27"
+  suunto_ids:
+    - "61a2c8ed023b7b050e58a05a"
+  strava_id: "6315194967"
+
+- slug: 2022-07-21-ut4m-20-vercors
+  title: "Ut4M 20 Vercors"
+  post: _posts/2022/2022-07-21-ut4m-20-vercors.md
+  url: /2022/07/21/ut4m-20-vercors.html
+  race_date: "2022-07-21"
+  suunto_ids:
+    - "62d923c65645d106596ab008"
+  strava_id: "7503797636"
+
+- slug: 2022-12-03-saintexpress
+  title: "La SaintExpress"
+  post: _posts/2022/2022-12-03-saintexpress.md
+  url: /2022/12/03/saintexpress.html
+  race_date: "2022-12-03"
+  suunto_ids:
+    - "638c0cd7d8943046b80e0915"
+    - "638c0cdad8943046b80e0924"
+  note: "Trace reconstituée à partir de 2 segments suite au crash de la montre vers le km 14,4."
+
+- slug: 2023-04-22-transaubrac-50k
+  title: "TransAubrac 50K"
+  post: _posts/2023/2023-04-22-transaubrac-50k.md
+  url: /2023/04/22/transaubrac-50k.html
+  race_date: "2023-04-22"
+  suunto_ids:
+    - "6443f3f679ec881d93b05ef6"
+  strava_id: "8936984585"
+
+- slug: 2023-09-23-trail-de-la-digue
+  title: "Trail de la digue"
+  post: _posts/2023/2023-09-23-trail-de-la-digue.md
+  url: /2023/09/23/trail-de-la-digue.html
+  race_date: "2023-09-23"
+  suunto_ids:
+    - "650ef6ae7aacbc04e5306966"
+  strava_id: "9905230200"
