@@ -3,36 +3,63 @@ name: CI
 
 on:
   push:
+    branches:
+      - master
   pull_request:
+    branches:
+      - master
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
-      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # ratchet:ruby/setup-ruby@v1
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # ratchet:ruby/setup-ruby@v1.349.0
         with:
           bundler-cache: true
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # ratchet:actions/setup-node@v6
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # ratchet:actions/setup-node@v7.2.0
         with:
+          node-version: "24"
           cache: npm
+      - name: Install npm dependencies
+        run: npm ci
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # ratchet:actions/cache@v6.1.0
         with:
           path: ".jampack"
-          key: jampack-${{ github.run_id }}
+          key: jampack-${{ hashFiles('assets/images/**', 'jampack.config.js', 'package-lock.json') }}
           restore-keys: |
-            jampack
+            jampack-
       - name: Test
         run: bundle exec rake test
       - name: Build
-        run: |
-          env JEKYLL_ENV=production bundle exec rake build
-      - name: Deploy 🚀
-        if: github.ref == 'refs/heads/master'
-        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # ratchet:JamesIves/github-pages-deploy-action@v4.9.0
+        run: env JEKYLL_ENV=production bundle exec rake build
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # ratchet:actions/upload-pages-artifact@v5.0.1
         with:
-          branch: gh-pages
-          folder: _build
+          path: _build
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # ratchet:actions/deploy-pages@v5.0.1
