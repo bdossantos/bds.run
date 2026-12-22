@@ -2,6 +2,7 @@
 
 source 'https://rubygems.org'
 
+gem 'bigdecimal'
 gem 'html-proofer', '~> 5.2'
 gem 'jekyll'
 gem 'rake'
