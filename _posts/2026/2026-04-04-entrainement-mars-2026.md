@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2026
-description: Bilan sportif du mois de mars 2026
+description: "Entraînement de mars 2026 : 300,6 km, 3 416 m D+ et 37h58 (course à pied, vélo et commute)."
 category: entrainement
 distance: 300.6 km
 elevation: 3416 m

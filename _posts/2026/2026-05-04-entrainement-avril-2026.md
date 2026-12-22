@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2026
-description: Bilan sportif du mois de avril 2026
+description: "Entraînement d'avril 2026 : 275,4 km, 3 074 m D+ et 34h11 (course à pied, vélo et commute)."
 category: entrainement
 distance: 275.4 km
 elevation: 3074 m

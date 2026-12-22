@@ -1,7 +1,7 @@
 ---
 layout: post
 title: La SaintéSprint
-description: Compte rendu de ma deuxième SaintéSprint
+description: "La SaintéSprint 23 km (400 m D+, 1h53) : dossard pris à la dernière minute sans prépa spécifique et bonnes jambes de nuit vers Lyon, trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

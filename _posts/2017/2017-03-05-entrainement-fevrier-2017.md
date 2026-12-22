@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2017
-description: Bilan sportif du mois de février 2017
+description: "Entraînement de février 2017 : 162 km, 2 995 m D+ et 13h41 d'activités sportives."
 category: entrainement
 ---
 

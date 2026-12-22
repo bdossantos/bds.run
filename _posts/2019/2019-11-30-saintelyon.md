@@ -1,7 +1,7 @@
 ---
 layout: post
 title: SaintéLyon
-description: Compte rendu de ma première SaintéLyon
+description: "Première SaintéLyon 77 km (2 300 m D+, 10h18) : départ dernière vague sous une pluie battante, terrain boueux et grosse remontada nocturne, trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

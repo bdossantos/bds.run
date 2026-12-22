@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Cappadocia Trail 60 km
-description: Mon Cappadocia Trail 60K 2016
+description: "Cappadocia Trail 60 km en Turquie (1 800 m D+, 8h05, 36e) : 30 premiers kilomètres sans pouvoir s'alimenter dans les vallées de Cappadoce, photos et trace GPS."
 category: compétition
 image: assets/2016/10/cappadocia-trail-5.jpg
 country: Turquie

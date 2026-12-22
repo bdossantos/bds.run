@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 100 Miles of Istria - Green race 67 km
-description: Compte rendu de mes 100 Miles of Istria - Green race 67 km
+description: "100 Miles of Istria Green Race 67 km en Croatie (2 204 m D+, 8h59, 107e) : gestion prudente, contracture au psoas dissipée à mi-course et trace GPS."
 category: compétition
 country: Croatia
 country_emoji: 🇭🇷

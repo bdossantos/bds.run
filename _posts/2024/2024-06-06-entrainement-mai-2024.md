@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2024
-description: Bilan sportif du mois de mai 2024
+description: "Entraînement de mai 2024 : 274,8 km, 3 760 m D+ et 36h30 (course à pied, vélo et commute)."
 category: entrainement
 distance: 274.8 km
 elevation: 3760 m

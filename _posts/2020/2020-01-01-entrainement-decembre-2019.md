@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2019
-description: Bilan sportif du mois de décembre 2019
+description: "Entraînement de décembre 2019 : 782,3 km, 6 154 m D+ et 47h44 (course à pied et vélo)."
 category: entrainement
 distance: 782.3 km
 elevation: 6154 m

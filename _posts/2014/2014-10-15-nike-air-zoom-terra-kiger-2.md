@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Nouvelles chaussures : Nike Air Zoom Terra Kiger 2"
-description: 'Nouvelles chaussures de Trail : Nike Air Zoom Terra Kiger 2'
+description: "Première paire de chaussures de trail : les Nike Air Zoom Terra Kiger 2, légères et dynamiques, choisies pour préparer la Saintésprint."
 category: chaussures
 ---
 

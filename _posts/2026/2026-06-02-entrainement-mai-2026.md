@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2026
-description: Bilan sportif du mois de mai 2026
+description: "Entraînement de mai 2026 : 364,2 km, 2 748 m D+ et 40h14 (course à pied, vélo et commute)."
 category: entrainement
 distance: 364.2 km
 elevation: 2748 m

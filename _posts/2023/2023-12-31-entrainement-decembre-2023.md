@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement decembre 2023
-description: Bilan sportif du mois de decembre 2023
+description: "Entraînement de decembre 2023 : 530 km, 7 754 m D+ et 29h11 (course à pied, vélo et commute)."
 category: entrainement
 distance: 530.0 km
 elevation: 7754 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2019
-description: Bilan sportif du mois de mai 2019
+description: "Entraînement de mai 2019 : 908,9 km, 6 850 m D+ et 44h12 (course à pied et vélo)."
 category: entrainement
 distance: 908.9 km
 elevation: 6850 m

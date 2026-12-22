@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2020
-description: Bilan sportif du mois d'août 2020
+description: "Entraînement d'août 2020 : 956,8 km, 5 452 m D+ et 64h29 (course à pied, vélo et commute)."
 category: entrainement
 distance: 956.8 km
 elevation: 5452 m

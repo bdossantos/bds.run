@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2021
-description: Bilan sportif du mois d'octobre 2021
+description: "Entraînement d'octobre 2021 : 676,7 km, 2 548 m D+ et 34h57 (course à pied, vélo et commute)."
 category: entrainement
 distance: 676.7 km
 elevation: 2548 m

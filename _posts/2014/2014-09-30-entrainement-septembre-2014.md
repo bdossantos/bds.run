@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2014
-description: Bilan entrainements septembre 2014
+description: "Entraînement de septembre 2014 : 123,8 km, 23 m D+ et 10h24 d'activités sportives."
 category: entrainement
 ---
 

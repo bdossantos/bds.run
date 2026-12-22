@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Carnet d'entrainement, récits de course, etc ...
-description: Carnet d'entrainement, récits de course, photos de course.
+title: Carnet d'entraînement, récits de trail et ultra-trail
+description: "Carnet d'entraînement et récits de trail & ultra-trail de Benjamin Dos Santos : comptes rendus illustrés, traces GPS, profils altimétriques et statistiques."
 ---
 
 {% for post in site.posts limit:8 %}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2025
-description: Bilan sportif du mois de juin 2025
+description: "Entraînement de juin 2025 : 322 km, 3 942 m D+ et 30h08 (course à pied, vélo et commute)."
 category: entrainement
 distance: 322.0 km
 elevation: 3942 m

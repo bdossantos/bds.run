@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement décembre 2022
-description: Bilan sportif du mois de décembre 2022
+description: "Entraînement de décembre 2022 : 327 km, 2 338 m D+ et 28h34 (course à pied, vélo et commute)."
 category: entrainement
 distance: 327 km
 elevation: 2338 m

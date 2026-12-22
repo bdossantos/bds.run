@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2015
-description: Bilan sportif du mois de juin 2015
+description: "Entraînement de juin 2015 : 94,2 km, 58 m D+ et 8h03 d'activités sportives."
 category: entrainement
 ---
 

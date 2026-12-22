@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2019
-description: Bilan sportif du mois de janvier 2019
+description: "Entraînement de janvier 2019 : 457,8 km, 3 344 m D+ et 21h50 (course à pied et vélo)."
 category: entrainement
 distance: 457.8 km
 elevation: 3344 m

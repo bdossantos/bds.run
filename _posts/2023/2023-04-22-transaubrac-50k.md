@@ -1,7 +1,7 @@
 ---
 layout: post
 title: TransAubrac 50K
-description: Compte rendu de ma TransAubrac 50K
+description: "TransAubrac 50K (53 km, 2 000 m D+, 6h35) : départ au sec, gestion au train sur l'Aubrac et petite mésaventure de montre en rivière, avec trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2020
-description: Bilan sportif du mois de mars 2020
+description: "Entraînement de mars 2020 : 504 km, 3 780 m D+ et 34h53 (course à pied, vélo et commute)."
 category: entrainement
 distance: 504 km
 elevation: 3780 m

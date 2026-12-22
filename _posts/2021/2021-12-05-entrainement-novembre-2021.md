@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2021
-description: Bilan sportif du mois de novembre 2021
+description: "Entraînement de novembre 2021 : 616,6 km, 692 m D+ et 40h39 (course à pied, vélo et commute)."
 category: entrainement
 distance: 616.6 km
 elevation: 692 m

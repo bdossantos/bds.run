@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mars 2022
-description: Bilan sportif du mois de mars 2022
+description: "Entraînement de mars 2022 : 613,9 km, 3 254 m D+ et 33h05 (course à pied, vélo et commute)."
 category: entrainement
 distance: 613.9 km
 elevation: 3254 m

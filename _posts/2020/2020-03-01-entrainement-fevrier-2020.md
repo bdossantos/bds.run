@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2020
-description: Bilan sportif du mois de février 2020
+description: "Entraînement de février 2020 : 783 km, 5 157 m D+ et 44h18 (course à pied, vélo et commute)."
 category: entrainement
 distance: 783 km
 elevation: 5157 m

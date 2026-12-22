@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Azores Trail Run - Faial Costa a Costa
-description: Ma FCC
+description: "Récit de l'Azores Trail Run Faial Costa a Costa (42 km, 2 600 m D+ en 6h23) : entorse au km 3, boue et vent violent sur la caldeira, avec trace GPS."
 category: compétition
 image: assets/2017/05/ATR-1.jpg
 country: Portugal

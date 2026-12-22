@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2021
-description: Bilan sportif du mois de mai 2021
+description: "Entraînement de mai 2021 : 977,1 km, 5 661 m D+ et 48h12 (course à pied, vélo et commute)."
 category: entrainement
 distance: 977.1 km
 elevation: 5661 m

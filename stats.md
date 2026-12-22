@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Statistiques d'entraînement
-description: Statistiques et analyses des activités sportives
+description: "Tableau de bord sportif depuis 2009 : plus de 8 000 activités, 69 000 km cumulés, heatmap quotidienne, records personnels et carte interactive des courses."
 permalink: /stats.html
 leaflet: true
 ---

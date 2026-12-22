@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Une Saintésprint pour finir l'année
-description: Récit de ma Saintésprint 2014
+description: "Récit de ma première Saintésprint (23 km en 2h04) : TGV annulé, course nocturne boueuse vers Lyon, profil, parcours et baptême du feu pour mes Terra Kiger."
 category: courses
 ---
 

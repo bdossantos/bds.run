@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement février 2019
-description: Bilan sportif du mois de février 2019
+description: "Entraînement de février 2019 : 607,4 km, 4 494 m D+ et 26h41 (course à pied et vélo)."
 category: entrainement
 distance: 607.4 km
 elevation: 4494 m

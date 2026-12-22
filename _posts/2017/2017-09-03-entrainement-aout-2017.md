@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2017
-description: Bilan sportif du mois d'août 2017
+description: "Entraînement d'août 2017 : 466,9 km, 3 916 m D+ (course à pied et vélo)."
 category: entrainement
 ---
 

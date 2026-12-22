@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2020
-description: Bilan sportif du mois de juin 2020
+description: "Entraînement de juin 2020 : 678,6 km, 3 723 m D+ et 49h39 (course à pied, vélo et commute)."
 category: entrainement
 distance: 678.6 km
 elevation: 3723 m

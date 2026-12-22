@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Archives
-description: Les archives du blog
+description: "Tous les articles de bds.run classés par année et catégorie : récits de trail, bilans annuels, entraînements mensuels, matériel et astuces."
 permalink: /archives.html
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2024
-description: Bilan sportif du mois de janvier 2024
+description: "Entraînement de janvier 2024 : 613,3 km, 6 291 m D+ et 41h18 (course à pied, vélo et commute)."
 category: entrainement
 distance: 613.3 km
 elevation: 6291 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2014
-description: Bilan entrainements de mai 2014
+description: "Entraînement de mai 2014 : 75,4 km, 106 m D+ et 6h34 d'activités sportives."
 category: entrainement
 ---
 

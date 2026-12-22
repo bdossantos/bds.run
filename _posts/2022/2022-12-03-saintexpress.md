@@ -1,7 +1,7 @@
 ---
 layout: post
 title: La SaintExpress
-description: Compte rendu de ma première SaintExpress
+description: "Première SaintExpress 46 km (1 050 m D+, 4h44) dans le brouillard et la neige fondue, montre plantée au km 14 et trace GPS reconstituée."
 category: compétition
 country: France
 country_emoji: 🇫🇷

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Février 2014, coupure
-description: Mon plan d'entrainement de février 2014
+description: "Coupure d'entraînement en février 2014 : pause forcée entre emploi du temps chargé, baisse de motivation et petite sciatique."
 category: entrainement
 ---
 

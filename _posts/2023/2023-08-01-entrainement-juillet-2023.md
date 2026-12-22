@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juillet 2023
-description: Bilan sportif du mois de juillet 2023
+description: "Entraînement de juillet 2023 : 711,6 km, 3 221 m D+ et 44h55 (course à pied, vélo et commute)."
 category: entrainement
 distance: 711.6 km
 elevation: 3221 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2026
-description: Bilan sportif du mois de septembre 2026
+description: "Entraînement de septembre 2026 : 389,4 km, 2 631 m D+ et 34h15 (course à pied, vélo et commute)."
 category: entrainement
 distance: 389.4 km
 elevation: 2631 m

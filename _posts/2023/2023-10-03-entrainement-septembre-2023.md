@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2023
-description: Bilan sportif du mois de septembre 2023
+description: "Entraînement de septembre 2023 : 763,6 km, 5 045 m D+ et 49h37 (course à pied, vélo et commute)."
 category: entrainement
 distance: 763.6 km
 elevation: 5045 m

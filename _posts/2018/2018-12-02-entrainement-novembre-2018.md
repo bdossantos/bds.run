@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2018
-description: Bilan sportif du mois de novembre 2018
+description: "Entraînement de novembre 2018 : 446,9 km, 3 199 m D+ et 23h07 (course à pied et vélo)."
 category: entrainement
 distance: 446.9 km
 elevation: 3199 m

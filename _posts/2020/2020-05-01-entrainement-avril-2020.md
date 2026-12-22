@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2020
-description: Bilan sportif du mois d'avril 2020
+description: "Entraînement d'avril 2020 : 361,8 km, 1 394 m D+ et 33h53 (course à pied, vélo et commute)."
 category: entrainement
 distance: 361.8 km
 elevation: 1394 m

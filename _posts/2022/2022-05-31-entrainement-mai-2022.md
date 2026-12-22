@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2022
-description: Bilan sportif du mois de mai 2022
+description: "Entraînement de mai 2022 : 785,8 km, 4 324 m D+ et 42h12 (course à pied, vélo et commute)."
 category: entrainement
 distance: 785.8 km
 elevation: 4324 m

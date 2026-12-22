@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2020
-description: Bilan sportif du mois de novembre 2020
+description: "Entraînement de novembre 2020 : 423,9 km, 1 009 m D+ et 35h13 (course à pied, vélo et commute)."
 category: entrainement
 distance: 423.9 km
 elevation: 1009 m

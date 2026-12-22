@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2017
-description: Bilan sportif du mois de septembre 2017
+description: "Entraînement de septembre 2017 : 153,2 km, 3 146 m D+ (course à pied et vélo)."
 category: entrainement
 ---
 

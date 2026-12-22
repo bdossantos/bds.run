@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement avril 2015
-description: Bilan sportif du mois d'avril 2015
+description: "Entraînement d'avril 2015 : 9,7 km et 50 min d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Vietnam Mountain Marathon
-description: Mon Vietnam Mountain Marathon 2016
+description: "Vietnam Mountain Marathon 42 km à Sapa (2 100 m D+, 5h54, 18e) : descentes glissantes dans la jungle, crampes de fin de course, photos et trace GPS."
 category: compétition
 image: assets/2016/09/vmm-3.jpg
 country: Vietnam

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2021
-description: Bilan sportif du mois de juin 2021
+description: "Entraînement de juin 2021 : 853,1 km, 2 745 m D+ et 48h16 (course à pied, vélo et commute)."
 category: entrainement
 distance: 853.1 km
 elevation: 2745 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2013
-description: Mon plan d'entrainement de novembre 2013
+description: "Plan d'entraînement de novembre 2013 : programme hebdomadaire axé sur la préparation cross."
 category: entrainement
 ---
 

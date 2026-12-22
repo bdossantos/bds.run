@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2019
-description: Bilan sportif du mois de septembre 2019
+description: "Entraînement de septembre 2019 : 564,2 km, 8 733 m D+ et 44h06 (course à pied et vélo)."
 category: entrainement
 distance: 564.2 km
 elevation: 8733 m

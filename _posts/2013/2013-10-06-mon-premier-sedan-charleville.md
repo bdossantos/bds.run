@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mon premier Sedan-Charleville
-description: 'Récit de course : Sedan-Charleville 2013'
+description: "Récit de mon premier Sedan-Charleville (24,3 km en 1h44) : plus longue distance courue, enchaînée une semaine après Paris-Versailles avec temps de passage au km."
 category: courses
 ---
 

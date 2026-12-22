@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement octobre 2023
-description: Bilan sportif du mois d'octobre 2023
+description: "Entraînement d'octobre 2023 : 654,7 km, 2 328 m D+ et 40h37 (course à pied, vélo et commute)."
 category: entrainement
 distance: 654.7 km
 elevation: 2328 m

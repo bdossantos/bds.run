@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Mon CV sportif
-description: Benjamin Dos Santos, Runner.
+description: "CV sportif de Benjamin Dos Santos : palmarès trail et ultra-trail, carte des courses dans le monde, index ITRA et chronos de référence."
 redirect_from:
   - /about
   - /about.html

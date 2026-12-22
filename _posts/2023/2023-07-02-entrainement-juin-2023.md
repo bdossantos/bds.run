@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juin 2023
-description: Bilan sportif du mois de juin 2023
+description: "Entraînement de juin 2023 : 730,5 km, 2 658 m D+ et 46h35 (course à pied, vélo et commute)."
 category: entrainement
 distance: 730.5 km
 elevation: 2658 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement mai 2020
-description: Bilan sportif du mois de mai 2020
+description: "Entraînement de mai 2020 : 823,5 km, 4 172 m D+ et 56h39 (course à pied, vélo et commute)."
 category: entrainement
 distance: 823.5 km
 elevation: 4172 m

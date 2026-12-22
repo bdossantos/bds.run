@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement août 2022
-description: Bilan sportif du mois d'août 2022
+description: "Entraînement d'août 2022 : 770,2 km, 2 714 m D+ et 45h24 (course à pied, vélo et commute)."
 category: entrainement
 distance: 770.2 km
 elevation: 2714 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Configurer sa Suunto pour un Ultra-Trail
-description: Personnaliser les écrans de sa Suunto pour un Ultra-Trail
+description: "Guide pratique pour configurer les écrans, les paramètres GPS et l'autonomie de sa montre Suunto Ambit 3 Peak avant un ultra-trail."
 category: entrainement
 ---
 

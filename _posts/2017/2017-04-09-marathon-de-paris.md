@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Marathon de Paris - DNF
-description: Mon premier marathon de Paris
+description: "Abandon au 27e km sur mon premier Marathon de Paris suite à des maux de ventre dès le départ — retour d'expérience et trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

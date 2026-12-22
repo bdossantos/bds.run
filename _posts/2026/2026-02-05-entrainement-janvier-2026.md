@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement janvier 2026
-description: Bilan sportif du mois de janvier 2026
+description: "Entraînement de janvier 2026 : 230,5 km, 3 181 m D+ et 36h42 (course à pied, vélo et commute)."
 category: entrainement
 distance: 230.5 km
 elevation: 3181 m

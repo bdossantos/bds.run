@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2023
-description: Bilan sportif du mois de novembre 2023
+description: "Entraînement de novembre 2023 : 613,5 km, 3 836 m D+ et 40h25 (course à pied, vélo et commute)."
 category: entrainement
 distance: 613.5 km
 elevation: 3836 m

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Le Trail du Gévaudan
-description: Compte rendu de mon Trail du Gévaudan
+description: "Trail du Gévaudan 49 km (2 000 m D+, 6h48, 66e) : départ rapide, bouchons, chaleur de mi-course et gestion de l'alimentation, avec trace GPS."
 category: compétition
 country: France
 country_emoji: 🇫🇷

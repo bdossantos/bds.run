@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement septembre 2021
-description: Bilan sportif du mois de septembre 2021
+description: "Entraînement de septembre 2021 : 839,7 km, 5 462 m D+ et 45h02 (course à pied, vélo et commute)."
 category: entrainement
 distance: 839.7 km
 elevation: 5462 m

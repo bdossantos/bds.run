@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Cortina Trail
-description: Mon Cortina Trail 2016
+description: "Cortina Trail dans les Dolomites (48 km, 2 700 m D+, 7h11, 231e/1 235) : photos en montagne, profil altimétrique et trace GPS."
 category: compétition
 image: assets/2016/06/cortina-trail-4.jpg
 country: Italie

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement juillet 2014
-description: Bilan entrainements juillet 2014
+description: "Entraînement de juillet 2014 : 121,3 km, 1 171 m D+ et 10h49 d'activités sportives."
 category: entrainement
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Programme de fin d'année
-description: Les compétitions prévues jusqu'à la fin de l'année
+description: "Sélection des courses de fin d'année 2014 : premiers 20 km de Paris en octobre et passage au trail nocturne sur la Saintésprint."
 category: entrainement
 ---
 

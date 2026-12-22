@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Entrainement novembre 2022
-description: Bilan sportif du mois de novembre 2022
+description: "Entraînement de novembre 2022 : 537,5 km, 4 146 m D+ et 38h16 (course à pied, vélo et commute)."
 category: entrainement
 distance: 537.5 km
 elevation: 4146 m

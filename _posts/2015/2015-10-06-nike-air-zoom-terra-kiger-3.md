@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Nouvelles chaussures : Nike Air Zoom Terra Kiger 3"
-description: 'Nouvelles chaussures de Trail : Nike Air Zoom Terra Kiger 3'
+description: "Renouvellement de mes chaussures de trail avec les Nike Air Zoom Terra Kiger 3 en prévision de l'Eco-Trail Funchal-Madeira 40 km."
 category: chaussures
 ---
 

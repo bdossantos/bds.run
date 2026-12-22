@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Transvulcania - KM Vertical
-description: Transvulcania, mon premier KM Vertical
+description: "Premier Kilomètre Vertical sur la Transvulcania à La Palma (7 km, 1 200 m D+ en 1h26) : un mur volcanique, photos et trace GPS."
 category: compétition
 image: assets/2016/05/transvulcania-5.jpg
 country: Espagne

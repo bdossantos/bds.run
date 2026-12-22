@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Prochaine course : les 10 Km l'équipe"
-description: Ma reprise se fera aux 10 Km l'équipe.
+description: "Objectif reprise sur les 10 km L'Équipe sans pression de chrono pour relancer la saison après plusieurs mois perturbés par les blessures."
 category: entrainement
 ---
 
