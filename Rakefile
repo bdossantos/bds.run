@@ -109,6 +109,7 @@ task :test do
   puts '--> Running Ruby tests'
   run_command(['ruby', '_scripts/test_activity_summary.rb'])
   run_command(['ruby', '_scripts/test_race_tracks.rb'])
+  run_command(['ruby', '_scripts/test_pre_commit_checks.rb'])
 
   puts '--> Checking JS syntax'
   Dir.glob('assets/js/*.js').sort.each do |js_file|
