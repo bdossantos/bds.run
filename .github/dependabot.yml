@@ -31,3 +31,13 @@ updates:
         update-types:
           - minor
           - patch
+  - package-ecosystem: pre-commit
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      pre-commit-non-major:
+        update-types:
+          - minor
+          - patch

@@ -22,6 +22,17 @@ bundle exec jekyll serve -w
 open http://127.0.0.1:4000
 ```
 
+### Pre-commit hooks
+
+This repository uses [pre-commit](https://pre-commit.com/) (also compatible with
+[prek](https://github.com/j178/prek)) to run hygiene, syntax, secret scanning,
+GitHub Actions, Ruby/JS, and Conventional Commits checks locally:
+
+```bash
+pre-commit install
+pre-commit run --all-files
+```
+
 ## Build
 
 ```bash
@@ -44,14 +55,14 @@ The build output goes to `_build/`.
 | `rake jekyll_build`              | Build the site with Jekyll               |
 | `rake minify_html`               | Minify all HTML files                    |
 | `rake check_html`                | Check for broken internal links & images |
-| `rake test`                      | Run activity summary unit tests          |
+| `rake test`                      | Run Ruby tests and JS syntax checks      |
 | `rake build`                     | Full build (build, minify, verify)       |
 | `rake generate_activity_summary` | Regenerate activity summary from CSV     |
 
 ## Testing
 
 ```bash
-ruby _scripts/test_activity_summary.rb
+bundle exec rake test
 ```
 
 ## Project structure
